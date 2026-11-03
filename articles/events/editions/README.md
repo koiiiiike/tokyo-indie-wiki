@@ -1,0 +1,82 @@
+# 開催回記事
+
+親イベントごとに`<event-slug>/`を作り、その下へ各開催回の記事を置く。
+
+```text
+editions/
+  wwmm/
+    2015.md
+    2016.md
+```
+
+各記事には、開催日、会場、主催、出演者、その回に固有の内容、出典を記載する。
+
+## 記事
+
+- [EASY 2](easy/2015.md)
+- [EASY 2014](easy/2014.md)
+- [NEWWW vol.02](newww/02.md)
+- [NEWWW vol.1](newww/01.md)
+- [NEWWW vol.10](newww/10.md)
+- [NEWWW vol.11](newww/11.md)
+- [NEWWW vol.12](newww/12.md)
+- [NEWWW vol.13](newww/13.md)
+- [NEWWW vol.14](newww/14.md)
+- [NEWWW vol.15](newww/15.md)
+- [NEWWW vol.16](newww/16.md)
+- [NEWWW vol.17](newww/17.md)
+- [NEWWW vol.18](newww/18.md)
+- [NEWWW vol.3](newww/03.md)
+- [NEWWW vol.4](newww/04.md)
+- [NEWWW vol.5](newww/05.md)
+- [NEWWW vol.6](newww/06.md)
+- [NEWWW vol.7](newww/07.md)
+- [NEWWW vol.8](newww/08.md)
+- [NEWWW vol.9](newww/09.md)
+- [RAW LIFE 2004](raw-life/2004.md)
+- [RAW LIFE 2005](raw-life/2005.md)
+- [RAW LIFE 2006 AT SHINKIBA](raw-life/2006.md)
+- [Shimokitazawa Indie Fanclub 2011](shimokitazawa-indie-fanclub/2011.md)
+- [TOKYO NEW WAVE 2010 presents GO BACK TO SHINJUKU](tokyo-new-wave-2010/go-back-to-shinjuku.md)
+- [TOKYO NEW WAVE 2010 vol.1](tokyo-new-wave-2010/vol-1.md)
+- [TOKYO NEW WAVE 2010 vol.2](tokyo-new-wave-2010/vol-2.md)
+- [WWMM 2015](wwmm/2015.md)
+- [WWMM 2016](wwmm/2016.md)
+- [とんちまつり 2012](tonchi-matsuri/2012.md)
+- [とんちまつり 2013](tonchi-matsuri/2013.md)
+- [プチロックフェスティバル 2010](petit-rock-festival/2010.md)
+- [プチロックフェスティバル 2011](petit-rock-festival/2011.md)
+- [プチロックフェスティバル 2012](petit-rock-festival/2012.md)
+- [月刊ウォンブ！ 2013年10月号](gekkan-womb/2013-10.md)
+- [月刊ウォンブ！ 2013年1月号](gekkan-womb/2013-01.md)
+- [月刊ウォンブ！ 2013年2月号](gekkan-womb/2013-02.md)
+- [月刊ウォンブ！ 2013年3月号](gekkan-womb/2013-03.md)
+- [月刊ウォンブ！ 2013年4月号](gekkan-womb/2013-04.md)
+- [月刊ウォンブ！ 2013年5月号](gekkan-womb/2013-05.md)
+- [月刊ウォンブ！ 2013年6月号](gekkan-womb/2013-06.md)
+- [月刊ウォンブ！ 2013年7月号](gekkan-womb/2013-07.md)
+- [月刊ウォンブ！ 2013年8月号](gekkan-womb/2013-08.md)
+- [月刊ウォンブ！ 2013年9月号](gekkan-womb/2013-09.md)
+- [月刊ウォンブ！（2013年11月開催回）](gekkan-womb/2013-11.md)
+- [月刊ウォンブ！終刊号](gekkan-womb/2013-12.md)
+- [出張版 月光密造の夜 ～沖縄編～](gekko-mitsuzou-no-yoru/2015-okinawa.md)
+- [真説・月光密造の夜](gekko-mitsuzou-no-yoru/2020-shinsetsu.md)
+- [第1回 月光密造の夜](gekko-mitsuzou-no-yoru/001.md)
+- [第2回 月光密造の夜](gekko-mitsuzou-no-yoru/002.md)
+- [第3回 月光密造の夜](gekko-mitsuzou-no-yoru/003.md)
+- [第4回 月光密造の夜](gekko-mitsuzou-no-yoru/004.md)
+- [第5回 月光密造の夜](gekko-mitsuzou-no-yoru/005.md)
+- [第6回 月光密造の夜](gekko-mitsuzou-no-yoru/006.md)
+- [第7回 月光密造の夜](gekko-mitsuzou-no-yoru/007.md)
+- [東京BOREDOM #1](tokyo-boredom/tokyo-boredom-1.md)
+- [東京BOREDOM #10](tokyo-boredom/tokyo-boredom-10.md)
+- [東京BOREDOM #11〈秩父〉](tokyo-boredom/tokyo-boredom-11-chichibu.md)
+- [東京BOREDOM #11〈東京〉](tokyo-boredom/tokyo-boredom-11-tokyo.md)
+- [東京BOREDOM #12](tokyo-boredom/tokyo-boredom-12.md)
+- [東京BOREDOM #13](tokyo-boredom/tokyo-boredom-13.md)
+- [東京BOREDOM #2](tokyo-boredom/tokyo-boredom-2.md)
+- [東京BOREDOM #3 in 東京大学](tokyo-boredom/tokyo-boredom-3-in-tokyo-university.md)
+- [東京BOREDOM #4](tokyo-boredom/tokyo-boredom-4.md)
+- [東京BOREDOM #9](tokyo-boredom/tokyo-boredom-9.md)
+- [東京BOREDOM in E.K.!!!!!](tokyo-boredom/tokyo-boredom-in-e-k.md)
+- [東京BOREDOM×FUKUSHIMA!](tokyo-boredom/tokyo-boredom-fukushima.md)

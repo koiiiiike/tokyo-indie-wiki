@@ -1,0 +1,358 @@
+# 東京BOREDOM：出典一覧
+
+このファイルを出典台帳の正本とする。補助的な作業履歴は[sources-addendum.md](sources-addendum.md)に保存するが、参照する出典レコードはすべて本ファイルにも記録する。
+
+## source_001
+- 資料名：[東京BOREDOM](https://ototoy.jp/feature/20100918)
+- 発行者・運営者：OTOTOY
+- 資料種別：`interview`
+- 公開日：2010-09-18
+- URL：https://ototoy.jp/feature/20100918
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：親、#3
+### 直接確認できる内容
+- カシマ、モチヅキ、コジマの第1回の発案、渋谷LUSHでの初回、GOODMANとの関係、#2・#3への言及。9月25〜26日の出演予定も掲載。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [x] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：座談会による回顧と、#3の当時の告知を併載。
+
+## source_002
+- 資料名：[GROUNDCOVER. LIVE SCHEDULE（2009年1月）](https://grclive.exblog.jp/)
+- 発行者・運営者：GROUNDCOVER.
+- 資料種別：`official_announcement`
+- 公開日：2009年（ページ内記録）
+- URL：https://grclive.exblog.jp/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#1
+### 直接確認できる内容
+- 2009-01-30、渋谷LUSH、出演10組、DJ吉田肇、無料（2ドリンク）の告知。
+### この資料が支える区分
+- [ ] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [ ] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：出演者のスケジュールに残る告知。
+
+## source_003
+- 資料名：[TOKYO BOREDOM in KYOTO](https://ototoy.jp/feature/2011081000)
+- 発行者・運営者：OTOTOY
+- 資料種別：`contemporary_media`
+- 公開日：2011-08-10
+- URL：https://ototoy.jp/feature/2011081000
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：東京BOREDOM×FUKUSHIMA!
+### 直接確認できる内容
+- 2011-08-15、秋葉原CLUB GOODMAN＋STUDIO REVOLE、PROJECT FUKUSHIMA!の一環としての出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [x] 企画意図・特徴
+### 注意点
+- 告知・実施の別：開催決定のニュース。
+
+## source_004
+- 資料名：[東京BOREDOM #12](https://www.cinra.net/index.php/news/20170512-tokyoboredom)
+- 発行者・運営者：CINRA
+- 資料種別：`contemporary_media`
+- 公開日：2017-05-12
+- URL：https://www.cinra.net/index.php/news/20170512-tokyoboredom
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：親、#12
+### 直接確認できる内容
+- 2009年初開催、#12の開催日・会場・出演予定、過去の会場使用の説明。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [x] 企画意図・特徴
+### 注意点
+- 告知・実施の別：#12の告知記事。
+
+## source_005
+- 資料名：[shibuya HOME 2009年6月スケジュール](https://toos.co.jp/home/h_schedule09_06.html)
+- 発行者・運営者：shibuya HOME
+- 資料種別：`venue_schedule`
+- 公開日：2009-06
+- URL：https://toos.co.jp/home/h_schedule09_06.html
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#2
+### 直接確認できる内容
+- 2009-06-12、東京BOREDOM #2、LUSH＋HOME、出演・DJ・VJ・フード・出店の告知。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+### 注意点
+- 告知・実施の別：会場スケジュール。
+
+## source_006
+- 資料名：[東京BOREDOM #13公式サイト](https://tokyoboredom.jimdofree.com/)
+- 発行者・運営者：東京BOREDOM
+- 資料種別：`official_announcement`
+- 公開日：2020年
+- URL：https://tokyoboredom.jimdofree.com/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#13
+### 直接確認できる内容
+- #13の日時、配信先、出演予定と、イベント終了後のアーカイブ設定についての謝罪文。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 実施確認
+### 注意点
+- 告知・実施の別：開催情報に加え、終了後の告知を含む。
+
+## source_007
+- 資料名：[東京BOREDOM in E.K.!!!!!](https://www.timeout.jp/tokyo/ja/%E9%9F%B3%E6%A5%BD/%E6%9D%B1%E4%BA%ACboredom-in-e-k)
+- 発行者・運営者：Time Out Tokyo
+- 資料種別：`contemporary_media`
+- 公開日：2012年（掲載内容）
+- URL：https://www.timeout.jp/tokyo/ja/%E9%9F%B3%E6%A5%BD/%E6%9D%B1%E4%BA%ACboredom-in-e-k
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：in E.K.!!!!!
+### 直接確認できる内容
+- 2012年第一弾、東高円寺の複数会場を使うライブサーキットという説明。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 企画意図・特徴
+### 注意点
+- 告知・実施の別：紹介記事。
+
+## source_008
+- 資料名：[東京BOREDOM #12](https://www.cinra.net/index.php/news/20170512-tokyoboredom)
+- 発行者・運営者：CINRA
+- 資料種別：`contemporary_media`
+- 公開日：2017-05-12
+- URL：https://www.cinra.net/index.php/news/20170512-tokyoboredom
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#12
+### 直接確認できる内容
+- 2017-06-17、CLUB GOODMAN・IkeBECK、18組の出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：告知記事。
+
+## source_015
+- 資料名：[東京BOREDOM公式 ARCHIVES](https://tokyoboredom.jimdofree.com/archives/)
+- 発行者・運営者：東京BOREDOM
+- 資料種別：`official_archive`
+- 公開日：日付不明（後年のアーカイブ。各開催回の当初掲載日未確認）
+- URL：https://tokyoboredom.jimdofree.com/archives/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#3、#4、東京BOREDOM×FUKUSHIMA!、in E.K.!!!!!、#10、#11〈東京〉、#11〈秩父〉
+### 直接確認できる内容
+- #3、#4、#10、#11の名称・番号、日付、会場、出演・付帯企画を掲載する。2011年の東京BOREDOM×FUKUSHIMA!と2012年のin E.K.!!!!!について、日時、会場、告知出演名義を掲載する。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 実施確認
+- [x] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：`held`。後年の主催者アーカイブを開催実施の根拠とする。掲載された全出演名義が当日実演したことを一律に意味しない。
+
+## source_016
+- 資料名：[LIVE REPORT 8.15 世界同時多発フェスティバルFUKUSHIMA!](https://ototoy.jp/feature/2011091601)
+- 発行者・運営者：OTOTOY
+- 資料種別：`live_report`
+- 公開日：2011-09-16
+- URL：https://ototoy.jp/feature/2011091601
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：東京BOREDOM×FUKUSHIMA!
+### 直接確認できる内容
+- 2011-08-15に秋葉原CLUB GOODMAN・STUDIO REVOLEで行われた同回を現地から記述し、複数の実演に言及する。
+### この資料が支える区分
+- [x] 開催日・会場
+- [ ] 出演予定
+- [x] 実施確認
+- [ ] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：`held`。出演者全員の実演を網羅する資料ではない。
+
+## source_018
+- 資料名：[秩父が舞台の東京BOREDOMにMatmosら](https://www.cinra.net/news/20150602-tokyoboredom)
+- 発行者・運営者：CINRA
+- 資料種別：`contemporary_media`
+- 公開日：2015-06-02
+- URL：https://www.cinra.net/news/20150602-tokyoboredom
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#11〈東京〉、#11〈秩父〉
+### 直接確認できる内容
+- 2015-07-18の下北沢THREE回と、2015-07-20の秩父3会場回の初期告知、出演予定を掲載する。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [ ] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：`announced`。最終出演名義はsource_015と差があるため、初期告知として保持する。
+
+## source_019
+- 資料名：[東京BOREDOM #12](https://ototoy.jp/news/83123)
+- 発行者・運営者：OTOTOY
+- 資料種別：`contemporary_media`
+- 公開日：2017-05-12
+- URL：https://ototoy.jp/news/83123
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#11〈秩父〉
+### 直接確認できる内容
+- 2015年にMatmosを招いた東京BOREDOM #11 in 秩父を前回開催として記録する。
+### この資料が支える区分
+- [ ] イベント名・主催
+- [ ] 開催日・会場
+- [ ] 出演予定
+- [x] 実施確認
+- [ ] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：`held`。前回開催への回顧であり、全出演名義の根拠ではない。
+
+## source_020
+- 資料名：[8.15世界同時多発フェスティバルFUKUSHIMA! 各地イベントリスト](https://pj-fukushima.jp/archive/497/)
+- 発行者・運営者：PROJECT FUKUSHIMA!
+- 資料種別：`official_announcement`
+- 公開日：2011-08-15
+- URL：https://pj-fukushima.jp/archive/497/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：東京BOREDOM×FUKUSHIMA!
+### 直接確認できる内容
+- 「東京ボアダム×FUKUSHIMA!」を、秋葉原クラブグッドマンと16名義の出演者とともに世界同時多発企画の一覧へ掲載する。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+- [ ] 実施確認
+- [ ] 企画意図・特徴
+- [ ] 変更・中止・延期
+### 注意点
+- 告知・実施の別：`announced`。開催日当日のイベント一覧だが、各出演者の実演はsource_016で補う。
+
+## source_009
+- 資料名：[「東京BOREDOM」3年ぶり“強制始動”、秋葉原GOODMANを中心に全国から配信](https://natalie.mu/music/news/389214)
+- 発行者・運営者：音楽ナタリー
+- 資料種別：`contemporary_media`
+- 公開日：2020-07-27
+- URL：https://natalie.mu/music/news/389214
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#13
+### 直接確認できる内容
+- #13の配信予定、CLUB GOODMANを中心とする配信、出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：告知記事。実施はsource_006で補う。
+
+## source_010
+- 資料名：[GROUNDCOVER. LIVE SCHEDULE（2009年6月）](https://grclive.exblog.jp/)
+- 発行者・運営者：GROUNDCOVER.
+- 資料種別：`official_announcement`
+- 公開日：2009年（ページ内記録）
+- URL：https://grclive.exblog.jp/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#2
+### 直接確認できる内容
+- 2009-06-12、LUSHでの#2と出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：出演者スケジュール。
+
+## source_011
+- 資料名：[GROUNDCOVER. LIVE SCHEDULE（#3 in 東大）](https://grclive.exblog.jp/)
+- 発行者・運営者：GROUNDCOVER.
+- 資料種別：`official_announcement`
+- 公開日：2009年（ページ内記録）
+- URL：https://grclive.exblog.jp/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#3
+### 直接確認できる内容
+- #3 in 東大が2日間2ステージであり、9月19日・20日の出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：出演者スケジュール。実施の補助はsource_001の回顧。
+
+## source_012
+- 資料名：[GROUNDCOVER. LIVE SCHEDULE（2012年）](https://grclive.exblog.jp/14767849/)
+- 発行者・運営者：GROUNDCOVER.
+- 資料種別：`official_announcement`
+- 公開日：2012年
+- URL：https://grclive.exblog.jp/14767849/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：in E.K.!!!!!
+### 直接確認できる内容
+- 2012-04-22、4会場、出演予定の詳細。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：出演者スケジュール。
+
+## source_013
+- 資料名：[GROUNDCOVER. LIVE SCHEDULE（東京BOREDOM#9）](https://grclive.exblog.jp/)
+- 発行者・運営者：GROUNDCOVER.
+- 資料種別：`official_announcement`
+- 公開日：2012年（ページ内記録）
+- URL：https://grclive.exblog.jp/
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#9
+### 直接確認できる内容
+- 2012-11-10、新宿LOFT、THE ROLLING BOREDOM、出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：出演者スケジュール。
+
+## source_014
+- 資料名：[東京BOREDOM#11](https://getnews.jp/archives/982980)
+- 発行者・運営者：OTOTOY（GetNews転載）
+- 資料種別：`contemporary_media`
+- 公開日：2015-06-02
+- URL：https://getnews.jp/archives/982980
+- アーカイブURL：なし
+- 閲覧日：2026-09-07
+- 対象イベント・開催回：#11東京、#11秩父
+### 直接確認できる内容
+- 2015-07-18の下北沢THREE、2015-07-20の秩父3会場、出演予定。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：告知記事。

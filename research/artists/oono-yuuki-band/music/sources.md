@@ -1,0 +1,21 @@
+# 音源調査出典
+
+- `src_001`：bijinrecord, [LEONIDS](https://bijinrecord.bandcamp.com/album/leonids)（2026-07-11確認）。配信日、品番、曲順、クレジット、権利表記。
+- `src_002`：OTOTOY, [oono yuuki『stars in video game』──うしろからライナーノーツ 002](https://ototoy.jp/feature/2022060202)（2026-07-11確認）。LEONIDSと前身バンドの関係、1st録音時の編成。
+- `src_003`：bijinrecord, [bijinrecord compilation#1](https://bijinrecord.bandcamp.com/album/bijinrecord-compilation-1)（外部入力の作品URL、2026-07-11参照）。oono yuuki「haruno」参加、発売日・品番。
+- `src_004`：CGCG Publishing, [2009.2.28 Leonids Release Party](https://cgcgpub.bandcamp.com/album/2009228-leonids-release-party-the-very-first-recording-of-his-band)（2026-07-11確認）。配信日、曲順、クレジット。
+- `src_005`：Egypt Records, [stars in video game](https://egypt-rec.com/?pid=23645523)（2026-07-11確認）。初期CD-Rが2008年12月リリースとの記述、作品の流通情報。
+- `src_006`：Billboard JAPAN, [stars in video game 商品情報](https://www.billboard-japan.com/goods/detail/86454)（既存出典を2026-07-11参照）。発売日、CD、KITI-003。
+- `src_007`：HMV&BOOKS online, [TEMPESTAS](https://www.hmv.co.jp/artist_oono-yuuki_000000000433408/item_TEMPESTAS_5074188)（2026-07-11確認）。発売日、品番、参加者の紹介。
+- `src_008`：駿河屋, [TEMPESTAS](https://www.suruga-ya.jp/product/detail/220154233)（既存出典を2026-07-11参照）。曲順、発売日、品番。
+- `src_009`：CGCG Publishing, [Live at Nanahari](https://cgcgpub.bandcamp.com/album/live-at-nanahari)（2026-07-11確認）。配信日、録音日、曲順、演奏者。
+- `src_010`：HMV&BOOKS online, [GREENISH BLUE, BLUISH GREEN発売告知](https://www.hmv.co.jp/news/article/231018127/)（2026-07-11確認）。2023年作の発売情報。
+- `src_011`：Amazon Music, [GREENISH BLUE, BLUISH GREEN](https://music.amazon.co.jp/albums/B0CLLBKR25)（2026-07-11確認）。10曲の曲順。
+- `src_012`：Apple Music, [Surfin' (Longboard ver.)](https://music.apple.com/jp/album/surfin-longboard-ver-single/1780060217)（既存補足出典を2026-07-11参照）。配信日。
+- `src_013`：TuneCore Japan, [凍れる / 道の幽霊](https://linkco.re/xGpTd5Bx?lang=ja)（2026-07-11確認）。曲順、作家・演奏者クレジット。
+- `src_014`：oono yuuki band, [まわり道、風の三角](https://oonoyuukiband.bandcamp.com/album/mawari-michi-kaze-no-sankaku)（2026-07-11確認）。発売日、曲順、全クレジット。
+- `src_015`：BRIDGE INC., [まわり道、風の三角（LHCD004）](https://bridge-inc.net/?pid=186378728)（2026-07-11確認）。CD品番、LP版の流通参照。
+- `src_016`：OTOTOY, [新ALティザー・先行SG告知](https://ototoy.jp/news/123862)（2026-07-11確認）。ティザーの実態、先行配信。
+- `src_017`：YouTube検索（`oono yuuki band`、各作品・曲名、2026-07-11）。公式MV／リリックビデオの不在確認。検索結果は再現不能なため補助記録として扱う。
+- `src_018`：Open Room, [まわり道、風の三角 LP](https://payid.jp/item/114021368)（2026-07-13確認）。販売ページに記載された`LHLP004`の発売日、Side A／Bの曲順、作品・制作クレジット。
+- `src_019`：Lemon House Inc.公式YouTubeチャンネル、[動画一覧](https://www.youtube.com/@lemonhouseinc.4719/videos)、[Barei](https://www.youtube.com/watch?v=CKcBIR1arUo)、[io](https://www.youtube.com/watch?v=2esKPnKobXk)、[O](https://www.youtube.com/watch?v=DlSn4SPhnUc)（2026-07-13確認）。動画タイトル、投稿先、公開日、説明欄の映像制作クレジット。動画一覧でティザー・ライブ映像も確認。

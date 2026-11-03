@@ -1,0 +1,30 @@
+# Exclude known local data; new shared files and directories remain visible.
+# These roots are local-only, including their README files.
+/fromGPT/
+/exports/
+/publishing/
+/bk/
+/.local/
+/.cosense-browser-profile/
+
+# Unverified original inputs and superseded editorial placeholders.
+/research/legacy/
+/editorial/release-progress.md
+/editorial/release-workflow.md
+
+# Runtime data and editor/OS metadata, even inside public directories.
+node_modules/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.log
+*.pid
+*.tmp
+*.bak
+*.bk
+*~
+__pycache__/
+*.pyc
+.cache/
