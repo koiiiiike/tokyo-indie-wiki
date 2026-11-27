@@ -1,7 +1,11 @@
 import { lstat, readFile, readdir, realpath } from "node:fs/promises";
 import path from "node:path";
 
-const managementFiles = new Set(["readme.md", "agents.md"]);
+// Repository guides that live beside articles but are never Cosense pages.
+// AGENTS.md and CLAUDE.md are agent instructions; README.md is an index.
+const managementFiles = new Set(["readme.md", "agents.md", "claude.md"]);
+
+export const isManagementFile = (filename) => managementFiles.has(path.basename(filename).toLowerCase());
 
 export async function assertArticlePath(filename, root = process.cwd()) {
   const absolute = path.resolve(root, filename);
@@ -10,7 +14,7 @@ export async function assertArticlePath(filename, root = process.cwd()) {
   if (!relative || relative === ".." || relative.startsWith(`..${path.sep}`) || path.isAbsolute(relative)) {
     throw new Error(`Only files below articles/ can be converted or published: ${filename}`);
   }
-  if (path.extname(absolute).toLowerCase() !== ".md" || managementFiles.has(path.basename(absolute).toLowerCase())) {
+  if (path.extname(absolute).toLowerCase() !== ".md" || isManagementFile(absolute)) {
     throw new Error(`Not an article Markdown file: ${filename}`);
   }
   const info = await lstat(absolute);
@@ -41,7 +45,7 @@ export async function collectArticleFiles(targets = ["articles"], { root = proce
     }
     const files = [];
     for (const entry of await readdir(absolute, { withFileTypes: true })) {
-      if (managementFiles.has(entry.name.toLowerCase())) continue;
+      if (isManagementFile(entry.name)) continue;
       if (entry.isDirectory() && recursive) files.push(...await collect(path.join(absolute, entry.name), false));
       else if (entry.isFile() && path.extname(entry.name).toLowerCase() === ".md") files.push(await assertArticlePath(path.join(absolute, entry.name), root));
       else if (entry.isSymbolicLink()) throw new Error(`Symbolic links are not article targets: ${path.join(absolute, entry.name)}`);

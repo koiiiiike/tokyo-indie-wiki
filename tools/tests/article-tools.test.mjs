@@ -60,9 +60,11 @@ test("conversion dry-run needs no md2sb and explicit directories obey the same e
   await put(root, "articles/artists/a.md", "# A\n");
   await put(root, "articles/artists/README.md", "# Index\n");
   await put(root, "articles/AGENTS.md", "# Rules\n");
+  await put(root, "articles/events/CLAUDE.md", "@AGENTS.md\n");
   const result = await exec(process.execPath, ["tools/convert-to-cosense.mjs", "--dry-run", "articles"], { cwd: root });
   assert.equal(result.stdout, "articles/artists/a.md\n1 file(s)\n");
   await assert.rejects(exec(process.execPath, ["tools/convert-to-cosense.mjs", "--dry-run", "articles/AGENTS.md"], { cwd: root }), /Not an article/);
+  await assert.rejects(exec(process.execPath, ["tools/convert-to-cosense.mjs", "--dry-run", "articles/events/CLAUDE.md"], { cwd: root }), /Not an article/);
   await absent(path.join(root, "exports"));
 });
 
@@ -114,6 +116,7 @@ for (const [script, directory, args] of publishers) {
     await put(root, `${directory}/b.md`, "# Same\nOther\n");
     await put(root, `${directory}/README.md`, "# Index\n");
     await put(root, `${directory}/AGENTS.md`, "# Rules\n");
+    await put(root, `${directory}/CLAUDE.md`, "@AGENTS.md\n");
     await assert.rejects(run(), /Duplicate Cosense titles/);
     await absent(path.join(root, "cli-calls.log"));
     await absent(path.join(root, "exports"));

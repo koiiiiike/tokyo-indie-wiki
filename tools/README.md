@@ -20,12 +20,13 @@ npm run check
 `npm run docs:check`は、`.gitignore`に従って公開対象のMarkdownを読み取り、次を確認する。新しい共有フォルダも自動的に対象にし、子フォルダの`.gitignore`も適用する。Git初期化前でも実行できる。
 
 - Markdownのファイルリンク・画像参照の実在と大文字・小文字。参照形式のリンクや括弧・空白を含むファイル名も解釈し、コード例のリンク文字列は対象にしない。
-- 記事のH1とページ名の重複。管理用のREADME・AGENTSは記事から除外する。
+- 記事のH1とページ名の重複。管理用のREADME・AGENTS・CLAUDEは記事から除外する。
+- 記事本文の内部リンク`[ページ名]`が[内部リンク一覧](../editorial/internal-links.md)に掲載されていること。コード、インラインコード、YouTube埋め込み行は対象外。一覧にあって記事で未使用のページ名はエラーにしない。
 - 作品・楽曲の各正本が、保存先アーティストのREADMEから相対Markdownリンクで参照されること。その他の記事は、最も近い上位READMEから参照されること。分類や索引がコード表記だけでリンクされていない場合は、記事参照として数えない。
 - 索引の`記事数：N件`と、固有の正本パス数の一致。共同名義の記事は参照先を数え、本文の複製を要求しない。
 - 現行の案内・手順にある`npm run`のコマンド名と`package.json`の一致。
 
-問題があればファイル名・行番号を表示し、終了コード`1`を返す。記事0件もエラーとする。生成物の保存、外部URLへの通信、Cosense CLIの呼び出しは行わない。外部URLの生存、同一ファイル内の見出しアンカー、HTML内のリンク、Wiki記法の未作成ページ、事実や出典の妥当性は検査しない。
+問題があればファイル名・行番号を表示し、終了コード`1`を返す。記事0件もエラーとする。生成物の保存、外部URLへの通信、Cosense CLIの呼び出しは行わない。外部URLの生存、同一ファイル内の見出しアンカー、HTML内のリンク、Wiki記法のリンク先ページがCosenseに実在するか、事実や出典の妥当性は検査しない。
 
 調査記録からGit対象外の入力原本を指すリンクは来歴として件数を表示し、原本のないcloneでも検査できるようにする。他の文書からGit対象外へのファイルリンクはエラーとする。適用先を基準に書かれたイベント調査テンプレートの3リンクは、対応する元テンプレートの実在を確認する。これらの対応は`document-checks.mjs`に記載している。
 
@@ -81,13 +82,13 @@ npm run music:check -- --artist dygl
 
 変換エンジンにはMITライセンスの[`md2sb`](https://github.com/pastak/scrapbox-converter/tree/master/packages/md2sb)を使用する。依存パッケージはWikiのルートで`npm ci`により準備する。
 
-全記事の変換を明示的に依頼された場合は、次を実行する。`README.md`と`AGENTS.md`を除く`articles/`内のMarkdownが対象になる。`npm run cosense:all`も同じ対象を選ぶ。
+全記事の変換を明示的に依頼された場合は、次を実行する。`README.md`・`AGENTS.md`・`CLAUDE.md`を除く`articles/`内のMarkdownが対象になる。`npm run cosense:all`も同じ対象を選ぶ。
 
 ```sh
 npm run cosense
 ```
 
-特定のファイルまたはディレクトリを指定する場合は、パスを引数に渡す。ディレクトリ指定でも`README.md`と`AGENTS.md`は除外する。管理文書の明示指定、`articles/`外の指定、空の対象、H1ページ名の重複は変換前にエラーになる。変換・投稿は同じ記事選別処理を使用する。
+特定のファイルまたはディレクトリを指定する場合は、パスを引数に渡す。ディレクトリ指定でも`README.md`・`AGENTS.md`・`CLAUDE.md`は除外する。管理文書の明示指定、`articles/`外の指定、空の対象、H1ページ名の重複は変換前にエラーになる。変換・投稿は同じ記事選別処理を使用する。
 
 ```sh
 npm run cosense -- articles/artists/cero.md
@@ -130,7 +131,7 @@ npm run publish -- --dry-run articles/about-this-wiki.md
 
 ## 全アーティスト記事の一括公開
 
-`articles/artists/`直下の全記事（`README.md`と`AGENTS.md`を除く）を変換し、既存ページの確認結果と投稿予定を表示する。記事数は固定しない。空の対象やページ名の重複は通信・保存前にエラーになる。
+`articles/artists/`直下の全記事（`README.md`・`AGENTS.md`・`CLAUDE.md`を除く）を変換し、既存ページの確認結果と投稿予定を表示する。記事数は固定しない。空の対象やページ名の重複は通信・保存前にエラーになる。
 
 ```sh
 npm run publish:artists -- --dry-run
@@ -146,7 +147,7 @@ npm run publish:artists
 
 ## 全記事の一括公開
 
-`README.md`と`AGENTS.md`を除く`articles/`配下の全記事を投稿する。Cosenseはページ名がプロジェクト内で一意であるため、投稿前に全H1タイトルの重複を検査する。
+`README.md`・`AGENTS.md`・`CLAUDE.md`を除く`articles/`配下の全記事を投稿する。Cosenseはページ名がプロジェクト内で一意であるため、投稿前に全H1タイトルの重複を検査する。
 
 ```sh
 npm run publish:all -- --dry-run
@@ -159,7 +160,7 @@ npm run publish:all
 
 ## アルバム・楽曲記事の一括公開
 
-アルバムと公式映像対象楽曲の記事だけを投稿する場合は、専用コマンドを使う。`articles/releases/`と`articles/songs/`以下が対象で、`README.md`と`AGENTS.md`は除外する。共同名義の楽曲も本文の正本は一つとし、投稿時だけ特例で重複を除外する仕組みは使わない。
+アルバムと公式映像対象楽曲の記事だけを投稿する場合は、専用コマンドを使う。`articles/releases/`と`articles/songs/`以下が対象で、`README.md`・`AGENTS.md`・`CLAUDE.md`は除外する。共同名義の楽曲も本文の正本は一つとし、投稿時だけ特例で重複を除外する仕組みは使わない。
 
 ```sh
 npm run publish:music -- --dry-run

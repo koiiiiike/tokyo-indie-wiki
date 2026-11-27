@@ -2,7 +2,7 @@
 
 - 対象ID：
 - 調査日：
-- 調査担当：Codex
+- 調査担当：
 - 現行の作品索引：`research/artists/<slug>/music/release-index.md`（存在する場合）
 - 現行の版・仕様索引：`research/artists/<slug>/music/edition-index.md`（存在する場合）
 - 参照した旧一覧：`research/artists/<slug>/discography.md`など（使用した場合）

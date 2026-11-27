@@ -12,6 +12,9 @@
 /editorial/release-progress.md
 /editorial/release-workflow.md
 
+# Personal Claude Code settings; the shared .claude/settings.json stays visible.
+/.claude/settings.local.json
+
 # Runtime data and editor/OS metadata, even inside public directories.
 node_modules/
 .DS_Store
