@@ -173,6 +173,7 @@
 - [ ] 変更・中止・延期
 ### 注意点
 - 告知・実施の別：`held`。後年の主催者アーカイブを開催実施の根拠とする。掲載された全出演名義が当日実演したことを一律に意味しない。
+- 2026-11-28の再閲覧で、#1（2009-01-30、渋谷LUSH）、#2（2009-06-12、渋谷LUSH・HOME）、#9（2012-11-10、新宿LOFT、THE ROLLING BOREDOM）も番号・日付・会場・出演者付きで掲載されていることを確認した。各回の出演者は既存の告知資料（source_002、source_005、source_013）と一致する。#12は掲載されていない。番号のない回として、[DRIVE TO 2010] 東京BOREDOM×クレイジーミッドナイト79（2009-10-11、新宿LOFT）、東京BOREDOM in 東京大学 2010とAFTER PARTY、東京BOREDOM × SPACERUNAWAY（2010-12-18）、スピンオフ企画neu! neu! neu!（2011-02-11）、Tokyo BOREDOM in Kyoto（2011-07-23〜24）、台湾BOREDOM vol.1・vol.2も掲載されている。
 
 ## source_016
 - 資料名：[LIVE REPORT 8.15 世界同時多発フェスティバルFUKUSHIMA!](https://ototoy.jp/feature/2011091601)
@@ -356,3 +357,23 @@
 - [x] 出演予定
 ### 注意点
 - 告知・実施の別：告知記事。
+
+## source_021
+- 資料名：[P-iPLE - Madagascar (Tokyo Boredom 2017/6/17)](https://www.youtube.com/watch?v=uZjCaZDXTng)
+- 発行者・運営者：Call And Response Records
+- 資料種別：`other`（レーベルによるライブ映像）
+- 公開日：2017-06-19
+- URL：https://www.youtube.com/watch?v=uZjCaZDXTng
+- アーカイブURL：なし
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：#12
+### 直接確認できる内容
+- P-iPLEの「Madagascar」のライブ映像。説明文は、秋葉原のClub GoodmanとIkeBECKで行われたTokyo Boredomのイベントでの演奏と記す。題名に2017/6/17とある。
+### この資料が支える区分
+- [x] 実施確認
+- [x] 出演者の実演
+### 注意点
+- 告知・実施の別：`held`。
+- P-iPLEは、音楽ナタリー（2017-05-15）とCINRA（source_008）の出演者告知には含まれない。告知後の追加か、別枠での出演かは未確認。
+- 映像の内容は題名と説明文で確認し、映像の全編は視聴していない。
+
