@@ -340,3 +340,77 @@
 - [x] 企画意図・特徴
 ### 注意点
 - 個人ブログによる参加記録。出演者全員の確定はsource_0005と併用する。
+
+## source_0021
+- 資料名：[月刊ウォンブ！ スケジュール](https://web.archive.org/web/20141110001616/http://gekkanwomb.com/schedule.html)
+- 発行者・運営者：月刊ウォンブ！（公式サイト gekkanwomb.com）
+- 資料種別：`official_announcement`
+- 公開日：未確認（取得版は2014-11-10保存。月別画像は2015年保存版から取得）
+- URL：http://gekkanwomb.com/schedule.html
+- アーカイブURL：https://web.archive.org/web/20141110001616/http://gekkanwomb.com/schedule.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2013年1月〜12月の全12回
+### 直接確認できる内容
+- 月別の画像（_src/sc221〜sc2022/sign.png）に各回の日付・LIVE・DJを掲載する。1月29日：Alfred Beach Sandal、シャムキャッツ、ミツメ。2月26日：鴨田潤、スカート、森は生きている、○（青葉市子×平賀さち枝）。3月26日：オオルタイチ、柴田聡子、どついたるねん、やけのはら＋ドリアン＋VIDEOTAPEMUSIC。4月30日：oono yuuki(band set)、環ROY×U-zhaan×蓮沼執太、mmm。5月28日：ショピン、伴瀬朝彦、ランタンパレード、the legendary chang-take group。6月25日：Wedance(韓国)、鬼の右腕、チムニィ、Hei Tanaka。7月30日：NRQ feat.Okyon、ザ・なつやすみバンド、Hara Kazutoshi、嫁入りランド。8月27日：厚海義朗トリオ、ジオラマシーン、シャンソンシゲル、ホナガヨウコ。9月24日：思い出野郎Aチーム、七尾旅人、藤井洋平 & The VERY Sensitive Citizens of TOKYO。10月29日：王舟、片想い、Gellers、三輪二郎＆マザー・コンプレックス。11月26日：cero、VIDEOTAPEMUSIC、ホライズン山下宅配便。12月24日：【カラオケ紅白歌合戦】出演者多数。
+- DJは全回BIOMAN、マイケルJフォクス。共通の掲載としてPA：Nancy、VJ：SphinkS and michel。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`（開催後も残る公式の一覧。各回の実施は示さない）。
+- 画像は2026-11-28に取得して目視で読み取った。VJの表記は公式では「michel」で、source_0015・0016・0019の「mitchel」と異なる（conflict_0001）。
+
+## source_0022
+- 資料名：[月刊ウォンブ！ フォトギャラリー](https://web.archive.org/web/20141119092631/http://gekkanwomb.com/photo.html)
+- 発行者・運営者：月刊ウォンブ！（公式サイト gekkanwomb.com）
+- 資料種別：`official_announcement`
+- 公開日：未確認（取得版は2014-11-19保存）
+- URL：http://gekkanwomb.com/photo.html
+- アーカイブURL：https://web.archive.org/web/20141119092631/http://gekkanwomb.com/photo.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2013年1月〜11月
+### 直接確認できる内容
+- 月別の写真ページ photo01〜photo11 へのリンク。11月分の見出し画像（_src/sc2014/sign.png）は「11月号」。
+### この資料が支える区分
+- [x] 実施確認
+- [x] その他：11月開催回の呼称
+### 注意点
+- 告知・実施の別：`held`（開催後の写真記録）。各月の写真ページ本文は確認していない。12月（終刊号）のページはない。
+- 「11月号」の表記は開催後の掲載で、開催前の告知での使用は未確認。
+
+## source_0023
+- 資料名：[音楽（ホナガヨウコ 作品）](https://web.archive.org/web/20200511030635/http://www.honagayoko.com/works/music.html)
+- 発行者・運営者：ホナガヨウコ（公式サイト）
+- 資料種別：`other`
+- 公開日：未確認（取得版は2020-05-11保存。終刊号の項目は2014-11の保存版にはない）
+- URL：http://www.honagayoko.com/works/music.html
+- アーカイブURL：https://web.archive.org/web/20200511030635/http://www.honagayoko.com/works/music.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2013年8月号、終刊号
+### 直接確認できる内容
+- 「『月刊ウォンブ8月号』に出演しました」（2013/8/27）。
+- 「『月刊ウォンブ終刊号』に出演しました」（2013/12/24）。【カラオケ紅白歌合戦】、ライブ演奏はなく全てカラオケとの告知文を転記する。
+### この資料が支える区分
+- [x] 実施確認
+- [x] 出演者の実演
+### 注意点
+- 告知・実施の別：`held`（出演者本人の事後の記録）。終刊号の出演者一覧は告知文の転記で、当日の各出演者の出演は示さない。
+
+## source_0024
+- 資料名：[笑ってバイとも（BIOMAN）](https://web.archive.org/web/20150226073437/http://warattebaitomo.tumblr.com/)
+- 発行者・運営者：BIOMAN（同イベントのDJ）のtumblr
+- 資料種別：`social_post`
+- 公開日：2014-03-28（記事。取得版は2015-02-26保存のトップ）
+- URL：http://warattebaitomo.tumblr.com/post/80969166449
+- アーカイブURL：https://web.archive.org/web/20150226073437/http://warattebaitomo.tumblr.com/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2013年11月開催回
+### 直接確認できる内容
+- ホライズン山下宅配便が、VIDEOTAPEMUSIC、ceroとともに「月刊ウォンブ」11月号でトリを務め、片岡シン（片想い）が飛び入りした場面があったと記す。
+### この資料が支える区分
+- [x] 実施確認
+- [x] 出演者の実演
+- [x] その他：11月開催回の呼称
+### 注意点
+- 告知・実施の別：`held`（出演者の事後の記録）。
+
