@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=_EA6O0PMeqY]
 
-「ANOTHER NEW YEAR」は、[Homecomings]の楽曲。2015年の同名シングルに初出した。
+ANOTHER NEW YEARは、[Homecomings]の楽曲。2015年の同名シングルに初出した。
 
 ## 公式映像
 

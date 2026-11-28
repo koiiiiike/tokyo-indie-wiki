@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=ouef18CtxFU]
 
-「魚の骨 鳥の羽根」は、[cero]の楽曲。初出は[POLY LIFE MULTI SOUL (アルバム)]である。
+魚の骨 鳥の羽根は、[cero]の楽曲。初出は[POLY LIFE MULTI SOUL (アルバム)]である。
 
 ## 初出
 

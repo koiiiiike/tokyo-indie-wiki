@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=IjVGgt3BnCY]
 
-「Vampire」は、[Awesome City Club]の楽曲。2016年3月18日に[Vampire (Awesome City Club)]で発表された。
+Vampireは、[Awesome City Club]の楽曲。2016年3月18日に[Vampire (Awesome City Club)]で発表された。
 
 ## 公式映像
 

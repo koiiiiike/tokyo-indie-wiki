@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=1mSkz0NDc6E]
 
-「光の庭と魚の夢」は、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
+光の庭と魚の夢は、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
 
 ## 公式映像
 

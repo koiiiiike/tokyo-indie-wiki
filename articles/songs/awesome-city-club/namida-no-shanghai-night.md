@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=vtEQWhhZMuE]
 
-「涙の上海ナイト」は、[Awesome City Club]の楽曲。2015年4月8日に[Awesome City Tracks]で発表された。
+涙の上海ナイトは、[Awesome City Club]の楽曲。2015年4月8日に[Awesome City Tracks]で発表された。
 
 ## 公式映像
 

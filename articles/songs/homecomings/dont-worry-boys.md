@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=BVE40MZNs6E]
 
-「DON'T WORRY BOYS」は、[Homecomings]の楽曲。[SALE OF BROKEN DREAMS]に初出した。
+DON'T WORRY BOYSは、[Homecomings]の楽曲。[SALE OF BROKEN DREAMS]に初出した。
 
 ## 初出
 

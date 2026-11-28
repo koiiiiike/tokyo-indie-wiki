@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=cb7hXvbMiJI]
 
-「Here」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Hereは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

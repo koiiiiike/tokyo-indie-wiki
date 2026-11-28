@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=JHDIX-RNgSY]
 
-「夏の午後はコバルト」は、[Awesome City Club]の楽曲。2021年7月6日に[夏の午後はコバルト]で発表された。
+夏の午後はコバルトは、[Awesome City Club]の楽曲。2021年7月6日に[夏の午後はコバルト]で発表された。
 
 ## 公式映像
 

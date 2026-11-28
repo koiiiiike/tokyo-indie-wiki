@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=U3oN0ZR2nSo]
 
-「アイオライト」は、[Awesome City Club]の楽曲。2023年4月19日に[アイオライト]で発表された。
+アイオライトは、[Awesome City Club]の楽曲。2023年4月19日に[アイオライト]で発表された。
 
 ## 公式映像
 

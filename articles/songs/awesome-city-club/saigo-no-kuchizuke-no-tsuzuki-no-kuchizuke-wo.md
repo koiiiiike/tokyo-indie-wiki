@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=e4QzKKKSdEM]
 
-「最後の口づけの続きの口づけを」は、[Awesome City Club]の楽曲。2020年7月8日に[Grow apart]で発表された。
+最後の口づけの続きの口づけをは、[Awesome City Club]の楽曲。2020年7月8日に[Grow apart]で発表された。
 
 ## 公式映像
 

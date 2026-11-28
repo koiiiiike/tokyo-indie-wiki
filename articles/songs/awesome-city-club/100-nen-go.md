@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=A7fOlTEA9Wk]
 
-「100年後の僕たちへ」は、[Awesome City Club]の楽曲。2025年12月24日に[100年後の僕たちへ]で発表された。
+100年後の僕たちへは、[Awesome City Club]の楽曲。2025年12月24日に[100年後の僕たちへ]で発表された。
 
 ## 公式映像
 

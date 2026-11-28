@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=1cPDfYbLZu0]
 
-「ファンファーレ」は、[Awesome City Club]の楽曲。2025年11月5日に[ファンファーレ (Awesome City Club)]で発表された。
+ファンファーレは、[Awesome City Club]の楽曲。2025年11月5日に[ファンファーレ (Awesome City Club)]で発表された。
 
 ## 公式映像
 

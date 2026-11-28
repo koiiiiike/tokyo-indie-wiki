@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=lfETQNfBAD4]
 
-「Summer Soul」は、[cero]の楽曲。初出は[Obscure Ride]で、同年に12インチ・アナログ盤も発売された。
+Summer Soulは、[cero]の楽曲。初出は[Obscure Ride]で、同年に12インチ・アナログ盤も発売された。
 
 ## 初出
 

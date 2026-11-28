@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=quthO82MU7w]
 
-「Blue Hour」は、[Homecomings]の楽曲。[WHALE LIVING (アルバム)]に初出した。
+Blue Hourは、[Homecomings]の楽曲。[WHALE LIVING (アルバム)]に初出した。
 
 ## 初出
 

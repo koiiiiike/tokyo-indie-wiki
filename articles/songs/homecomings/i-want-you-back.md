@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Gy4Mw43qDYo]
 
-「I Want You Back」は、[Homecomings]の楽曲。2013年の同名7インチ・シングルに初出し、[Somehow, Somewhere]にも収録された。
+I Want You Backは、[Homecomings]の楽曲。2013年の同名7インチ・シングルに初出し、[Somehow, Somewhere]にも収録された。
 
 ## 公式映像
 

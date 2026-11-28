@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=cOvbp-JRkRI]
 
-「Good Morning」は、[Awesome City Club]の楽曲。2022年4月20日に[Good Morning]で発表された。
+Good Morningは、[Awesome City Club]の楽曲。2022年4月20日に[Good Morning]で発表された。
 
 ## 公式映像
 

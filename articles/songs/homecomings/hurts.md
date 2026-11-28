@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=d5KDwrzODX0]
 
-「HURTS」は、[Homecomings]の楽曲。2015年の同名シングルに初出し、[SALE OF BROKEN DREAMS]にも収録された。
+HURTSは、[Homecomings]の楽曲。2015年の同名シングルに初出し、[SALE OF BROKEN DREAMS]にも収録された。
 
 ## 公式映像
 

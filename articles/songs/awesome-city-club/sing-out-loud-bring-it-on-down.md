@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Z43J-Ek_0UA]
 
-「Sing out loud,Bring it on down」は、[Awesome City Club]の楽曲。2021年2月10日に[Grower]で発表された。
+Sing out loud,Bring it on downは、[Awesome City Club]の楽曲。2021年2月10日に[Grower]で発表された。
 
 ## 公式映像
 

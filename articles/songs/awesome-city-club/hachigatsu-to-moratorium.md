@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=C8w0WAseQZA]
 
-「8月とモラトリー」は、[Awesome City Club]の楽曲。2018年8月22日に[8月とモラトリー]で発表された。
+8月とモラトリーは、[Awesome City Club]の楽曲。2018年8月22日に[8月とモラトリー]で発表された。
 
 ## 公式映像
 

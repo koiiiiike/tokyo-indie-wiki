@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=mmGH7BEyI6s]
 
-「i care」は、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
+i careは、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
 
 ## 公式映像
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=u1A53wFN9A0]
 
-「Cakes」は、[Homecomings]の楽曲。2019年の同名EPに初出し、[Moving Days]にはAlbum Versionが収録された。
+Cakesは、[Homecomings]の楽曲。2019年の同名EPに初出し、[Moving Days]にはAlbum Versionが収録された。
 
 ## バージョン
 

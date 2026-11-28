@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=yLhPEOdwbyY]
 
-「Setting Sail 〜 モダンラブ・東京 〜」は、[Awesome City Club]の楽曲。2022年10月21日に[Setting Sail 〜 モダンラブ・東京 〜]で発表された。
+Setting Sail 〜 モダンラブ・東京 〜は、[Awesome City Club]の楽曲。2022年10月21日に[Setting Sail 〜 モダンラブ・東京 〜]で発表された。
 
 ## 公式映像
 

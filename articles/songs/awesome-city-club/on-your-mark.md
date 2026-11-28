@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=8svyIS5Ifgw]
 
-「On Your Mark」は、[Awesome City Club]の楽曲。2022年2月21日に[On Your Mark]で発表された。
+On Your Markは、[Awesome City Club]の楽曲。2022年2月21日に[On Your Mark]で発表された。
 
 ## 公式映像
 

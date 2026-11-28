@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Dm-O8f3_Swc]
 
-「深海」は、[Awesome City Club]の楽曲。2025年5月7日に[深海]で発表された。
+深海は、[Awesome City Club]の楽曲。2025年5月7日に[深海]で発表された。
 
 ## 公式映像
 

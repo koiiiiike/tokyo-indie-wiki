@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=f8D9-sa2piI]
 
-「Songbirds」は、[Homecomings]の楽曲。2018年の同名シングルに初出し、[WHALE LIVING (アルバム)]にも収録された。
+Songbirdsは、[Homecomings]の楽曲。2018年の同名シングルに初出し、[WHALE LIVING (アルバム)]にも収録された。
 
 ## 公式映像
 

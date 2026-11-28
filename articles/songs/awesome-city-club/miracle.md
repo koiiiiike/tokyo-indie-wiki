@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=IxfhdO40NbU]
 
-「Miracle」は、[Awesome City Club]の楽曲。2025年10月8日に[Miracle]で発表された。
+Miracleは、[Awesome City Club]の楽曲。2025年10月8日に[Miracle]で発表された。
 
 ## 公式映像
 

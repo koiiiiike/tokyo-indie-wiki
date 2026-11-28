@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=nO3K2bIQEKs]
 
-「PERFECT SOUNDS FOREVER」は、[Homecomings]の楽曲。[SALE OF BROKEN DREAMS]に初出した。
+PERFECT SOUNDS FOREVERは、[Homecomings]の楽曲。[SALE OF BROKEN DREAMS]に初出した。
 
 ## 初出
 

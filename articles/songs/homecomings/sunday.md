@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=kDI1G9GCh0g]
 
-「Sunday」は、[Homecomings]の楽曲。[Homecoming with me?]に初出した。
+Sundayは、[Homecomings]の楽曲。[Homecoming with me?]に初出した。
 
 ## 公式映像
 

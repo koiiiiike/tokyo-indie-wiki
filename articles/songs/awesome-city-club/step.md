@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=ueiGdKlp-v0]
 
-「STEP !」は、[Awesome City Club]の楽曲。2025年4月8日に[STEP !]で発表された。
+STEP !は、[Awesome City Club]の楽曲。2025年4月8日に[STEP !]で発表された。
 
 ## 公式映像
 

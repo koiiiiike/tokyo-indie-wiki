@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=c_SLGBJgDNE]
 
-「Orphans」は、[cero]の楽曲。2014年のシングル『Orphans / 夜去』に初出し、[Obscure Ride]にも収録された。
+Orphansは、[cero]の楽曲。2014年のシングル『Orphans / 夜去』に初出し、[Obscure Ride]にも収録された。
 
 ## 初出
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=bsG8bC-lV4Q]
 
-「Moon Shaped」は、[Homecomings]の楽曲。2024年の配信シングルに初出し、[see you, frail angel. sea adore you.]にも収録された。
+Moon Shapedは、[Homecomings]の楽曲。2024年の配信シングルに初出し、[see you, frail angel. sea adore you.]にも収録された。
 
 ## 公式映像
 

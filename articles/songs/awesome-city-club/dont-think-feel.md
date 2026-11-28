@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=EzLFdxsjmrQ]
 
-「Don’t Think, Feel」は、[Awesome City Club]の楽曲。2016年4月15日に[Don’t Think, Feel]で発表された。
+Don’t Think, Feelは、[Awesome City Club]の楽曲。2016年4月15日に[Don’t Think, Feel]で発表された。
 
 ## 公式映像
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=LgIoqxvwnVA]
 
-「cosmos」は、[Awesome City Club]の楽曲。2025年6月18日に[cosmos (Awesome City Club)]で発表された。
+cosmosは、[Awesome City Club]の楽曲。2025年6月18日に[cosmos (Awesome City Club)]で発表された。
 
 ## 公式映像
 

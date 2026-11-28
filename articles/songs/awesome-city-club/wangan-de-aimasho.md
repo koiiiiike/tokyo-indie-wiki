@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=zZRx4rlM-hY]
 
-「湾岸で会いましょう feat.PES」は、[Awesome City Club]の楽曲。2021年2月10日に[Grower]で発表された。
+湾岸で会いましょう feat.PESは、[Awesome City Club]の楽曲。2021年2月10日に[Grower]で発表された。
 
 ## 公式映像
 

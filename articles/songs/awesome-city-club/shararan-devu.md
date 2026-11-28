@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=UiM0mu10hTw]
 
-「シャラランデヴー」は、[Awesome City Club]の楽曲。2024年10月23日に[シャラランデヴー]で発表された。
+シャラランデヴーは、[Awesome City Club]の楽曲。2024年10月23日に[シャラランデヴー]で発表された。
 
 ## 公式映像
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=QKQlZ0XMRgc]
 
-「Hull Down」は、[Homecomings]の楽曲。[WHALE LIVING (アルバム)]に初出した。
+Hull Downは、[Homecomings]の楽曲。[WHALE LIVING (アルバム)]に初出した。
 
 ## 初出
 

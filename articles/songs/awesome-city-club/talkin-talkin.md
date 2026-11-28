@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=U9zpveLqOi8]
 
-「Talkin' Talkin'」は、[Awesome City Club]の楽曲。2023年3月8日に[Talkin' Talkin']で発表された。
+Talkin' Talkin'は、[Awesome City Club]の楽曲。2023年3月8日に[Talkin' Talkin']で発表された。
 
 ## 公式映像
 

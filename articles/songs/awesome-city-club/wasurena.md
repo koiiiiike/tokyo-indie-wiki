@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=zkZARKFuzNQ]
 
-「勿忘」は、[Awesome City Club]の楽曲。2021年1月27日に[勿忘]で発表された。
+勿忘は、[Awesome City Club]の楽曲。2021年1月27日に[勿忘]で発表された。
 
 ## 公式映像
 

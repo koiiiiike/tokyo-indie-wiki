@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=f191jgQX1UA]
 
-「US / アス」は、[Homecomings]の楽曲。[New Neighbors]に初出した。
+US / アスは、[Homecomings]の楽曲。[New Neighbors]に初出した。
 
 ## 初出
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=mxXsRi3XkFs]
 
-「Herge」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Hergeは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

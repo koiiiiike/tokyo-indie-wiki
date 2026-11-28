@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=6KOlXm6WO5s]
 
-「SUNNY GIRL」は、[Awesome City Club]の楽曲。2018年6月27日に[SUNNY GIRL]で発表された。
+SUNNY GIRLは、[Awesome City Club]の楽曲。2018年6月27日に[SUNNY GIRL]で発表された。
 
 ## 公式映像
 

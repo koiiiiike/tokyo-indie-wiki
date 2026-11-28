@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=_4iEBJbQg_M]
 
-「ラプス」は、[Homecomings]の楽曲。[New Neighbors]に初出した。
+ラプスは、[Homecomings]の楽曲。[New Neighbors]に初出した。
 
 ## 初出
 
