@@ -14,7 +14,7 @@
 ## 収録曲
 
 1. [アニス＆ラカンカのテーマ / Theme for Aniss and Lacanca]
-2. [Rainbow]
+2. [Rainbow (mmm)]
 3. [Cherry Drive (Ode to J-POP)]
 4. [New Journey]
 5. [abstract days]

@@ -1,4 +1,4 @@
-# Catch The One
+# Catch The One (アルバム)
 
 [Awesome City Club]が2018年12月19日に発表したアルバム。全10曲を収録する。
 

@@ -1,4 +1,4 @@
-# My Favorite Things
+# My Favorite Things (柴田聡子)
 
 [柴田聡子]が2024年10月23日に発表したアルバム。AWDR/LR2からCDで発売された。
 

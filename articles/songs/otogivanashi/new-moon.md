@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=JrRTd19hJgM]
 
-NEW MOONは、[おとぎ話]の楽曲。初出は[REALIZE (おとぎ話のアルバム)]である。
+NEW MOONは、[おとぎ話]の楽曲。初出は[REALIZE (アルバム)]である。
 
 ## 公式映像
 

@@ -1,4 +1,4 @@
-# Shadow
+# Shadow (DYGL)
 
 [https://www.youtube.com/watch?v=ka3lQl53Q2E]
 
@@ -6,7 +6,7 @@ Shadowは、[DYGL]の楽曲。2023年12月13日にEasy Enoughから配信シン�
 
 ## 初出
 
-- [Shadow]
+- [Shadow (DYGL)]
   - 2023年12月13日
   - 1曲目
 

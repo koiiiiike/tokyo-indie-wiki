@@ -14,11 +14,11 @@
 1. [9 teeth picabia]
 2. [Buscape]
 3. [Colorado]
-4. [M]
-5. [Locomotion]
+4. [M (GELLERS)]
+5. [Locomotion (GELLERS)]
 6. [Pink Hawaiian Moon]
 7. [Sugar]
-8. [Niwatori (GELLERSの楽曲)]
+8. [Niwatori (GELLERS)]
 
 ## 制作クレジット
 

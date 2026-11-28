@@ -1,4 +1,4 @@
-# WINDORGAN
+# WINDORGAN (アルバム)
 
 [Yogee New Waves]が2021年10月13日に発表したアルバム。全12曲を収録する。
 

@@ -19,7 +19,7 @@
 4. [boat]
 5. [uguisu]
 6. [ill communication]
-7. [New Song]
+7. [New Song (王舟)]
 8. [My first ragtime]
 9. [windy]
 10. [とうもろこし畑]

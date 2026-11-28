@@ -15,7 +15,7 @@
 
 1. [パラドックス]
 2. [Gimme]
-3. [Get Back]
+3. [Get Back (LUCKY TAPES)]
 4. [BITTER!]
 5. [ギルド]
 6. [脚本]
@@ -26,7 +26,7 @@
 
 ## 発表と展開
 
-- [BITTER!]の公式リリックビデオ、[Get Back]、[ナイトダイバー]、[Gimme]の公式ミュージックビデオが公開された。
+- [BITTER!]の公式リリックビデオ、[Get Back (LUCKY TAPES)]、[ナイトダイバー]、[Gimme]の公式ミュージックビデオが公開された。
 
 ## 出典
 

@@ -1,4 +1,4 @@
-# WHALE LIVING
+# WHALE LIVING (アルバム)
 
 [Homecomings]が2018年10月24日に発表した3rdアルバム。CDとLPで発売され、全10曲を収録する。
 

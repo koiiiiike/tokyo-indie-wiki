@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=eTVHpa6ngcA]
 
-HOW DO YOU FEEL?は、[Yogee New Waves]の楽曲。初出は2017年5月17日発売の[WAVES]である。
+HOW DO YOU FEEL?は、[Yogee New Waves]の楽曲。初出は2017年5月17日発売の[WAVES (Yogee New Waves)]である。
 
 ## 初出
 
-- [WAVES]
+- [WAVES (Yogee New Waves)]
   - 2017年5月17日
   - 9曲目
 

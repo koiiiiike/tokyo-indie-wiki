@@ -2,14 +2,14 @@
 
 [https://www.youtube.com/watch?v=_vJf38Lp5CI]
 
-Showtimeは、[DATS]の楽曲。2020年7月29日に配信されたシングル[Showtime (シングル)]で初出し、同年9月25日発売のアルバム[School]に収録された。
+Showtimeは、[DATS]の楽曲。2020年7月29日に配信されたシングル[Showtime (シングル)]で初出し、同年9月25日発売のアルバム[School (DATS)]に収録された。
 
 ## 初出
 
 - [Showtime (シングル)]
   - 2020年7月29日
   - 1曲目
-- [School]
+- [School (DATS)]
   - 2020年9月25日
   - 4曲目
 

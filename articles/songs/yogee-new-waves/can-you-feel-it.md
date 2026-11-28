@@ -12,7 +12,7 @@ CAN YOU FEEL ITは、[Yogee New Waves]の楽曲。初出は2018年7月25日発�
 
 ## バージョン
 
-[BLUEHARLEM]に収録された。
+[BLUEHARLEM (アルバム)]に収録された。
 
 ## 公式映像
 

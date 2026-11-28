@@ -17,13 +17,13 @@
 
 2012年に東京で[森は生きている]を結成した。同バンドではリーダー、主要作曲者、ギター、ボーカルを担い、録音やミックスにも携わった。バンドは2015年10月25日の公演で解散を発表した。
 
-2017年7月21日にソロ名義での初曲[硝子瓶のアイロニー]を配信し、同年10月4日に1stアルバム[ノスタルジア]を発売した。以後、[The Beach EP]、[Morning Sun]、[Betsu No Jikan]を発表した。2025年には米国の[Temporal Drift]から[The Near End, The Dark Night, The County Line]と[Konoma]を発売した。
+2017年7月21日にソロ名義での初曲[硝子瓶のアイロニー]を配信し、同年10月4日に1stアルバム[ノスタルジア (アルバム)]を発売した。以後、[The Beach EP]、[Morning Sun (アルバム)]、[Betsu No Jikan]を発表した。2025年には米国の[Temporal Drift]から[The Near End, The Dark Night, The County Line (アルバム)]と[Konoma]を発売した。
 
 演奏と制作でも活動し、2016年に[South Penguin]の[alaska]をプロデュースした。少なくとも2018年から[柴田聡子inFIRE]にギタリストとして参加し、2019年の全国ツアー、2022年の[ぼちぼち銀河 (アルバム)]へ継続して参加した。2024年の[Your Favorite Things (アルバム)]では[柴田聡子]と共同でプロデュースとアレンジを行い、録音、全曲のミックス、演奏を担当した。
 
 ## 音楽性
 
-ギター、ペダルスティール、シンセサイザーなどを演奏し、歌を中心とする作品、環境音楽、即興演奏、映像作品の音楽を制作している。[Betsu No Jikan]は即興演奏を編集して構成され、[The Near End, The Dark Night, The County Line]は約10年間の自宅や友人宅での録音からギターを中心とする音源を選んだ作品である。
+ギター、ペダルスティール、シンセサイザーなどを演奏し、歌を中心とする作品、環境音楽、即興演奏、映像作品の音楽を制作している。[Betsu No Jikan]は即興演奏を編集して構成され、[The Near End, The Dark Night, The County Line (アルバム)]は約10年間の自宅や友人宅での録音からギターを中心とする音源を選んだ作品である。
 
 ## 東京インディーとの関係
 
@@ -43,16 +43,16 @@
 
 ### アルバム
 
-- [ノスタルジア]
+- [ノスタルジア (アルバム)]
   - 2017年10月4日
 - [都市計画]
   - [duenn]との共同名義
   - 2020年5月20日
-- [Morning Sun]
+- [Morning Sun (アルバム)]
   - 2020年6月10日
 - [Betsu No Jikan]
   - 2022年8月31日
-- [The Near End, The Dark Night, The County Line]
+- [The Near End, The Dark Night, The County Line (アルバム)]
   - 2025年3月7日
 - [Konoma]
   - 2025年11月21日
@@ -70,7 +70,7 @@
   - 2017年7月21日
 - [Morning Sun (シングル)]
   - 2020年1月24日
-- [Shadow]
+- [Shadow (岡田拓郎)]
   - 2021年9月3日
 - [To Waters of Lethe]
   - [葛西敏彦]、[香田悠真]との共同名義

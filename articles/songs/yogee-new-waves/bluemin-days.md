@@ -12,7 +12,7 @@ Bluemin' Daysは、[Yogee New Waves]の楽曲。初出は2018年3月14日発売�
 
 ## バージョン
 
-[BLUEHARLEM]にはBluemin' Days (Album Ver.)として収録された。
+[BLUEHARLEM (アルバム)]にはBluemin' Days (Album Ver.)として収録された。
 
 ## 公式映像
 

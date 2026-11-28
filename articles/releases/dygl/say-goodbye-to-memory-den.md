@@ -12,7 +12,7 @@
 
 ## 収録曲
 
-1. [Come Together]
+1. [Come Together (DYGL)]
 2. [Crazy]
 3. [Let It Sway]
 4. [Take It Away]

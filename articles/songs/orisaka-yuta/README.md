@@ -17,7 +17,7 @@
 | さびしさ | `music_video` | 作成済み | [さびしさ](sabishisa.md) | 公式MVの直接URLを確認 |
 | 抱擁 | `music_video` | 作成済み | [抱擁](hoyo.md) | 櫂との共通MVの直接URLを確認 |
 | 櫂 | `music_video` | 作成済み | [櫂](kai.md) | 抱擁との共通MVの直接URLを確認 |
-| 朝顔 | `music_video` | 作成済み | [朝顔 (折坂悠太の楽曲)](asagao.md) | 公式MVの直接URLを確認 |
+| 朝顔 | `music_video` | 作成済み | [朝顔 (折坂悠太)](asagao.md) | 公式MVの直接URLを確認 |
 | トーチ | `music_video` | 作成済み | [トーチ](torch.md) | 公式MVの直接URLを確認 |
 | 春 | `music_video` | 作成済み | [春](haru.md) | 公式MVの直接URLを確認 |
 | 炎 feat. Sam Gendel | `music_video` | 作成済み | [炎 feat. Sam Gendel](honoo.md) | 公式MVの直接URLを確認 |

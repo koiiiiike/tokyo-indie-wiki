@@ -15,7 +15,7 @@
 1. [fly me to the mars]
 2. [number]
 3. [トニック・ラブ]
-4. [Shadow]
+4. [Shadow (ミツメ)]
 5. [停滞夜]
 6. [モーメント]
 7. [cider cider]

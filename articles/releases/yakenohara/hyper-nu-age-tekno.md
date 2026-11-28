@@ -1,4 +1,4 @@
-# Hyper Nu Age Tekno!
+# Hyper Nu Age Tekno! (アルバム)
 
 [TARO NOHARA]が2022年03月31日に発表したアルバム。TARO NOHARAはやけのはらの名義で、Growing Bin Recordsから発売された。
 

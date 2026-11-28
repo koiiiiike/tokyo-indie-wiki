@@ -1,4 +1,4 @@
-# Rhapsodies 2020
+# Rhapsodies 2020 (アルバム)
 
 [Have a Nice Day!]が2020年09月23日に発表したアルバム。
 
@@ -13,7 +13,7 @@
 ## 収録曲
 
 1. [トンネルを抜けると]
-2. [ノスタルジア]
+2. [ノスタルジア (Have a Nice Day!)]
 3. [TOO LONG VACATION]
 4. [GET UP KIDS!!!]
 5. [LOCK DOWN]

@@ -1,4 +1,4 @@
-# stars in video game
+# stars in video game (アルバム)
 
 [oono yuuki]が2010年4月14日に[kiti]と[ART UNION]から発表したアルバム。
 

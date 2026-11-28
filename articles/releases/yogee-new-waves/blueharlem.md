@@ -1,4 +1,4 @@
-# BLUEHARLEM
+# BLUEHARLEM (アルバム)
 
 [Yogee New Waves]が2019年3月20日に発表した3rdアルバム。全10曲を収録する。
 

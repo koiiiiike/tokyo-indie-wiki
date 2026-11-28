@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=G2a2Z5mRfRw]
 
-Good Night Stationは、[Yogee New Waves]の楽曲。初出は2019年3月20日発売の[BLUEHARLEM]である。
+Good Night Stationは、[Yogee New Waves]の楽曲。初出は2019年3月20日発売の[BLUEHARLEM (アルバム)]である。
 
 ## 初出
 
-- [BLUEHARLEM]
+- [BLUEHARLEM (アルバム)]
   - 2019年3月20日
   - 4曲目
 

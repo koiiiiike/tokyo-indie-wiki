@@ -1,6 +1,6 @@
 # oono yuuki band
 
-oono yuuki bandは、[oono yuuki]を中心に編成を変えてきた東京の音楽集団である。2008年頃、oono yuukiのソロ作品[LEONIDS]を[七針]で演奏するために原型が形成され、初期はoono yuukiおよびoono yuuki（band set）名義で活動した。2013年末にバンド活動を休止した後、メンバーの加入を経て再始動し、2023年からoono yuuki band名義で作品を発表している。
+oono yuuki bandは、[oono yuuki]を中心に編成を変えてきた東京の音楽集団である。2008年頃、oono yuukiのソロ作品[LEONIDS (アルバム)]を[七針]で演奏するために原型が形成され、初期はoono yuukiおよびoono yuuki（band set）名義で活動した。2013年末にバンド活動を休止した後、メンバーの加入を経て再始動し、2023年からoono yuuki band名義で作品を発表している。
 
 ## 基本情報
 
@@ -42,17 +42,17 @@ oono yuuki bandは、[oono yuuki]を中心に編成を変えてきた東京の�
 ### 元メンバー
 
 - [麓健一]
-  - [stars in video game]録音時の第1期編成に参加
+  - [stars in video game (アルバム)]録音時の第1期編成に参加
 - [mmm]
-  - [stars in video game]録音時の第1期編成と、2020年の編成に参加
+  - [stars in video game (アルバム)]録音時の第1期編成と、2020年の編成に参加
   - フルート
 - [フジワラサトシ]
-  - [stars in video game]録音時の第1期編成と、2012年の編成に参加
+  - [stars in video game (アルバム)]録音時の第1期編成と、2012年の編成に参加
   - ギター
 - [浜重真平]
-  - [stars in video game]録音時の第1期編成に参加
+  - [stars in video game (アルバム)]録音時の第1期編成に参加
 - [shibacoji]
-  - [stars in video game]録音時の第1期編成と、2012年の編成に参加
+  - [stars in video game (アルバム)]録音時の第1期編成と、2012年の編成に参加
   - チェロ
 - [Alfred Beach Sandal]
   - 2012年の[TEMPESTAS]期に参加
@@ -71,11 +71,11 @@ oono yuuki bandは、[oono yuuki]を中心に編成を変えてきた東京の�
 
 ### バンド内でのエピソード
 
-2008年頃、にせんねんもんだい主宰の[美人レコード]から発表したoono yuukiのソロCD-R[LEONIDS]のリリース企画を[七針]で行うため、バンドの原型がつくられた。[stars in video game]録音時の第1期は7人、2012年の[TEMPESTAS]期は9人で構成されていた。2015年の樺山太地、2019年の大久保淳也の加入を経て作曲と録音を再開し、2025年7月に後等太一が正式加入した。
+2008年頃、にせんねんもんだい主宰の[美人レコード]から発表したoono yuukiのソロCD-R[LEONIDS (アルバム)]のリリース企画を[七針]で行うため、バンドの原型がつくられた。[stars in video game (アルバム)]録音時の第1期は7人、2012年の[TEMPESTAS]期は9人で構成されていた。2015年の樺山太地、2019年の大久保淳也の加入を経て作曲と録音を再開し、2025年7月に後等太一が正式加入した。
 
 ## 活動史
 
-2010年4月14日、oono yuuki名義のファーストアルバム[stars in video game]を[kiti]から発売し、バンド編成での活動を本格化した。2012年7月11日には同名義でセカンドアルバム[TEMPESTAS]を発表した。[ARABAKI ROCK FEST.]などへの出演後、2013年末に体調上の理由でバンド活動を休止した。
+2010年4月14日、oono yuuki名義のファーストアルバム[stars in video game (アルバム)]を[kiti]から発売し、バンド編成での活動を本格化した。2012年7月11日には同名義でセカンドアルバム[TEMPESTAS]を発表した。[ARABAKI ROCK FEST.]などへの出演後、2013年末に体調上の理由でバンド活動を休止した。
 
 2015年頃から作曲を再開し、2019年までに再始動後の編成の基礎ができた。2023年10月25日、11年ぶりのバンド編成によるアルバム[GREENISH BLUE, BLUISH GREEN]を、初のoono yuuki band名義のアルバムとして[Lemon House Inc.]から発売した。同年12月14日には[渋谷CLUB QUATTRO]で[折坂悠太]（band）を迎えた発売記念公演を行った。2024年12月19日には同会場で[neco眠る]との活動15周年公演を開催した。
 
@@ -97,13 +97,13 @@ OTOTOYは2022年、初期作品の特徴として、反復する生楽器のア�
 
 ### 言説
 
-OTOTOYは2022年、[stars in video game]を、2010年代の東京のインディー・シーンが広く注目される以前に発表された先駆的作品の一つと位置づけた。一方、2025年の取材では、oono yuuki自身が複数の音楽的な場の間にいた経緯を語っている。
+OTOTOYは2022年、[stars in video game (アルバム)]を、2010年代の東京のインディー・シーンが広く注目される以前に発表された先駆的作品の一つと位置づけた。一方、2025年の取材では、oono yuuki自身が複数の音楽的な場の間にいた経緯を語っている。
 
 ## 作品
 
 ### アルバム
 
-- [stars in video game]
+- [stars in video game (アルバム)]
   - 2010年4月14日
   - oono yuuki名義
 - [TEMPESTAS]
@@ -125,7 +125,7 @@ OTOTOYは2022年、[stars in video game]を、2010年代の東京のインディ
 
 ### その他
 
-- [LEONIDS]
+- [LEONIDS (アルバム)]
   - 2008年
   - oono yuuki名義のソロCD-R。バンドの原型となった作品
 

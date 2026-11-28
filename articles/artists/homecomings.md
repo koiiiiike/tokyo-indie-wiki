@@ -46,7 +46,7 @@ Homecomingsは、2012年4月に京都精華大学のフォークソング部で�
 
 2013年6月12日、[SECOND ROYAL RECORDS]から最初のCD作品[Homecoming with me?]を発売した。2014年には東京と大阪で自主企画[Special Today]を開催し、同年12月24日にファーストアルバム[Somehow, Somewhere]を発売した。
 
-2016年に[SALE OF BROKEN DREAMS]、2018年に[WHALE LIVING]を発売した。2019年に活動拠点を京都から東京へ移した。2021年には[IRORI Records]から[Moving Days]を発売し、メジャーデビューした。その後、2023年に[New Neighbors]、2024年に[see you, frail angel. sea adore you.]を発売した。
+2016年に[SALE OF BROKEN DREAMS]、2018年に[WHALE LIVING (アルバム)]を発売した。2019年に活動拠点を京都から東京へ移した。2021年には[IRORI Records]から[Moving Days]を発売し、メジャーデビューした。その後、2023年に[New Neighbors]、2024年に[see you, frail angel. sea adore you.]を発売した。
 
 ## 音楽性
 
@@ -72,7 +72,7 @@ Homecomingsは、2012年4月に京都精華大学のフォークソング部で�
 
 - 2014年12月24日：[Somehow, Somewhere]
 - 2016年5月11日：[SALE OF BROKEN DREAMS]
-- 2018年10月24日：[WHALE LIVING]
+- 2018年10月24日：[WHALE LIVING (アルバム)]
 - 2021年5月12日：[Moving Days]
 - 2023年4月19日：[New Neighbors]
 - 2024年11月27日：[see you, frail angel. sea adore you.]

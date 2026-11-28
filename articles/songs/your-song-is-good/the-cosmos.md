@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=PRI0bA5VSL8]
 
-The Cosmosは、[YOUR SONG IS GOOD]の楽曲。初出はアルバム[OUT]である。
+The Cosmosは、[YOUR SONG IS GOOD]の楽曲。初出はアルバム[OUT (アルバム)]である。
 
 ## 初出
 
-- [OUT]
+- [OUT (アルバム)]
   - 2013年11月20日
   - 7曲目
 

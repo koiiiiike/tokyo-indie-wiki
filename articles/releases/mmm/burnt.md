@@ -19,7 +19,7 @@
 4. [Beats for You]
 5. [Burn]
 6. [Yoru no Mama / 夜のまま]
-7. [pika]
+7. [pika (mmm)]
 8. [Getsuyobi / 月曜日]
 9. [Utau / 歌う]
 

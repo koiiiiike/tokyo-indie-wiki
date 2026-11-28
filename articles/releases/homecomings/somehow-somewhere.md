@@ -14,7 +14,7 @@
 ## 収録曲
 
 1. [SETTLE DOWN]
-2. [DANCING IN THE MOONLIGHT]
+2. [DANCING IN THE MOONLIGHT (Homecomings)]
 3. [GREAT ESCAPE]
 4. [MALL]
 5. [WINTER BARGAIN]
@@ -22,7 +22,7 @@
 7. [LEMON SOUNDS]
 8. [I Want You Back]
 9. [PAPER TOWN]
-10. [GHOST WORLD]
+10. [GHOST WORLD (Homecomings)]
 
 ## 出典
 

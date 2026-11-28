@@ -36,9 +36,9 @@ Have a Nice Day!では、録音・作曲の主体とライブ編成が必ずし�
 
 2013年には新宿LOFTの企画[SHIN-JUKE]へ出演し、ジューク／フットワークの出演者との接点を広げた。同年、[BLACK EMMANUELLE EP]と[Welcome 2 SCUM PARK]をオモチレコードから発表した。浅見が主催したSCUM PARKと、2014年に浅見、[望月慎之輔]、[スガナミユウ]が監修したコンピレーション[FRESH EVIL DEAD]には、[NATURE DANGER GANG]、[Fat Fox Fanclub]、[RAP BRAINS]、[Y.I.M]などが参加した。
 
-2015年9月8日、アルバム[Dystopia Romance]を[CAMPFIRE]で販売し、その売上をもとに、同年11月18日に[LIQUIDROOM]でNATURE DANGER GANG、[おやすみホログラム]と無料リリースパーティを開催した。2016年にはVirgin Babylon Recordsから作品を発表し、この公演を軸とするドキュメンタリー映画[モッシュピット]も公開された。
+2015年9月8日、アルバム[Dystopia Romance (アルバム)]を[CAMPFIRE]で販売し、その売上をもとに、同年11月18日に[LIQUIDROOM]でNATURE DANGER GANG、[おやすみホログラム]と無料リリースパーティを開催した。2016年にはVirgin Babylon Recordsから作品を発表し、この公演を軸とするドキュメンタリー映画[モッシュピット]も公開された。
 
-2018年にはクラウドファンディングを通じて[Zepp DiverCity TOKYO]で無料ワンマンライブを実施した。2019年11月6日にavex traxから[DYSTOPIA ROMANCE 4.0]を、KiliKiliVillaから7インチシングル二作を同時発売した。その後も作品発表を続け、2026年4月17日にアルバム[CLOUD NINE]を発表した。
+2018年にはクラウドファンディングを通じて[Zepp DiverCity TOKYO]で無料ワンマンライブを実施した。2019年11月6日にavex traxから[DYSTOPIA ROMANCE 4.0 (アルバム)]を、KiliKiliVillaから7インチシングル二作を同時発売した。その後も作品発表を続け、2026年4月17日にアルバム[CLOUD NINE (Have a Nice Day!)]を発表した。
 
 ## 音楽性
 
@@ -63,14 +63,14 @@ ele-kingは2014年に浅見を東京のアンダーグラウンド・パーテ�
 ### アルバム
 
 - [Welcome 2 SCUM PARK]（2013年）
-- [Dystopia Romance]（2015年9月8日）
+- [Dystopia Romance (アルバム)]（2015年9月8日）
 - [The Manual (How to Sell My Shit)]（2016年）
 - [Dystopia Romance 3.0]（2018年4月6日一般配信）
-- [DYSTOPIA ROMANCE 4.0]（2019年11月6日）
-- [Rhapsodies 2020]（2020年9月23日）
-- [DYSTOPIA ROMANCE 2021]（2021年5月26日）
+- [DYSTOPIA ROMANCE 4.0 (アルバム)]（2019年11月6日）
+- [Rhapsodies 2020 (アルバム)]（2020年9月23日）
+- [DYSTOPIA ROMANCE 2021 (アルバム)]（2021年5月26日）
 - [DYSTOPIA ROMANCE 5.0]（2025年）
-- [CLOUD NINE]（2026年4月17日）
+- [CLOUD NINE (Have a Nice Day!)]（2026年4月17日）
 
 ### ベストアルバム
 
@@ -98,7 +98,7 @@ ele-kingは2014年に浅見を東京のアンダーグラウンド・パーテ�
 - [インターステラー(ミレニアム)]（2025年3月26日）
 - [ドライブ]（2026年）
 - [スティルライフ]（2026年3月13日）
-- [Come Together]（2026年）
+- [Come Together (Have a Nice Day!)]（2026年）
 - [血汐]（2026年）
 
 ### その他

@@ -12,12 +12,12 @@
 
 1. [STEP !]
 2. [深海]
-3. [cosmos]
+3. [cosmos (Awesome City Club)]
 4. [Run and Run]
 5. [スロウ・サマー]
 6. [journey]
 7. [Miracle]
-8. [ファンファーレ]
+8. [ファンファーレ (Awesome City Club)]
 9. [100年後の僕たちへ]
 10. [群鳥]
 

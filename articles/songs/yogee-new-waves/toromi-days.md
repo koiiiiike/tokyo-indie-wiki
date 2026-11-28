@@ -12,7 +12,7 @@ Toromi Days feat. Kuo (落日飛車Sunset Rollercoaster)は、[Yogee New Waves]�
 
 ## バージョン
 
-[WINDORGAN]に収録された。
+[WINDORGAN (アルバム)]に収録された。
 
 ## 公式映像
 

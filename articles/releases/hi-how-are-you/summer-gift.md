@@ -12,7 +12,7 @@
 
 ## 収録曲
 
-1. [NIGHT ON THE PLANET]
+1. [NIGHT ON THE PLANET (Hi,how are you?)]
 2. [お盆]
 3. [ひしょち]
 4. [プール開き]

@@ -15,18 +15,18 @@
 
 1. [fog]
 2. [三月の歌]
-3. [taro]
+3. [taro (SaToA)]
 4. [Tough]
 5. [Wonky Bridge]
 6. [long skirt]
 7. [Shooting Star]
-8. [heart]
-9. [朝顔]
+8. [heart (SaToA)]
+9. [朝顔 (SaToA)]
 10. [早起き]
 11. [ホットウーロン]
 12. [March]
 13. [Gemstone]
-14. [虹]
+14. [虹 (SaToA)]
 15. [クローバー]
 
 ## 制作背景

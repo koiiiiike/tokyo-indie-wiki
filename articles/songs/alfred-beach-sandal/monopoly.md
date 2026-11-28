@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=WuS80BsFjr4]
 
-モノポリーは、[Alfred Beach Sandal]の楽曲。初出は[Dead Montano]である。
+モノポリーは、[Alfred Beach Sandal]の楽曲。初出は[Dead Montano (アルバム)]である。
 
 ## 初出
 
-- [Dead Montano]
+- [Dead Montano (アルバム)]
   - 2013年12月4日
   - 10曲目
 

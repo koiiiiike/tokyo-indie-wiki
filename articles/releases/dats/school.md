@@ -1,4 +1,4 @@
-# School
+# School (DATS)
 
 [DATS]が2020年9月25日に発表した配信アルバム。Sony Music Labelsから配信された。
 
@@ -13,9 +13,9 @@
 
 ## 収録曲
 
-1. [Time Machine]
+1. [Time Machine (DATS)]
 2. [Lust]
-3. [Dancing in the moonlight]
+3. [Dancing in the moonlight (DATS)]
 4. [Showtime]
 5. [Your Home]
 6. [September]

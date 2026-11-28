@@ -12,7 +12,7 @@
 
 ## 収録曲
 
-1. [Interlude]
+1. [Interlude (LUCKY TAPES)]
 2. [BLUE feat. kojikoji]
 3. [No Sense]
 4. [Actor] (Blend ver.)

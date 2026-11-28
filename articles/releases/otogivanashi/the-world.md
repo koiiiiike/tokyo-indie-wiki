@@ -20,7 +20,7 @@
 5. [灯せ!]
 6. [鍵]
 7. [BIS]
-8. [GALAXY]
+8. [GALAXY (おとぎ話)]
 9. [AND YOUNG]
 10. [HOKORI]
 11. [Chanmery.]

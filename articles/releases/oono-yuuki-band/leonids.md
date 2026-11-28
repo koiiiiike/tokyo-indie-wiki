@@ -1,4 +1,4 @@
-# LEONIDS
+# LEONIDS (アルバム)
 
 [oono yuuki]が2009年1月1日に[bijinrecord]から配信で発表したアルバム。oono yuuki bandの前身となる編成は、この作品のリリース・パーティを機に形成された。
 

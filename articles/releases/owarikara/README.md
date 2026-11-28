@@ -4,10 +4,10 @@
 
 - [ドアたち](doatachi.md)：2010年8月4日
 - [イギー・ポップと讃美歌](iggy-pop-to-sanbika.md)：2011年5月11日
-- [Q&A (オワリカラのアルバム)](qa.md)：2012年5月9日
+- [Q&A (アルバム)](qa.md)：2012年5月9日
 - [サイハテ・ソングス](saihate-songs.md)：2014年2月26日
 - [ついに秘密はあばかれた](tsuini-himitsu.md)：2016年5月18日
-- [PAVILION (オワリカラのアルバム)](pavilion.md)：2019年4月17日
+- [PAVILION (アルバム)](pavilion.md)：2019年4月17日
 
 ## 状態
 

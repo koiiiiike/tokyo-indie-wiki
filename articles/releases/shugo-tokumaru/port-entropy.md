@@ -23,7 +23,7 @@
 8. [Straw]
 9. [Drive-thru]
 10. [Suisha]
-11. [Orange]
+11. [Orange (トクマルシューゴ)]
 12. [Malerina]
 
 ## 制作クレジット

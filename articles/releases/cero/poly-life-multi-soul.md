@@ -1,4 +1,4 @@
-# POLY LIFE MULTI SOUL
+# POLY LIFE MULTI SOUL (アルバム)
 
 [cero]が2018年5月16日に発表した4thフルアルバム。全12曲を収録する。
 

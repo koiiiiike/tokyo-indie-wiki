@@ -33,8 +33,8 @@
 18. [エスケイプ]
 19. [わたしを離さないで]
 20. [ビューティフルライフ]
-21. [Interlude]
-22. [ノスタルジア]
+21. [Interlude (Have a Nice Day!)]
+22. [ノスタルジア (Have a Nice Day!)]
 23. [僕らの時代]
 24. [LOVE SUPREME]
 

@@ -45,7 +45,7 @@ Yogee New Wavesは、2013年6月に活動を始めた東京のバンド。2014�
 
 2013年6月に活動を開始した。2014年4月9日に全国流通EP[CLIMAX NIGHT e.p.]、同年9月10日に1stアルバム[PARAISO]を発表した。[Roman Label]はPARAISOの発売に際して始動した。
 
-2015年に[SUNSET TOWN e.p.]、2017年に2ndアルバム[WAVES]を発表。2018年3月14日、[Colourful Records]から[SPRING CAVE e.p.]を発売してメジャーデビューした。その後、2019年に3rdアルバム[BLUEHARLEM]、2021年に4thアルバム[WINDORGAN]を発表した。
+2015年に[SUNSET TOWN e.p.]、2017年に2ndアルバム[WAVES (Yogee New Waves)]を発表。2018年3月14日、[Colourful Records]から[SPRING CAVE e.p.]を発売してメジャーデビューした。その後、2019年に3rdアルバム[BLUEHARLEM (アルバム)]、2021年に4thアルバム[WINDORGAN (アルバム)]を発表した。
 
 2023年に[A.Y.A e.p.]を発表した後、粕谷の脱退と体制変更に伴って一時休止した。2025年には角舘と竹村を中心に公演と新作発表を再開し、2026年には全国ツアー[HAKKA TOUR 2026]を開催した。
 
@@ -68,9 +68,9 @@ CINRAは2014年にYogee New Wavesを東京インディーシーンの注目株�
 ### アルバム
 
 - [PARAISO]（2014年9月10日）
-- [WAVES]（2017年5月17日）
-- [BLUEHARLEM]（2019年3月20日）
-- [WINDORGAN]（2021年10月13日）
+- [WAVES (Yogee New Waves)]（2017年5月17日）
+- [BLUEHARLEM (アルバム)]（2019年3月20日）
+- [WINDORGAN (アルバム)]（2021年10月13日）
 
 ### EP
 

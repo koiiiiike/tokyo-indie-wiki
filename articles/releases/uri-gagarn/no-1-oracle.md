@@ -14,7 +14,7 @@
 
 2014年4月23日配信の拡張版 no.1 oracle (+ bonus tracks) では、以下の10曲を確認できる。
 
-1. [Niwatori]
+1. [Niwatori (uri gagarn)]
 2. [Korobbokuru]
 3. [Octuplets]
 4. [The Count]

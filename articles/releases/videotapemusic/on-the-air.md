@@ -1,4 +1,4 @@
-# ON THE AIR
+# ON THE AIR (アルバム)
 
 [VIDEOTAPEMUSIC]が2017年10月25日に発表したアルバム。KAKUBARHYTHMからCD（DDCK-1052）として発売された。
 
@@ -23,7 +23,7 @@
 8. [Her Favorite Song]
 9. [Her Favorite Moments feat. NOPPAL]
 10. [Fiction Romance]
-11. [煙突]
+11. [煙突 (VIDEOTAPEMUSIC)]
 
 ## 制作背景
 

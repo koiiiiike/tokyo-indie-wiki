@@ -6,7 +6,7 @@
 
 ## 初出
 
-- [DYSTOPIA ROMANCE 4.0]
+- [DYSTOPIA ROMANCE 4.0 (アルバム)]
   - 2019年11月06日
   - 5曲目
 

@@ -1,4 +1,4 @@
-# WAVES
+# WAVES (Yogee New Waves)
 
 [Yogee New Waves]が2017年5月17日に発表したアルバム。Roman Label / BAYON PRODUCTIONから発売され、全11曲を収録する。
 

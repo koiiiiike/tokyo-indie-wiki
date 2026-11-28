@@ -1,4 +1,4 @@
-# CLOUD NINE
+# CLOUD NINE (Have a Nice Day!)
 
 [Have a Nice Day!]が2026年04月17日に配信したアルバム。
 
@@ -17,7 +17,7 @@
 2. [ドライブ]
 3. [ROCKSTEADY]
 4. [Summertime]
-5. [Come Together]
+5. [Come Together (Have a Nice Day!)]
 6. [スティルライフ]
 7. [血汐]
 8. [Wave]

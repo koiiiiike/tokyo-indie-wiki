@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=7OW7UxHOXI4]
 
-Dream Away feat. Phum Viphuritは、[STUTS]の楽曲。初出は2018年9月5日発売の[Eutopia]。
+Dream Away feat. Phum Viphuritは、[STUTS]の楽曲。初出は2018年9月5日発売の[Eutopia (アルバム)]。
 
 ## 初出
 
-- [Eutopia]
+- [Eutopia (アルバム)]
   - 2018年9月5日
   - 2曲目
 

@@ -1,4 +1,4 @@
-# CHASING GIANTS
+# CHASING GIANTS (アルバム)
 
 [mmm]と[エマーソン北村]が2019年11月27日にN/A Products.から発表した共同アルバム。CD、LP、配信の確認済み版で全10曲を収録する。
 

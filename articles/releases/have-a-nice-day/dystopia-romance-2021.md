@@ -1,4 +1,4 @@
-# DYSTOPIA ROMANCE 2021
+# DYSTOPIA ROMANCE 2021 (アルバム)
 
 [Have a Nice Day!]が2021年05月19日に発表したアルバム。
 
@@ -19,7 +19,7 @@
 4. [RIGHT HERE RIGHT NOW]
 5. [F/A/C/E]
 6. [みんなどこ行く]
-7. [ノスタルジア]
+7. [ノスタルジア (Have a Nice Day!)]
 8. [LOCK DOWN]
 9. [素粒子]
 10. [DYSTOPIA ROMANCE 2021]

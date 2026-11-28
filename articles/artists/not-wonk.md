@@ -1,6 +1,6 @@
 # NOT WONK
 
-NOT WONKは、2010年12月に北海道苫小牧市で始動したロックバンド。苫小牧を拠点に活動し、2015年に[KiliKiliVilla]からファーストアルバム[Laughing Nerds And A Wallflower]を発表した。2026年7月時点では[加藤修平]、[高橋尭睦]、[本村拓磨]の3人で活動している。
+NOT WONKは、2010年12月に北海道苫小牧市で始動したロックバンド。苫小牧を拠点に活動し、2015年に[KiliKiliVilla]からファーストアルバム[Laughing Nerds And A Wallflower (アルバム)]を発表した。2026年7月時点では[加藤修平]、[高橋尭睦]、[本村拓磨]の3人で活動している。
 
 ## 基本情報
 
@@ -39,9 +39,9 @@ NOT WONKは、2010年12月に北海道苫小牧市で始動したロックバン
 
 ## 活動史
 
-生き埋めレコーズのコンピレーションに参加し、2014年9月に[早稲田ZONE-B]で行われた同作の発売公演でKiliKiliVillaの安孫子真哉と会った。2015年4月にはKiliKiliVilla初のコンピレーションと[新代田FEVER]での発売イベントに参加し、同年5月20日に[Laughing Nerds And A Wallflower]を発表した。
+生き埋めレコーズのコンピレーションに参加し、2014年9月に[早稲田ZONE-B]で行われた同作の発売公演でKiliKiliVillaの安孫子真哉と会った。2015年4月にはKiliKiliVilla初のコンピレーションと[新代田FEVER]での発売イベントに参加し、同年5月20日に[Laughing Nerds And A Wallflower (アルバム)]を発表した。
 
-2016年に[This Ordinary]、2017年に[Penfield]を発表した。2018年には[下北沢BASEMENTBAR]で自主企画[BEING THERE 2]を行い、[TSUTAYA O-nest]では[Age Factory]との企画に出演した。2019年には[cutting edge]から[Down the Valley]を発売し、[WWW X]でツアー最終公演を行った。2021年に[dimen]、2025年に[Bout Foreverness]を発表した。
+2016年に[This Ordinary (アルバム)]、2017年に[Penfield]を発表した。2018年には[下北沢BASEMENTBAR]で自主企画[BEING THERE 2]を行い、[TSUTAYA O-nest]では[Age Factory]との企画に出演した。2019年には[cutting edge]から[Down the Valley (アルバム)]を発売し、[WWW X]でツアー最終公演を行った。2021年に[dimen]、2025年に[Bout Foreverness]を発表した。
 
 2024年10月4日の藤井脱退後も、加藤と高橋にサポートメンバーを加えて活動を継続した。2025年9月23日に本村が加入し、2026年には新体制初のシングル[Grape]を発表した。
 
@@ -67,11 +67,11 @@ KiliKiliVillaの記事では、NOT WONKはCAR10、THE FULL TEENZ、SUMMERMANら�
 
 ### アルバム
 
-- [Laughing Nerds And A Wallflower]
+- [Laughing Nerds And A Wallflower (アルバム)]
   - 2015年5月20日
-- [This Ordinary]
+- [This Ordinary (アルバム)]
   - 2016年6月15日
-- [Down the Valley]
+- [Down the Valley (アルバム)]
   - 2019年6月5日
 - [dimen]
   - 2021年1月27日

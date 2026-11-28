@@ -1,6 +1,6 @@
 # möscow çlub
 
-möscow çlubは、2011年からオンラインを中心に作品を発表した東京拠点の4人組バンド。Bandcampでの自主配信、国内の未契約アーティストを集めたコンピレーション[Ç86]の編成、クラウドファンディングによるLP制作などを行った。2015年に[Fastcut Records]からアルバム[outfit of the day]を発表し、2023年にはアルバム2作の再発と初期曲集の配信を行った。
+möscow çlubは、2011年からオンラインを中心に作品を発表した東京拠点の4人組バンド。Bandcampでの自主配信、国内の未契約アーティストを集めたコンピレーション[Ç86]の編成、クラウドファンディングによるLP制作などを行った。2015年に[Fastcut Records]からアルバム[outfit of the day (アルバム)]を発表し、2023年にはアルバム2作の再発と初期曲集の配信を行った。
 
 ## 基本情報
 
@@ -45,11 +45,11 @@ möscow çlubは、2011年からオンラインを中心に作品を発表した
 
 2013年6月10日、Indiegogoを利用して制作した自主LP[Station M.C.Ç.B.]を発表した。同作のリリース企画は同月29日に東京で開催予定として告知され、[SUPER VHS]が出演者に含まれた。2013年末には[Alpaca Sports]の来日公演でサポートアクトを務めた。
 
-約2年の沈黙を経て、2015年9月30日に[Fastcut Records]から[outfit of the day]を発売した。2023年11月1日には[Station M.C.Ç.B.]と[outfit of the day]がLPで再発され、両作の配信も始まった。同日、初期のシングルB面やコンピレーション参加曲をまとめた[Overlooked Works Back Then]も配信された。
+約2年の沈黙を経て、2015年9月30日に[Fastcut Records]から[outfit of the day (アルバム)]を発売した。2023年11月1日には[Station M.C.Ç.B.]と[outfit of the day (アルバム)]がLPで再発され、両作の配信も始まった。同日、初期のシングルB面やコンピレーション参加曲をまとめた[Overlooked Works Back Then]も配信された。
 
 ## 音楽性
 
-バンドは自らの音楽をnerdwaveと称した。[Fastcut Records]は、1980年代以降のディスコやシンセポップと、音楽ブログ文化以降の感覚を組み合わせたものと説明している。Mikikiは[outfit of the day]について、ネオアコを基調としながらディスコ、AOR、エレクトロニカなどを取り込んだ作品と評した。
+バンドは自らの音楽をnerdwaveと称した。[Fastcut Records]は、1980年代以降のディスコやシンセポップと、音楽ブログ文化以降の感覚を組み合わせたものと説明している。Mikikiは[outfit of the day (アルバム)]について、ネオアコを基調としながらディスコ、AOR、エレクトロニカなどを取り込んだ作品と評した。
 
 ## 東京インディーとの関係
 
@@ -59,7 +59,7 @@ möscow çlubは、2011年からオンラインを中心に作品を発表した
 
 ### 人と組織
 
-メンバーの[大竹雅生]は[ミツメ]でも活動する。[Ç86]には[SUPER VHS]や[Elen Never Sleeps]らが参加し、2013年のリリース企画にも[SUPER VHS]が出演した。[outfit of the day]には[Alpaca Sports]、[You'll Never Get To Heaven]、[Wallflower]、[Miila and the Geeks]、[Hotel Mexico]のメンバーや関係者が参加した。
+メンバーの[大竹雅生]は[ミツメ]でも活動する。[Ç86]には[SUPER VHS]や[Elen Never Sleeps]らが参加し、2013年のリリース企画にも[SUPER VHS]が出演した。[outfit of the day (アルバム)]には[Alpaca Sports]、[You'll Never Get To Heaven]、[Wallflower]、[Miila and the Geeks]、[Hotel Mexico]のメンバーや関係者が参加した。
 
 ### 言説
 
@@ -72,7 +72,7 @@ Pitchforkは2015年、möscow çlubの初期活動を、2011年から2013年に�
 - [Station M.C.Ç.B.]
   - 2013年6月10日
   - 自主制作LP／デジタル
-- [outfit of the day]
+- [outfit of the day (アルバム)]
   - 2015年9月30日
   - CD／デジタル
 
@@ -137,7 +137,7 @@ Pitchforkは2015年、möscow çlubの初期活動を、2011年から2013年に�
 - [Station M.C.Ç.B.]
   - 2023年11月1日
   - LP再発／配信開始
-- [outfit of the day]
+- [outfit of the day (アルバム)]
   - 2023年11月1日
   - 初LP化／配信開始
 

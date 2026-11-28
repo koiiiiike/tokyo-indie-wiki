@@ -1,4 +1,4 @@
-# GOLD
+# GOLD (Awesome City Club)
 
 [https://www.youtube.com/watch?v=8cP9HeZS37E]
 

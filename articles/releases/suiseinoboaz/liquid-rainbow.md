@@ -13,7 +13,7 @@
 ## 収録曲
 
 1. [liquid rainbow]
-2. [PIKA]
+2. [PIKA (SuiseiNoboAz)]
 3. [GAKIAMI]
 4. [mizukamakiri]
 5. [ONIKAGE]

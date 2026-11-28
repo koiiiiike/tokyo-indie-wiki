@@ -1,4 +1,4 @@
-# Forever
+# Forever (Ykiki Beat)
 
 [https://www.youtube.com/watch?v=0liHjox49kA]
 
@@ -6,7 +6,7 @@ Foreverは、[Ykiki Beat]の楽曲。2014年9月3日に7インチとして発売
 
 ## 初出
 
-- [Forever]
+- [Forever (Ykiki Beat)]
   - 2014年9月3日
   - 第1曲（7インチ版）
 - [When the World is Wide]

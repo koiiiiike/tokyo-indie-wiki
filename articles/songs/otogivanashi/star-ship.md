@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=E1tBzaN495o]
 
-STAR SHIPは、[おとぎ話]の楽曲。初出は[HOKORI]である。
+STAR SHIPは、[おとぎ話]の楽曲。初出は[HOKORI (アルバム)]である。
 
 ## 公式映像
 

@@ -1,4 +1,4 @@
-# OUT
+# OUT (アルバム)
 
 [YOUR SONG IS GOOD]が2013年11月20日に[カクバリズム]から発表した5thアルバム。CDで発売され、全8曲を収録する。
 
@@ -20,7 +20,7 @@
 5. [Pineapple Power]
 6. [Unidentified Hot Springs]
 7. [The Cosmos]
-8. [Out]
+8. [Out (YOUR SONG IS GOOD)]
 
 ## 制作クレジット
 

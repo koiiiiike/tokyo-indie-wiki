@@ -1,4 +1,4 @@
-# パレード
+# パレード (LUCKY TAPES)
 
 [https://www.youtube.com/watch?v=tNCAYwaVdrQ]
 

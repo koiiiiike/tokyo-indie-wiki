@@ -18,13 +18,13 @@
 1. [Memory]
 2. [404]
 3. [Dice]
-4. [Interlude]
+4. [Interlude (DATS)]
 5. [Cool Wind]
 6. [JAM]
 7. [Alexa]
-8. [TOKYO]
+8. [TOKYO (DATS)]
 9. [Pin]
-10. [Heart]
+10. [Heart (DATS)]
 
 ### Disc 2
 

@@ -1,4 +1,4 @@
-# 煙突
+# 煙突 (ミツメ)
 
 [https://www.youtube.com/watch?v=_gQ_SBXPk3s]
 

@@ -12,7 +12,7 @@ SISSOUは、[Yogee New Waves]の楽曲。初出は2021年8月11日発売のデ�
 
 ## バージョン
 
-[WINDORGAN]に収録された。
+[WINDORGAN (アルバム)]に収録された。
 
 ## 公式映像
 

@@ -16,9 +16,9 @@
 1. [Mahidere Birhan]
 2. [Sunrise]
 3. [Nefertite]
-4. [Galaxy]
+4. [Galaxy (岡田拓郎)]
 5. [Portrait of Yanagi]
-6. [Love]
+6. [Love (岡田拓郎)]
 7. [Acute Angle Black Button]
 8. [November Owens Valley]
 

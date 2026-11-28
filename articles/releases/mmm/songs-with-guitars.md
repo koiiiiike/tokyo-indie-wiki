@@ -17,7 +17,7 @@
 4. [蘇るハムナプトラ]
 5. [I'd rather be]
 6. [long days with television]
-7. [blue]
+7. [blue (mmm)]
 8. [誰かいた]
 9. [moon river]
 
