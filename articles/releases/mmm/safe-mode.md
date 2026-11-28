@@ -16,8 +16,8 @@
 2. [Rabbit Hole]
 3. [The Return of Hamunaptra / 甦るハムナプトラ]
 4. [Monotone / モノトーン]
-5. [I'd Rather Be]
-6. [Long Days with Television]
+5. [i'd rather be]
+6. [long days with television]
 7. [Rescue]
 
 ## 制作クレジット

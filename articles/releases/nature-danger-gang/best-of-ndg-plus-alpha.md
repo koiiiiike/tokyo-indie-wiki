@@ -15,7 +15,7 @@
 2. [MEDICAL HAPPY CONDITION]
 3. [世田谷貴族]
 4. [ネクロノミコン]
-5. [DIRTY DADDY HARRY]
+5. [Dirty Daddy Harry]
 6. [くノ一BOMBER！]
 7. [FINAL ATOMIC WAR]
 8. [俺たちは...]

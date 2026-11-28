@@ -105,7 +105,7 @@ Mikikiは2016年、D.A.N.を東京のインディー・シーンを賑わせて�
   - 2021年8月25日
 - [Fallen Angle]
   - 2021年9月22日
-- [The Encounters feat. Takumi (MIRRROR), tamanaramen]
+- [The Encounters feat. Takumi (MIRRROR) / tamanaramen]
   - 2021年10月6日
 - [No Moon (Cornelius Remix)]
   - 2022年8月10日

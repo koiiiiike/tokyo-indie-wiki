@@ -14,7 +14,7 @@
 2. [青春の胸騒ぎ]
 3. [今夜だけ間違いじゃないことにしてあげる]
 4. [Vampire (Awesome City Club)]
-5. [Don’t Think Feel]
+5. [Don’t Think, Feel]
 6. [アウトサイダー]
 7. [GOLD (Awesome City Club)]
 8. [Lullaby for TOKYO CITY]

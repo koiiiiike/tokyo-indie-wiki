@@ -87,7 +87,7 @@
 
 ### シングル
 
-- [fly me to the mars!!!]
+- [fly me to the mars (シングル)]
   - 2012年1月
   - カセット
   - 2012年7月
@@ -110,10 +110,10 @@
   - デジタル
 - [トニック・ラブ]
   - 2020年11月11日
-- [Basic (feat. STUTS)]
+- [Basic (feat.STUTS)]
   - 2021年3月17日
   - デジタル
-- [Basic (feat. STUTS)]
+- [Basic (feat.STUTS)]
   - 2021年4月21日
   - 7インチ
 - [メビウス (ミツメ)]

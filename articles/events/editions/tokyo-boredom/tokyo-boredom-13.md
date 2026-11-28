@@ -11,7 +11,7 @@
 
 ## 出演者
 
-YouTubeのCLUB GOODMAN CHANNELでは、[and Young…]、[bahAMaba]、[BOSSSTON CRUIZING MANIA]、[cunts]、[Doit Science]、[FLUID]、[GREEN MILK FROM THE PLANET ORANGE]、[GROUNDCOVER.]、[日比谷カタン]、[LOOLOWNINGEN & THE FAR EAST IDIOTS]、[Merry Ghosts]、[NOT GREAT MEN]、[THE RATEL]、[左右]、[シャイガンティ]、[Spartankixx]、[Transkam]、[トリプルファイヤー]、[THE WAMEKI]、[worst taste]、[ゆーきゃん]ほかが出演予定として発表された。TwitchではDJとライブ、Zoomではトークの配信が告知された。
+YouTubeのCLUB GOODMAN CHANNELでは、[and Young…]、[bahAMaba]、[BOSSSTON CRUIZING MANIA]、[cunts]、[Doit Science]、[FLUID]、[GREEN MILK FROM THE PLANET ORANGE]、[GROUNDCOVER.]、[日比谷カタン]、[LOOLOWNINGEN & THE FAR EAST IDIOTS]、[Merry Ghosts]、[not great men]、[THE RATEL]、[左右]、[シャイガンティ]、[Spartankixx]、[Transkam]、[トリプルファイヤー]、[THE WAMEKI]、[worst taste]、[ゆーきゃん]ほかが出演予定として発表された。TwitchではDJとライブ、Zoomではトークの配信が告知された。
 
 ## 内容
 

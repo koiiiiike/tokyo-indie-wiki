@@ -41,7 +41,7 @@ NOT WONKは、2010年12月に北海道苫小牧市で始動したロックバン
 
 生き埋めレコーズのコンピレーションに参加し、2014年9月に[早稲田ZONE-B]で行われた同作の発売公演でKiliKiliVillaの安孫子真哉と会った。2015年4月にはKiliKiliVilla初のコンピレーションと[新代田FEVER]での発売イベントに参加し、同年5月20日に[Laughing Nerds And A Wallflower (アルバム)]を発表した。
 
-2016年に[This Ordinary (アルバム)]、2017年に[Penfield]を発表した。2018年には[下北沢BASEMENTBAR]で自主企画[BEING THERE 2]を行い、[TSUTAYA O-nest]では[Age Factory]との企画に出演した。2019年には[cutting edge]から[Down the Valley (アルバム)]を発売し、[WWW X]でツアー最終公演を行った。2021年に[dimen]、2025年に[Bout Foreverness]を発表した。
+2016年に[This Ordinary (アルバム)]、2017年に[Penfield]を発表した。2018年には[下北沢BASEMENT BAR]で自主企画[BEING THERE 2]を行い、[TSUTAYA O-nest]では[Age Factory]との企画に出演した。2019年には[cutting edge]から[Down the Valley (アルバム)]を発売し、[WWW X]でツアー最終公演を行った。2021年に[dimen]、2025年に[Bout Foreverness]を発表した。
 
 2024年10月4日の藤井脱退後も、加藤と高橋にサポートメンバーを加えて活動を継続した。2025年9月23日に本村が加入し、2026年には新体制初のシングル[Grape]を発表した。
 
@@ -53,7 +53,7 @@ NOT WONKは、2010年12月に北海道苫小牧市で始動したロックバン
 
 ### 時代と場所
 
-活動の拠点は一貫して苫小牧にある。一方、2014年の[早稲田ZONE-B]、2015年の[新代田FEVER]と[渋谷WWW]、2018年の[下北沢BASEMENTBAR]と[TSUTAYA O-nest]、2019年の[WWW X]など、東京の会場へ継続的に出演した。
+活動の拠点は一貫して苫小牧にある。一方、2014年の[早稲田ZONE-B]、2015年の[新代田FEVER]と[渋谷WWW]、2018年の[下北沢BASEMENT BAR]と[TSUTAYA O-nest]、2019年の[WWW X]など、東京の会場へ継続的に出演した。
 
 ### 人と組織
 

@@ -15,7 +15,7 @@
 2. [鳥が飛ぶ]
 3. [winter woman]
 4. [蘇るハムナプトラ]
-5. [I'd rather be]
+5. [i'd rather be]
 6. [long days with television]
 7. [blue (mmm)]
 8. [誰かいた]

@@ -12,7 +12,7 @@
 
 ## 収録曲
 
-1. [2,4,6,6,1,64 Number]
+1. ["2,4,6,6,1,64"number]
 2. [Super Soul Meetin’]
 3. [Mood Mood]
 4. [Boogaloo Super Express]

@@ -21,7 +21,7 @@
 6. [イエローレゲエ -千尋ぬ海-]
 7. [たとえば僕が売れたら]
 8. [KARAOKE SONG]
-9. [不知火花火 -エンカ-]
+9. [不知火花火～エンカ～]
 10. [Wake up Dead Boy!]
 11. [夏町 -Oh my summer town-]
 12. [the Heart Island]

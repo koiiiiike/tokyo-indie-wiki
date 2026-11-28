@@ -106,7 +106,7 @@ CINRAは2014年にYogee New Wavesを東京インディーシーンの注目株�
 
 ### 参加作品
 
-- [Where, Who, What is PETROLZ?]（2017年）
+- [WHERE, WHO, WHAT IS PETROLZ?]（2017年）
 
 ## 出典
 

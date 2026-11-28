@@ -14,7 +14,7 @@
 
 1. [About Foreverness]
 2. [George Ruth]
-3. [Embrace Me]
+3. [Embrace me]
 4. [Same Corner]
 5. [Changed]
 6. [Some of You]

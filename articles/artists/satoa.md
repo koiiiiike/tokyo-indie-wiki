@@ -9,7 +9,7 @@ SaToAは、2014年に結成された東京の3人組バンド。Sachiko、Tomoko
 - 結成：2014年
 - 活動拠点：東京
 - メンバー：[Sachiko]、[Tomoko]、[Ami]
-- 主なレーベル：[Second Royal]、[kesäkuuta market]、[なりすレコード]
+- 主なレーベル：[SECOND ROYAL]、[kesäkuuta market]、[なりすレコード]
 - 活動確認：2025年まで
 
 ## メンバーと編成
@@ -32,7 +32,7 @@ TomokoとAmiは大学で映像演劇を学び、劇伴を作っていた。そ�
 
 ## 活動史
 
-2014年に結成。SoundCloudで宅録音源を発表し、同年末に[南池袋ミュージック・オルグ]の閉店イベント[オルグスター感謝祭]で初ライブを行った。2015年には[Shimokitazawa Indie Fanclub]に出演し、[Second Royal]から7インチ[Trees / 手紙]を発売した。
+2014年に結成。SoundCloudで宅録音源を発表し、同年末に[南池袋ミュージック・オルグ]の閉店イベント[オルグスター感謝祭]で初ライブを行った。2015年には[Shimokitazawa Indie Fanclub]に出演し、[SECOND ROYAL]から7インチ[Trees / 手紙]を発売した。
 
 2018年に自主レーベル[kesäkuuta market]を設立。1stミニアルバム[スリーショット]を1月24日に限定店舗で先行発売したのち、4月11日に全国発売した。同年12月に7インチ[silhouette / sprout]、2019年3月20日に2ndミニアルバム[scrambled eggs]を発売した。
 
@@ -50,7 +50,7 @@ TomokoとAmiは大学で映像演劇を学び、劇伴を作っていた。そ�
 
 ### 人と組織
 
-[シャムキャッツ]の[夏目知幸]に音源を渡したことを契機に初ライブへ招かれ、その後も同バンドの企画に出演した。2015年には[吉田ヨウヘイgroup]、[NOT WONK]と共演し、京都の[Second Royal]から最初の7インチを発表した。[ayU tokiO]は[scrambled eggs]の制作に参加し、のちに共同制作盤[MIRABELLE]へ発展した。
+[シャムキャッツ]の[夏目知幸]に音源を渡したことを契機に初ライブへ招かれ、その後も同バンドの企画に出演した。2015年には[吉田ヨウヘイgroup]、[NOT WONK]と共演し、京都の[SECOND ROYAL]から最初の7インチを発表した。[ayU tokiO]は[scrambled eggs]の制作に参加し、のちに共同制作盤[MIRABELLE]へ発展した。
 
 ### 言説と制作
 

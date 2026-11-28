@@ -12,7 +12,7 @@ WATER THE FLOWERSは、[LEARNERS]の楽曲。初出は2017年のアルバム[MOR
 
 ## バージョン
 
-2017年7月6日に、7インチ作品[Water The Flowers]が発売された。
+2017年7月6日に、7インチ作品[WATER THE FLOWERS]が発売された。
 
 ## 公式映像
 
