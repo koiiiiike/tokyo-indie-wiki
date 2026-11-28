@@ -7,7 +7,7 @@
 
 | 状態 | 件数 |
 |---|---:|
-| verified | 17 |
+| verified | 23 |
 | provisional | 0 |
 | unverified | 0 |
 | conflicted | 2 |
@@ -36,3 +36,9 @@
 | claim_0017 | 制作 | Have a Nice Day!は2020年7月に、コロナ期に制作した『Rhapsodies 2020』を発表した。 | `verified` | [Have a Nice Day!調査記録](../../artists/have-a-nice-day/sources.md) source_hnd_013 |  | 2026-11-29 | 既存記録の確認内容を参照。 |
 | claim_0018 | 活動 | シャムキャッツは2020年6月30日に解散を発表した。説明された理由は個々の理想の追求と問題解決のための話し合いであり、コロナを理由としていない。 | `verified` | [シャムキャッツ調査記録](../../artists/sham-cats/overview.md) source_sc_006 |  | 2026-11-29 | 記事ではコロナを原因と書かない。 |
 | claim_0019 | 発言 | DYGLのNobuki Akiyamaは2021年11月5日のツアーファイナルで、コロナ後の生活を振り返り、文化を支える必要を観客に語った。 | `verified` | source_0016 |  | 2026-11-29 | 当事者の発言として扱う。 |
+| claim_0020 | 媒体 | 音楽ナタリーは2020年10月、2010年代の東京インディーズシーンを検証する連載を掲載し、第1回で秋葉原CLUB GOODMANと新宿Motion、第2回（10月21日）でスカート、ミツメ、トリプルファイヤーの鼎談を扱った。 | `verified` | source_0017 |  | 2026-11-29 | 第1回の内容は第2回本文の参照による。鼎談本文にコロナへの言及はなく、企画とコロナ期の因果は書かない。unresolved_0016。 |
+| claim_0021 | 支援運動 | MUSIC UNITES AGAINST COVID-19の協力者にLIVE HOUSE FEVERが含まれていた。 | `verified` | source_0005 |  | 2026-11-29 | 新代田FEVERの運営主体との対応は未確認。 |
+| claim_0022 | 会場 | 秋葉原CLUB GOODMANは2011年8月15日に東京BOREDOM×FUKUSHIMA!の会場となった。 | `verified` | [東京BOREDOM調査記録](../../events/tokyo-boredom/claims.md) claim_015 |  | 2026-11-29 | 既存記録の確認内容を参照。震災記事との対比に使う。 |
+| claim_0023 | 公演 | ceroは2011年5月14日、仙台の支援イベントNO MUSIC! NO SENDAI! NO MIYAGI!に出演した。 | `verified` | [震災記事の主張台帳](../great-east-japan-earthquake-and-tokyo-indie/claims.md) claim_0016 |  | 2026-11-29 | 既存記録の確認内容を参照。2020年の仙台公演に代わる配信（claim_0014）との対比に使う。 |
+| claim_0024 | 公演 | 来来来チームは2022年9月4日、下北沢LIVE HAUSで『YOU』の発売記念公演を行った。 | `verified` | [来来来チーム調査記録](../../artists/rairairai-team/overview.md) source_rrr_009 |  | 2026-11-29 | 既存記録の確認内容を参照。 |
+| claim_0025 | 制作 | ミツメは2022年2月26日、大手町三井ホールで観客の前でレコーディングを行い、その音源を同年8月3日に『mitsume Live "Recording"』として発売した。 | `verified` | source_0018 |  | 2026-11-29 | 公式告知にコロナへの言及はない。コロナ期との関係は書かない。 |

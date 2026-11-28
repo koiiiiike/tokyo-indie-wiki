@@ -193,6 +193,32 @@
 
 直接確認できる内容：DYGL「A Daze In A Haze Tour」のファイナルが2021年11月5日にUSEN STUDIO COASTで行われたこと。全国19会場。Nobuki Akiyamaが海外活動とコロナ後の生活を振り返り、来場をあきらめた人にも感謝を述べたこと。アンコールで、新しいことを始めにくい時代に文化を支える必要を語ったこと。
 
+## source_0017
+
+- 資料種別：`interview`
+- 題名：[澤部渡（スカート）×川辺素（ミツメ）×吉田靖直（トリプルファイヤー）鼎談 | 2010年代の東京インディーズシーン 第2回](https://natalie.mu/music/column/401495)
+- 媒体・公開主体：音楽ナタリー
+- 公開日：2020-10-21
+- 確認日：2026-11-29
+- リンク状態：`active`（ブラウザで閲覧）
+
+直接確認できる内容：2010年代の東京インディーズシーンをアーティスト、イベント、場所の観点から検証する連載の第2回であること。本文中で、連載第1回が秋葉原CLUB GOODMANと新宿Motionのオルタナティブシーンを扱ったと参照されていること。関連記事欄に、同連載のトーク配信を告知する2020-10-13の記事が掲載されていること。「東京インディー三銃士」の呼称の由来をめぐるやり取り。
+
+ページに無い内容：新型コロナウイルス感染症への言及。連載の企画意図とコロナ期との関係。
+
+## source_0018
+
+- 資料種別：`official`
+- 題名：[アルバム「mitsume Live "Recording"」がリリースされます。](https://mitsume.me/news/202/)
+- 媒体・公開主体：ミツメ公式サイト
+- 公開日：2022-06-26
+- 確認日：2026-11-29
+- リンク状態：`active`
+
+直接確認できる内容：2022年2月26日に大手町三井ホールで開催したライブ「mitsume Live "Recording"」で、レコーディング用のコンソールを持ち込み、観客の前でベーシックトラックの録音とダビングを行ったこと。その音源を2022年8月3日にアルバムとして発売すること。
+
+ページに無い内容：新型コロナウイルス感染症への言及。
+
 ## 既存の調査記録から参照する出典
 
 以下は他の対象の調査記録で確認済みの出典である。本調査では再読していないため、確認内容は各記録を正本とする。
@@ -203,4 +229,7 @@
 | [東京BOREDOM](../../events/tokyo-boredom/sources.md) | source_009（音楽ナタリー 2020-07-27） | #13のGOODMANを中心とする配信 |
 | [Taiko Super Kicks](../../artists/taiko-super-kicks/sources.md) | source_tsk_012（ぴあ音楽 2020-11-18） | 『ありあけ』の発売日と制作方法 |
 | [Have a Nice Day!](../../artists/have-a-nice-day/sources.md) | source_hnd_013（音楽ナタリー 2020-07-27） | 『Rhapsodies 2020』とコロナ期の制作 |
-| [シャムキャッツ](../../artists/sham-cats/sources.md) | source_sc_006（音楽ナタリー） | 2020-06-30の解散発表と説明された理由 |
+| [シャムキャッツ](../../artists/sham-cats/sources.md) | source_sc_006（音楽ナタリー） | 2020-06-30の解散発表と説明された理由。2020年の報道による「2010年代の東京インディーロックシーン」への位置づけは[調査概要](../../artists/sham-cats/overview.md)を参照 |
+| [来来来チーム](../../artists/rairairai-team/sources.md) | source_rrr_009 | 2022-09-04の下北沢LIVE HAUSでの発売記念公演 |
+| [東京BOREDOM](../../events/tokyo-boredom/claims.md) | source_003、source_016（claim_015） | 2011-08-15の東京BOREDOM×FUKUSHIMA!の秋葉原CLUB GOODMANでの実施 |
+| [東日本大震災と東京インディー](../great-east-japan-earthquake-and-tokyo-indie/claims.md) | claim_0016の支持出典 | 2011-05-14のceroの仙台での支援イベント出演 |
