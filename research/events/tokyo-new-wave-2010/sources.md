@@ -223,3 +223,58 @@
 - [x] 変更・中止・延期
 ### 注意点
 - 告知・実施の別：`held`。andymoriはコンピレーションの解説だけで、当日の実演根拠にはしない。出演名義は同記事が実演を記す9名義に限定する。
+
+## source_0010
+
+- 資料名：[2010/03（新宿MARZ スケジュール）](https://web.archive.org/web/20100415205726/http://www.marz.jp:80/html/schdule/201003.html)
+- 発行者・運営者：新宿MARZ
+- 資料種別：`venue_schedule`
+- 公開日：2010年（取得版は2010-04-15保存）
+- URL：http://www.marz.jp/html/schdule/201003.html
+- アーカイブURL：https://web.archive.org/web/20100415205726/http://www.marz.jp:80/html/schdule/201003.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：vol.1
+
+### 直接確認できる内容
+
+- 会場の2010年3月スケジュールに「TOKYO NEW WAVE 2010」として、オワリカラ／Far France／太平洋不知火楽団／シャムキャッツ／SEBASTIAN X／東京カランコロン／the mornings／壊れかけのテープレコーダーズと「＋1 OP act & 1 secret guest!!」を掲載する。
+- OPEN 17:30／START 17:45、前売2,000円・当日2,500円（ドリンク代別）、高校生以下無料、MARZ⇔Motion往来自由。「時間が変更になりましたので、御注意ください」との注記。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 変更・中止・延期
+
+### 注意点
+
+- 告知・実施の別：`announced`（開催後の保存版だが、告知時の表記のまま）。シークレットゲスト・オープニングアクトの実名は記されない。
+- 開演時刻はsource_0008（OTOTOY掲載のタイムテーブル）の公称18時と異なる。会場は時間変更を注記している。
+
+## source_0011
+
+- 資料名：[オワリカラ、ボアズ、Far Franceら、新宿発次世代担う11組のコンピアルバム登場](https://www.cinra.net/news/2010-04-26-225314-php)
+- 発行者・運営者：CINRA
+- 資料種別：`contemporary_media`
+- 公開日：2010-04-26
+- URL：https://www.cinra.net/news/2010-04-26-225314-php
+- アーカイブURL：未確認
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：vol.1、vol.2、コンピレーション
+
+### 直接確認できる内容
+
+- 3月に新宿MARZと新宿Motionで行われたvol.1について、コンピレーション『TOKYO NEW WAVE 2010』を「出演バンドによる楽曲を収録」と説明する。収録はSuiseiNoboAz、SEBASTIAN X、the mornings、オワリカラ、Far France、シャムキャッツ、ARTLESS NOTE、andymori、太平洋不知火楽団、東京カランコロン、壊れかけのテープレコーダーズの11組。
+- vol.2（2010-06-11）の初期告知として、オワリカラ、SEBASTIAN X、SuiseiNoboAzほかの出演。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 実施確認
+
+### 注意点
+
+- 告知・実施の別：vol.1は`held`（開催後の記事）。
+- 収録11組のうちSuiseiNoboAz、ARTLESS NOTE、andymoriの3組はvol.1の告知（source_0008、source_0010）に名前がない。シークレットゲストは1組とされており、CINRAの説明を3組の出演の根拠とはしない。conflict_0001を参照。
+

@@ -8,3 +8,6 @@
 | 2026-09-07 | `TOKYO NEW WAVE 2010 vol.1 3月28日` | 開催月・会場は確認できたが、日付・全出演者は未確定。 | 当時の会場スケジュール、出演者側告知、Webアーカイブ。 |
 | 2026-09-07 | 外部調査報告の参照URLを再照合 | CDJournalでvol.1の日付とvol.2告知、TOWER RECORDSの現地レポートでvol.2の実施と9名義の実演を確認。 | vol.1のシークレット名義、vol.2の最終全出演者。 |
 | 2026-09-07 | 補強ソース一覧を照合 | OTOTOY、CDJournal、TOWER RECORDS、Victor公式を確認済みとして整理。MARZ／Motion月間記録、旧BabeStar、@tokyonewwaveは完全出演者・会場別情報の継続探索対象。 | vol.1のシークレット名義、vol.2の最終全出演者。 |
+| 2026-11-28 | Wayback CDX：`marz.jp*`（2010年3〜5月）、新宿MARZ 2010年3月スケジュール保存版 | vol.1の会場告知（source_0010）を確認。シークレットゲストの実名なし。2010年6月分は保存なし、新宿Motion分は403。 | Motionの保存版、出演者の当日投稿。 |
+| 2026-11-28 | Bing `"TOKYO NEW WAVE 2010" vol.1 シークレット` | CINRA 2010-04-26（source_0011）でコンピ収録者とvol.1の関係の記述を確認。告知との食い違いをconflict_0001に記録。 | vol.1の当日記録。 |
+
