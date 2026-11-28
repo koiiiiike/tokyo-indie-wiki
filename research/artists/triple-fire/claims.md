@@ -32,7 +32,7 @@
 | triple_claim_013 | label | 初期4作はアクティブの会、EXTRAはSPACE SHOWER MUSIC | `verified` | source_triple_004、007〜010 | 旧JSONを訂正 |
 | triple_claim_014 | event | Shimokitazawa Indie Fanclub 2013出演 | `verified` | source_triple_005 |  |
 | triple_claim_015 | film | 映画『サッドティー』の音楽を担当 | `verified` | source_triple_005、010 |  |
-| triple_claim_016 | network | スカート・ミツメと月光密造の夜を反復開催 | `verified` | source_triple_011〜013 | 2015、2017、2022確認 |
+| triple_claim_016 | network | スカート・ミツメと月光密造の夜を反復開催 | `verified` | source_triple_011〜013、source_triple_013a、source_triple_013b | 2013（第4回）、2015（第5回）、2017、2022確認。2026-11-29更新 |
 | triple_claim_017 | release | 三組の相互coverを収めた『密造盤』を会場流通 | `verified` | source_triple_013 |  |
 | triple_claim_018 | discourse | 2014年HMVが東京インディーズシーンで注目と紹介 | `verified` | source_triple_006 | 媒体評価 |
 | triple_claim_019 | discourse | 2017年媒体が三組を東京インディー三銃士と明記 | `verified` | source_triple_011〜012 | 媒体評価 |

@@ -106,3 +106,19 @@
 - URL：https://mikiki.tokyo.jp/articles/-/5999
 - 種別：`news`
 - 直接確認：三組の相互cover、会場配布・販売、共同制作上の接続。
+
+### source_triple_013a
+- 題名：月光密造の夜（幻燈日記帳）
+- 媒体：澤部渡（スカート）のブログ
+- 公開日：2013-07-12
+- URL：https://sawabe.hatenablog.jp/entry/20130712/1373642489
+- 種別：`social_post`
+- 直接確認：2013年7月10日の第4回月光密造の夜（渋谷WWW）で、ミツメ、トリプルファイヤー、スカートの順に演奏したという主催者の終演後記録。詳細は`research/events/gekko-mitsuzou-no-yoru/`のsource_013。
+
+### source_triple_013b
+- 題名：第五回月光密造の夜BGMリスト（幻燈日記帳）
+- 媒体：澤部渡（スカート）のブログ
+- 公開日：2015-05-12
+- URL：https://sawabe.hatenablog.jp/entry/20150512/1431434544
+- 種別：`social_post`
+- 直接確認：第5回（2015年4月6日、Shibuya O-nest）でスカート、トリプルファイヤー、ミツメの順に演奏したという主催者の終演後記録。告知時の「and more」がトリプルファイヤーだった。詳細は同source_014。
