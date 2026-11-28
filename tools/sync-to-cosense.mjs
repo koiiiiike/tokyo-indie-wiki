@@ -31,22 +31,27 @@ const cliOptions = { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 };
 
 function usage() {
   console.log(`Usage:
-  npm run cosense:sync -- --from REV [--to REV] [--dry-run] [--concurrency N]
+  npm run cosense:sync -- --from REV [--to REV] [--dry-run] [--concurrency N] [--create-missing] [--overwrite]
 
 Applies article additions and changes between two Git revisions to the ${project} Cosense project.
 --to defaults to HEAD and must be the checked-out commit.
 --dry-run reads Cosense pages and prints the plan without editing.
 --concurrency sets how many pages are read at once (default 4, 1-16; HTTP 429 is retried with backoff). Edits always run one at a time.
 Pages whose Cosense text matches no Git version of the article are reported as conflicts and left unchanged.
+--overwrite replaces such pages with the current article instead (Git is treated as correct).
+--create-missing creates a changed article whose page is not found on Cosense.
+Cosense titles ignore letter case; a page whose title differs only in case is another page and is never edited.
 Deleted articles are reported only.`);
 }
 
 export function parseArgs(args) {
   if (args.includes("--help") || args.includes("-h")) return { help: true };
-  const options = { dryRun: false, to: "HEAD", concurrency: 4 };
+  const options = { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false };
   for (let index = 0; index < args.length; index += 1) {
     const arg = args[index];
     if (arg === "--dry-run") options.dryRun = true;
+    else if (arg === "--create-missing") options.createMissing = true;
+    else if (arg === "--overwrite") options.overwrite = true;
     else if (arg === "--concurrency") {
       const value = Number(args[index + 1]);
       if (!Number.isInteger(value) || value < 1 || value > 16) throw new Error("--concurrency needs an integer from 1 to 16");
@@ -186,16 +191,35 @@ async function planChange(change, context) {
   const article = await buildArticleFromMarkdown(await git(["show", `${to}:${change.newPath}`]), change.newPath);
   const result = { title: article.title, source: change.newPath };
   const target = await readPage(article.title);
+  const create = (note) => ({
+    ...result, status: "would-create", ...(note ? { note } : {}),
+    apply: async () => { await publishArticle(article); return { ...result, status: "created", ...(note ? { note } : {}) }; },
+  });
+  const update = (page, note, renamed = page.title !== article.title ? { renamedFrom: page.title } : {}) => {
+    const count = buildEditOps(page.lines, article.lines).length;
+    const text = [note, `${count} line operation(s)`].filter(Boolean).join("; ");
+    return {
+      ...result, ...renamed, status: "would-update", note: text,
+      apply: async () => ({ ...result, ...renamed, status: "updated", note: [note, `${await updatePage(page, article)} line operation(s)`].filter(Boolean).join("; ") }),
+    };
+  };
+  // Cosense resolves titles without regard to letter case, so readPage("COSMOS")
+  // may return the page "cosmos". Only an exact title is the article's page.
+  const exact = (page, title) => page.persistent === true && page.title === title;
+  const caseVariant = (page, title) => page.persistent === true && page.title !== title;
+  if (caseVariant(target, article.title)) {
+    return { ...result, status: "conflict", note: `The title is taken by the different page ${JSON.stringify(target.title)} (Cosense titles ignore letter case)` };
+  }
 
   if (change.kind === "add") {
-    if (target.persistent === true) {
-      return sameText(article, textOf(target)) ? { ...result, status: "unchanged" } : { ...result, status: "conflict", note: "A different page with this title already exists" };
-    }
-    return { ...result, status: "would-create", apply: async () => { await publishArticle(article); return { ...result, status: "created" }; } };
+    if (!exact(target, article.title)) return create();
+    if (sameText(article, textOf(target))) return { ...result, status: "unchanged" };
+    if (context.overwrite) return update(target, "overwrote the existing page");
+    return { ...result, status: "conflict", note: "A different page with this title already exists" };
   }
 
   const previous = await previousVersions(change, from, to, article);
-  if (target.persistent === true && sameText(article, textOf(target))) return { ...result, status: "unchanged" };
+  if (exact(target, article.title) && sameText(article, textOf(target))) return { ...result, status: "unchanged" };
   if (previous.length === 0) return { ...result, status: "unchanged", note: "Converted text did not change" };
 
   // The page is looked up by every earlier title, newest first, so that a
@@ -204,21 +228,25 @@ async function planChange(change, context) {
   const earlierTitles = previous.slice().reverse().map((version) => version.title).filter((title) => title !== article.title);
   const titles = [...new Set([...earlierTitles, article.title])];
   let page = null;
+  const skipped = [];
   for (const title of titles) {
     const found = title === article.title ? target : await readPage(title);
-    if (found.persistent === true) { page = found; break; }
+    if (exact(found, title)) { page = found; break; }
+    if (caseVariant(found, title)) skipped.push(`${JSON.stringify(title)} resolved to the different page ${JSON.stringify(found.title)}`);
   }
-  if (!page) return { ...result, status: "conflict", note: `No Cosense page found for ${titles.map((title) => JSON.stringify(title)).join(", ")}` };
+  if (!page) {
+    const note = [`No Cosense page found for ${titles.map((title) => JSON.stringify(title)).join(", ")}`, ...skipped].join("; ");
+    return context.createMissing ? create(note) : { ...result, status: "conflict", note: `${note}; use --create-missing to create it` };
+  }
   if (page.title !== article.title && target.persistent === true) {
     return { ...result, status: "conflict", note: `Cannot rename ${JSON.stringify(page.title)}: the new title is already used` };
   }
   const known = previous.find((version) => version.title === page.title && sameText(version, textOf(page)));
-  if (!known) return { ...result, status: "conflict", note: `Cosense text of ${JSON.stringify(page.title)} matches no Git version; it may have been edited on Cosense` };
-  const renamed = page.title !== article.title ? { renamedFrom: page.title } : {};
-  return {
-    ...result, ...renamed, status: "would-update", note: `${buildEditOps(page.lines, article.lines).length} line operation(s)`,
-    apply: async () => ({ ...result, ...renamed, status: "updated", note: `${await updatePage(page, article)} line operation(s)` }),
-  };
+  if (!known) {
+    if (context.overwrite) return update(page, "overwrote edits made on Cosense");
+    return { ...result, status: "conflict", note: `Cosense text of ${JSON.stringify(page.title)} matches no Git version; it may have been edited on Cosense` };
+  }
+  return update(page);
 }
 
 async function mapConcurrent(items, limit, task) {
@@ -258,7 +286,7 @@ async function main() {
   catch { throw new Error(`--from ${options.from} is not an ancestor of ${options.to}`); }
 
   const changes = parseNameStatus(await git(["diff", "--name-status", "-z", "-M", "--no-ext-diff", from, to, "--", "articles"]));
-  const context = { from, to, dryRun: options.dryRun };
+  const context = { from, to, dryRun: options.dryRun, createMissing: options.createMissing, overwrite: options.overwrite };
   console.log(`Range: ${from.slice(0, 12)}..${to.slice(0, 12)}`);
   console.log(`${changes.length} article change(s)`);
   if (changes.some((change) => change.kind !== "delete")) {

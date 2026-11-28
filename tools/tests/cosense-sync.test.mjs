@@ -55,8 +55,9 @@ test("edit ops keep unchanged line ids and reproduce the target text", () => {
 });
 
 test("arguments require a start revision and a bounded read concurrency", () => {
-  assert.deepEqual(parseArgs(["--from", "abc"]), { dryRun: false, to: "HEAD", concurrency: 4, from: "abc" });
+  assert.deepEqual(parseArgs(["--from", "abc"]), { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false, from: "abc" });
   assert.equal(parseArgs(["--from", "abc", "--concurrency", "1", "--dry-run"]).concurrency, 1);
+  assert.deepEqual([parseArgs(["--from", "a", "--create-missing", "--overwrite"])].map(({ createMissing, overwrite }) => [createMissing, overwrite]), [[true, true]]);
   assert.throws(() => parseArgs([]), /--from is required/);
   for (const value of ["0", "17", "x"]) assert.throws(() => parseArgs(["--from", "abc", "--concurrency", value]), /--concurrency/);
   assert.throws(() => parseArgs(["--from", "abc", "--bogus"]), /Unknown argument/);
@@ -96,7 +97,8 @@ const args = process.argv.slice(2);
 appendFileSync(process.env.FAKE_COSENSE_LOG, args[0] + '\\n');
 const project = 'https://scrapbox.io/tokyo-indie/';
 const nextId = () => 'L' + (state.counter++);
-const page = (title) => Object.values(state.pages).find((item) => item.title === title);
+// Cosense resolves page titles without regard to letter case.
+const page = (title) => Object.values(state.pages).find((item) => item.title.toLowerCase() === title.toLowerCase());
 ${applyOps.toString()}
 const option = (name) => { const index = args.indexOf(name); return index < 0 ? null : args[index + 1]; };
 const positional = args.slice(1).filter((arg, index, all) => !arg.startsWith('--') && all[index - 1] !== '--input-file');
@@ -295,4 +297,32 @@ test("sync reports a missing page and a title that is already taken", async (t) 
   assert.match(result.stdout, /conflict: A .*No Cosense page found/);
   assert.match(result.stdout, /conflict: Taken .*already used/);
   assert.doesNotMatch(result.calls, /previewEdit|submitEdit/);
+});
+
+test("pages whose titles differ only in case are other pages; --create-missing and --overwrite apply Git", async (t) => {
+  const { root, commit, seed, pages, sync } = await fixture(t);
+  await put(root, "articles/songs/cosmos.md", "# COSMOS\nOld\n");
+  await put(root, "articles/artists/drift.md", "# Drift\nv1\n");
+  await put(root, "articles/artists/case.md", "# Case\nv1\n");
+  const base = await commit("base");
+  // "cosmos" is another artist's song; "Drift" was edited on Cosense.
+  await seed(["cosmos\nAnother song", "Drift\nEdited on Cosense", "case\nAnother page"]);
+  await put(root, "articles/songs/cosmos.md", "# COSMOS (Band)\nNew\n");
+  await put(root, "articles/artists/drift.md", "# Drift\nv2\n");
+  await put(root, "articles/artists/case.md", "# Case\nv2\n");
+  await commit("change");
+
+  const plain = await sync("--from", base, "--dry-run");
+  assert.equal(plain.code, 1);
+  assert.match(plain.stdout, /conflict: COSMOS \(Band\) .*"COSMOS" resolved to the different page "cosmos"; use --create-missing/);
+  assert.match(plain.stdout, /conflict: Drift .*edited on Cosense/);
+  assert.match(plain.stdout, /conflict: Case .*taken by the different page "case"/);
+
+  const forced = await sync("--from", base, "--create-missing", "--overwrite");
+  assert.equal(forced.code, 1, forced.stdout);
+  assert.match(forced.stdout, /created: COSMOS \(Band\) /);
+  assert.match(forced.stdout, /updated: Drift .*overwrote edits made on Cosense/);
+  // A case-only collision is never overwritten, even with --overwrite.
+  assert.match(forced.stdout, /conflict: Case /);
+  assert.deepEqual(await pages(), { cosmos: "cosmos\nAnother song", Drift: "Drift\nv2", case: "case\nAnother page", "COSMOS (Band)": "COSMOS (Band)\nNew" });
 });

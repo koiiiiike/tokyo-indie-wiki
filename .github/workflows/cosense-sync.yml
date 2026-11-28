@@ -19,6 +19,16 @@ on:
         required: false
         type: boolean
         default: true
+      create_missing:
+        description: 'Create changed articles whose page is not found on Cosense'
+        required: false
+        type: boolean
+        default: false
+      overwrite:
+        description: 'Replace pages edited on Cosense with the Git article'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -76,7 +86,9 @@ jobs:
           COSENSE_PAT: ${{ secrets.COSENSE_PAT }}
           FROM: ${{ steps.range.outputs.from }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
-        run: npm run cosense:sync -- --from "$FROM" --to "$GITHUB_SHA" $DRY_RUN
+          CREATE_MISSING: ${{ github.event_name == 'workflow_dispatch' && inputs.create_missing && '--create-missing' || '' }}
+          OVERWRITE: ${{ github.event_name == 'workflow_dispatch' && inputs.overwrite && '--overwrite' || '' }}
+        run: npm run cosense:sync -- --from "$FROM" --to "$GITHUB_SHA" $DRY_RUN $CREATE_MISSING $OVERWRITE
       - name: Move cosense-synced tag
         if: github.event_name == 'push' || !inputs.dry_run
         env:
