@@ -143,7 +143,11 @@ Gitの正本を正とする判断をした場合は、管理者が次の指定�
 - `--create-missing`：変更された記事のページがCosenseにない場合に新規作成する。
 - ページ名の大文字・小文字だけが異なる別ページとの衝突は、どちらを指定しても`conflict`のまま残す。
 
-workflowの手動実行では`overwrite`・`create_missing`の入力で同じ指定ができる。先に`dry_run`のまま実行し、対象を確認する。同期は何度実行しても反映済みのページを再編集しない。
+workflowの手動実行では`overwrite`・`create_missing`の入力で同じ指定ができる。先に`dry_run`のまま実行し、対象を確認する。ローカルで特定の記事だけを対象にする場合は`--path articles/<記事>.md`を記事ごとに指定する。
+
+```sh
+npm run cosense:sync -- --from cosense-synced --dry-run --overwrite --path articles/artists/mitsume.md
+```同期は何度実行しても反映済みのページを再編集しない。
 
 ローカルで確認する場合は、mainを取得した状態で次を実行する。`--dry-run`はCosenseのページを照会して予定を表示し、編集しない。`--to`は省略時にHEADとなり、チェックアウト中のコミットだけを指定できる。ページの照会は`--concurrency`（既定4、1〜16）件ずつ並行して行い、編集は常に一件ずつ行う。CosenseがHTTP 429（要求過多）を返した照会は、待ち時間を延ばしながら再試行する。
 

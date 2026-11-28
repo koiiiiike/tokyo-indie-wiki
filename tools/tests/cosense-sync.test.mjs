@@ -55,12 +55,14 @@ test("edit ops keep unchanged line ids and reproduce the target text", () => {
 });
 
 test("arguments require a start revision and a bounded read concurrency", () => {
-  assert.deepEqual(parseArgs(["--from", "abc"]), { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false, from: "abc" });
+  assert.deepEqual(parseArgs(["--from", "abc"]), { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false, paths: [], from: "abc" });
   assert.equal(parseArgs(["--from", "abc", "--concurrency", "1", "--dry-run"]).concurrency, 1);
   assert.deepEqual([parseArgs(["--from", "a", "--create-missing", "--overwrite"])].map(({ createMissing, overwrite }) => [createMissing, overwrite]), [[true, true]]);
   assert.throws(() => parseArgs([]), /--from is required/);
   for (const value of ["0", "17", "x"]) assert.throws(() => parseArgs(["--from", "abc", "--concurrency", value]), /--concurrency/);
   assert.throws(() => parseArgs(["--from", "abc", "--bogus"]), /Unknown argument/);
+  assert.deepEqual(parseArgs(["--from", "a", "--path", "articles/x.md", "--path", "./articles/y.md"]).paths, ["articles/x.md", "articles/y.md"]);
+  for (const value of ["README.md", "articles/README.md", "articles/../x.md", "articles/x.txt"]) assert.throws(() => parseArgs(["--from", "a", "--path", value]), /--path/);
 });
 
 test("name-status parsing keeps only article changes and follows renames", () => {
@@ -311,6 +313,10 @@ test("pages whose titles differ only in case are other pages; --create-missing a
   await put(root, "articles/artists/drift.md", "# Drift\nv2\n");
   await put(root, "articles/artists/case.md", "# Case\nv2\n");
   await commit("change");
+
+  const limited = await sync("--from", base, "--dry-run", "--path", "articles/artists/drift.md");
+  assert.match(limited.stdout, /^1 article change\(s\)$/m);
+  assert.doesNotMatch(limited.stdout, /COSMOS|Case/);
 
   const plain = await sync("--from", base, "--dry-run");
   assert.equal(plain.code, 1);

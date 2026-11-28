@@ -31,7 +31,7 @@ const cliOptions = { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 };
 
 function usage() {
   console.log(`Usage:
-  npm run cosense:sync -- --from REV [--to REV] [--dry-run] [--concurrency N] [--create-missing] [--overwrite]
+  npm run cosense:sync -- --from REV [--to REV] [--dry-run] [--concurrency N] [--create-missing] [--overwrite] [--path ARTICLE.md ...]
 
 Applies article additions and changes between two Git revisions to the ${project} Cosense project.
 --to defaults to HEAD and must be the checked-out commit.
@@ -41,17 +41,26 @@ Pages whose Cosense text matches no Git version of the article are reported as c
 --overwrite replaces such pages with the current article instead (Git is treated as correct).
 --create-missing creates a changed article whose page is not found on Cosense.
 Cosense titles ignore letter case; a page whose title differs only in case is another page and is never edited.
+--path limits the sync to the given article files (repeatable).
 Deleted articles are reported only.`);
 }
 
 export function parseArgs(args) {
   if (args.includes("--help") || args.includes("-h")) return { help: true };
-  const options = { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false };
+  const options = { dryRun: false, to: "HEAD", concurrency: 4, createMissing: false, overwrite: false, paths: [] };
   for (let index = 0; index < args.length; index += 1) {
     const arg = args[index];
     if (arg === "--dry-run") options.dryRun = true;
     else if (arg === "--create-missing") options.createMissing = true;
     else if (arg === "--overwrite") options.overwrite = true;
+    else if (arg === "--path") {
+      const value = args[index + 1];
+      if (!value || value.startsWith("--")) throw new Error("--path needs an article file");
+      const normalized = path.posix.normalize(value.replaceAll(path.sep, "/"));
+      if (!isArticlePath(normalized) || normalized.includes("..")) throw new Error(`--path must be an article Markdown file below articles/: ${value}`);
+      options.paths.push(normalized);
+      index += 1;
+    }
     else if (arg === "--concurrency") {
       const value = Number(args[index + 1]);
       if (!Number.isInteger(value) || value < 1 || value > 16) throw new Error("--concurrency needs an integer from 1 to 16");
@@ -285,7 +294,7 @@ async function main() {
   try { await git(["merge-base", "--is-ancestor", from, to]); }
   catch { throw new Error(`--from ${options.from} is not an ancestor of ${options.to}`); }
 
-  const changes = parseNameStatus(await git(["diff", "--name-status", "-z", "-M", "--no-ext-diff", from, to, "--", "articles"]));
+  const changes = parseNameStatus(await git(["diff", "--name-status", "-z", "-M", "--no-ext-diff", from, to, "--", ...(options.paths.length ? options.paths : ["articles"])]));
   const context = { from, to, dryRun: options.dryRun, createMissing: options.createMissing, overwrite: options.overwrite };
   console.log(`Range: ${from.slice(0, 12)}..${to.slice(0, 12)}`);
   console.log(`${changes.length} article change(s)`);

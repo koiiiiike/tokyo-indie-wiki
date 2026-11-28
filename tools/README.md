@@ -132,7 +132,7 @@ npm run publish -- --dry-run articles/about-this-wiki.md
 
 ## mainの差分の同期
 
-`npm run cosense:sync -- --from <rev> [--to <rev>] [--dry-run]`は、二つのコミット間の`articles/`の追加・変更をCosenseへ反映する。既存ページはCosenseの本文がGitにある版と一致するときだけ行単位で更新し、Cosense側で編集されたページは`conflict`として残す。削除は報告だけを行う。管理者がGitを正と判断した場合は`--overwrite`でCosense側の編集を置き換え、`--create-missing`で見つからないページを作成する。ページ名の大文字・小文字だけが異なるページは別ページとして扱う。通常は[Cosense同期のworkflow](../.github/workflows/cosense-sync.yml)がmainへのpush時に実行する。手順と判断基準は[`editorial/cosense-publishing.md`](../editorial/cosense-publishing.md#mainマージ後の自動同期)を参照する。
+`npm run cosense:sync -- --from <rev> [--to <rev>] [--dry-run]`は、二つのコミット間の`articles/`の追加・変更をCosenseへ反映する。既存ページはCosenseの本文がGitにある版と一致するときだけ行単位で更新し、Cosense側で編集されたページは`conflict`として残す。削除は報告だけを行う。管理者がGitを正と判断した場合は`--overwrite`でCosense側の編集を置き換え、`--create-missing`で見つからないページを作成する。`--path`で対象の記事を限定できる。ページ名の大文字・小文字だけが異なるページは別ページとして扱う。通常は[Cosense同期のworkflow](../.github/workflows/cosense-sync.yml)がmainへのpush時に実行する。手順と判断基準は[`editorial/cosense-publishing.md`](../editorial/cosense-publishing.md#mainマージ後の自動同期)を参照する。
 
 ## 全アーティスト記事の一括公開
 
