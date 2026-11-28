@@ -29,6 +29,7 @@
 |---|---|---|---|---|---|---|
 | article_0001 | このWikiの見方 | サイト案内 | published | 2026-07-28 | [記事](../articles/how-to-use-this-wiki.md) | Cosenseへの投稿と本文照合を完了 |
 | article_0002 | 東日本大震災と東京インディー | 読み物／時代背景 | published | 2026-07-28 | [記事](../articles/concepts/great-east-japan-earthquake-and-tokyo-indie.md) | Cosenseへの投稿と本文照合を完了。[調査記録](../research/topics/great-east-japan-earthquake-and-tokyo-indie/overview.md)。 |
+| article_0003 | 新型コロナウイルス感染症と東京インディー | 読み物／時代背景 | research_and_writing | 2026-11-29 | [記事](../articles/concepts/covid-19-and-tokyo-indie.md) | [調査記録](../research/topics/covid-19-and-tokyo-indie/overview.md)。会場支援、閉店・再開、配信、制作、回顧の初稿。母集団の横断探索と主要会場の対応は未確認。 |
 | event_0001 | Shimokitazawa Indie Fanclub | イベント親記事 | published | 2026-09-07 | [記事](../articles/events/series/shimokitazawa-indie-fanclub.md) | [調査記録](../research/events/shimokitazawa-indie-fanclub/overview.md)。2011年回を確認。 |
 | event_0002 | 月刊ウォンブ！ | イベント親記事 | published | 2026-09-07 | [記事](../articles/events/series/gekkan-womb.md) | [調査記録](../research/events/gekkan-womb/overview.md)。2013年の確認範囲を記録。 |
 | event_0003 | EASY | イベント親記事 | published | 2026-09-07 | [記事](../articles/events/series/easy.md) | [調査記録](../research/events/easy/overview.md)。2014年・2015年の告知範囲を記録。 |
