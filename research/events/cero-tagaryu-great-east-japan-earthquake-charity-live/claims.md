@@ -2,7 +2,13 @@
 
 | 主張ID | 主張 | 状態 | 支持出典 | 最終確認日 | 備考 |
 |---|---|---|---|---|---|
-| claim_0001 | 「cero×田我流 ～東日本大震災チャリティライブ～」は2013-03-11に渋谷WWWで開催予定として告知された。 | `verified` | source_0001, source_0002 | 2026-09-07 | 告知。 |
-| claim_0002 | Qeticはceroと田我流をラインナップとして記載し、ele-kingはDJサイトウ"JxJx"ジュンを併記した。 | `verified` | source_0001, source_0002 | 2026-09-07 | 実演は未確認。 |
-| claim_0003 | チケット売上から経費を引いた収益の全額を被災地へ寄付する計画と、YouTube Live配信・JustGiving JAPANを通じた視聴者寄付の仕組みが告知された。 | `verified` | source_0001 | 2026-09-07 | 実施・寄付実績は未確認。 |
-| claim_0004 | 寄付先はアーティスト、カクバリズム、Mary Joy Recordings、WWWが協議後に発表する予定とされた。 | `verified` | source_0001 | 2026-09-07 | 実際の決定先は未確認。 |
+| claim_0001 | 「cero×田我流 ～東日本大震災チャリティライブ～」は2013-03-11に渋谷WWWで開催予定として告知された。 | `verified` | source_0001, source_0002 | 2026-09-07 | 告知。実施はclaim_0006。 |
+| claim_0002 | Qeticはceroと田我流をラインナップとして記載し、ele-kingはDJサイトウ"JxJx"ジュンを併記した。 | `verified` | source_0001, source_0002 | 2026-09-07 | 告知。実演はclaim_0006・claim_0007。 |
+| claim_0003 | チケット売上から経費を引いた収益の全額を被災地へ寄付する計画と、YouTube Live配信・JustGiving JAPANを通じた視聴者寄付の仕組みが告知された。 | `verified` | source_0001 | 2026-09-07 | 計画の告知。実績はclaim_0006・claim_0008。 |
+| claim_0004 | 寄付先はアーティスト、カクバリズム、Mary Joy Recordings、WWWが協議後に発表する予定とされた。 | `verified` | source_0001 | 2026-09-07 | 予定の告知。決定先はclaim_0009。 |
+| claim_0005 | 公演の主催・企画制作は、WWW／カクバリズム／Mary Joy Recordingsと告知された。 | `verified` | source_0003 | 2026-11-28 | WWW公式YouTubeの告知動画説明文にも同じ表記。 |
+| claim_0006 | 公演は2013-03-11に渋谷WWWで行われ、田我流、ceroが出演し、YouTube Liveで配信された。 | `verified` | source_0004, source_0005, source_0006, source_0007, source_0008 | 2026-11-28 | 公式の事後報告と出演者・公式アーカイブ映像。出演順と共演曲はsource_0008（個人の視聴記録）による。 |
+| claim_0007 | DJサイトウ"JxJx"ジュンが当日DJを務めた。 | `verified` | source_0003, source_0008 | 2026-11-28 | 実演はsource_0008（個人の視聴記録）のみ。 |
+| claim_0008 | 来場者は380名で、チケット収益785,852円、インターネット募金215,000円、合計1,000,852円が集まった（2013-03-12時点）。 | `verified` | source_0004, source_0005 | 2026-11-28 | インターネット募金は報告時点でも受付中。 |
+| claim_0009 | チケット収益785,852円は、WWW運営会社・カクバリズム・Mary Joy Recordingsの協議により、あしなが育英会の「東北レインボーハウス」の建設・運営資金へ寄付され、2013-06-10に送金が完了した。 | `verified` | source_0005 | 2026-11-28 | インターネット募金の寄付先は同報告に記載なし。 |
+
