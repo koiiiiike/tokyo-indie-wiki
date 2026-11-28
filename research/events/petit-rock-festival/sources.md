@@ -223,3 +223,212 @@
 - 告知・実施の別：後年の出演者・来場者回顧による`held`確認。11月3日の実施、全出演者の実施は確認できない。
 - 読み取りにくい箇所・欠落：会場の細部は記載しない。
 - 他資料との不一致：なし。
+
+## source_0008
+
+- 資料名：[プチロックフェスティバル ＊ 2009](https://web.archive.org/web/20121107175737/http://www.petitrockfes.com:80/history/2009.html)
+- 発行者・運営者：Petit Rock Festival（公式サイト petitrockfes.com）
+- 資料種別：`official_announcement`
+- 公開日：未確認（取得版は2012-11-07保存のHISTORY頁）
+- URL：http://www.petitrockfes.com/history/2009.html
+- アーカイブURL：https://web.archive.org/web/20121107175737/http://www.petitrockfes.com:80/history/2009.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2009年回
+
+### 直接確認できる内容
+
+- 2009年の回を11月1日〜3日、日本大学藝術学部所沢キャンパス103教室とする。
+- 11月1日はショピンのライブ（OPEN 13:00／START 13:30、500円）、11月2日は料理創作ユニットGomaのワークショップ、11月3日はBoojilの講演とワークショップ。
+
+### この資料が支える区分
+
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+
+### 注意点
+
+- 告知・実施の別：`announced`。
+- 主催者サイトの過去回一覧で、当日の記録ではない。
+- 会場は所沢キャンパスで、2010年以降の江古田キャンパス録音スタジオAとは異なる。
+
+## source_0009
+
+- 資料名：[プチロックフェスティバル ＊ 2010](https://web.archive.org/web/20121107175742/http://www.petitrockfes.com:80/history/2010.html)
+- 発行者・運営者：Petit Rock Festival（公式サイト petitrockfes.com）
+- 資料種別：`official_announcement`
+- 公開日：未確認（取得版は2012-11-07保存のHISTORY頁）
+- URL：http://www.petitrockfes.com/history/2010.html
+- アーカイブURL：https://web.archive.org/web/20121107175742/http://www.petitrockfes.com:80/history/2010.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2010年回
+
+### 直接確認できる内容
+
+- 3日間の日別出演者、会場、時刻、料金。11月3日はおかっぱーずギター、青谷明日香、モボ、今野英明、一十三十一×U-zhaan、やけのはら+DORIAN。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 出演予定
+
+### 注意点
+
+- 告知・実施の別：`announced`。
+- 開催日を「2011年11月1日（月）」と記すが、曜日は2010年のもので誤記と見られる。
+- 11月2日の出演者をsource_0001は「Peace-K&hanchan」、本頁は「hanp」と記す。
+- 出演者の実演は示さない。
+
+## source_0010
+
+- 資料名：[プチロックフェスティバル ＊ 2011](https://web.archive.org/web/20121107175817/http://www.petitrockfes.com:80/history/2011.html)
+- 発行者・運営者：Petit Rock Festival（公式サイト petitrockfes.com）
+- 資料種別：`official_announcement`
+- 公開日：未確認（取得版は2012-11-07保存のHISTORY頁）
+- URL：http://www.petitrockfes.com/history/2011.html
+- アーカイブURL：https://web.archive.org/web/20121107175817/http://www.petitrockfes.com:80/history/2011.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2011年回
+
+### 直接確認できる内容
+
+- 3日間の日別出演者、会場、時刻、料金。
+- source_0013の動画（七尾旅人×マジカルパワーマコ×U-zhaan）をライブ映像として埋め込む。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 実施確認
+
+### 注意点
+
+- 告知・実施の別：`held`。
+- 日別出演者はsource_0002と一致する。
+
+## source_0011
+
+- 資料名：[Petit Rock Festival（公式トップ）](https://web.archive.org/web/20121106093109/http://www.petitrockfes.com:80/)
+- 発行者・運営者：Petit Rock Festival（公式サイト petitrockfes.com）
+- 資料種別：`official_announcement`
+- 公開日：2012年（取得版は2012-11-06保存）
+- URL：http://www.petitrockfes.com/
+- アーカイブURL：https://web.archive.org/web/20121106093109/http://www.petitrockfes.com:80/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2012年回
+
+### 直接確認できる内容
+
+- 2012年回のお知らせ一覧。10月9日にyounGSoundsの出演決定、10月24日にタイムテーブル発表、10月30日に来場者全員へのタイカレー缶配布、10月31日にDustin Wongの出演決定。
+
+### この資料が支える区分
+
+- [x] 出演予定
+- [x] 変更・中止・延期
+
+### 注意点
+
+- 告知・実施の別：`announced`。
+- Dustin Wongはsource_0004の出演予定19組に含まれない追加出演。
+- 2013年4月・10月、2014年12月の保存版でもトップの最新のお知らせは2012年回で、2013年以降の回の告知はない。終了の宣言は未確認。
+
+## source_0012
+
+- 資料名：[NEWS（プチロックフェスティバル）](https://web.archive.org/web/20121107122820/http://www.petitrockfes.com:80/news/top.html)
+- 発行者・運営者：Petit Rock Festival（公式サイト petitrockfes.com）
+- 資料種別：`official_announcement`
+- 公開日：2012-10-30付記事を含む（取得版は2012-11-07保存）
+- URL：http://www.petitrockfes.com/news/top.html
+- アーカイブURL：https://web.archive.org/web/20121107122820/http://www.petitrockfes.com:80/news/top.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2012年回、親イベント
+
+### 直接確認できる内容
+
+- 2012年の来場者向け告知の本文で、運営者を「プチロック主催の仲原」と記す。
+
+### この資料が支える区分
+
+- [x] イベント名・主催
+
+### 注意点
+
+- 告知・実施の別：`announced`。
+- 学校・芸術祭実行委員会を主催とする表記は、本頁と注意事項頁（notice.html）にない。
+
+## source_0013
+
+- 資料名：[シャチョサン•セッション（七尾旅人×マジカルパワーマコ×U-zhaan）](https://web.archive.org/web/20111114015808/http://www.youtube.com/watch?v=mp6vcl_b6yI&gl=US&hl=en)
+- 発行者・運営者：YouTube投稿者 Takeshi Awaya（@dreamofembryo）
+- 資料種別：`other`
+- 公開日：2011-11-07
+- URL：https://www.youtube.com/watch?v=mp6vcl_b6yI
+- アーカイブURL：https://web.archive.org/web/20111114015808/http://www.youtube.com/watch?v=mp6vcl_b6yI&gl=US&hl=en
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2011年回（11月5日）
+
+### 直接確認できる内容
+
+- 説明文は「プチロックフェスティバル 2011 11/5」とし、七尾旅人、マジカルパワーマコ、U-zhaanのセッションを収める。
+
+### この資料が支える区分
+
+- [x] 実施確認
+- [x] 出演者の実演
+
+### 注意点
+
+- 告知・実施の別：`held`。
+- 投稿者の立場（主催者・出演者・来場者）は未確認。source_0010が本動画をライブ映像として埋め込むため、主催者側の参照がある。
+- マジカルパワーマコはsource_0002の告知に含まれない。
+- 映像の内容は題名と説明文で確認し、全編は視聴していない。
+
+## source_0014
+
+- 資料名：[サニーデイ・サービス LIVE - PAST](http://rose-records.jp/livedate/artists/sunnydayservice/)
+- 発行者・運営者：ROSE RECORDS
+- 資料種別：`other`
+- 公開日：未確認（閲覧時点の一覧）
+- URL：http://rose-records.jp/livedate/artists/sunnydayservice/
+- アーカイブURL：未確認
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：2011年回（11月3日）
+
+### 直接確認できる内容
+
+- サニーデイ・サービスの過去公演一覧に、2011年11月3日（木）＜プチロックフェスティバル＞＠日本大学芸術学部江古田キャンパス・録音スタジオAを掲載する。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 実施確認
+
+### 注意点
+
+- 告知・実施の別：`held`。
+- 所属レーベルによる過去公演の一覧で、当日の報告ではない。
+
+## source_0015
+
+- 資料名：[仲原達彦と〈月刊ウォンブ！〉の挑戦](https://www.ele-king.net/interviews/003001/)
+- 発行者・運営者：ele-king（取材・文：橋元優歩）
+- 資料種別：`interview`
+- 公開日：2013-04-07
+- URL：https://www.ele-king.net/interviews/003001/
+- アーカイブURL：未確認
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：親イベント
+
+### 直接確認できる内容
+
+- 仲原が、学校の力を借りずに個人で企画していたと述べる。プチロックを「去年、一昨年」行ったとする発言がある。
+
+### この資料が支える区分
+
+- [x] イベント名・主催
+- [x] 企画意図・特徴
+
+### 注意点
+
+- 告知・実施の別：`held`。
+- 本文に「4年」という語はない。conflict_0001の「2013年の発言」の出典はこの記事ではない。
