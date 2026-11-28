@@ -7,4 +7,4 @@
 | 2026-09-07 | 公演名＋実施／寄付 | 事後の公式報告・寄付先決定の一次資料は確認できず。 | — | WWW、カクバリズム、Mary Joy Recordings、JustGivingのアーカイブ。 |
 | 2026-11-28 | Bing「cero 田我流 チャリティライブ WWW 2013 寄付」ほか3件 | 田我流ブログの寄付金報告、DAXのライブ映像、WWW公式YouTubeの告知動画、配信視聴者のブログを確認。 | source_0006, source_0007, source_0008 | WWWの報告原本。 |
 | 2026-11-28 | Wayback Machine：`www-shibuya.jp/schedule/1303/003618.html`（2013-07-19保存）と同頁からリンクされたNEWS2件 | 主催表記、2013-03-12付寄付金報告、2013-06-18付寄付先報告を確認。 | source_0003, source_0004, source_0005 | インターネット募金の寄付先。 |
-
+| 2026-11-28 | Wayback CDX：justgiving.jp/c/8732、justgiving.jp/npo/223 | インターネット募金の寄付先と2013-03-15時点の金額を確認。団体ページに本件の内訳はなし。 | source_0009 | 最終額。 |
