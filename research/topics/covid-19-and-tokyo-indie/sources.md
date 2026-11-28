@@ -219,6 +219,19 @@
 
 ページに無い内容：新型コロナウイルス感染症への言及。
 
+## source_0019
+
+- 資料種別：`news`
+- 題名：[シャムキャッツが解散「このバンドに青春の全てを捧げた事を誇りに思います」](https://natalie.mu/music/news/385485)
+- 媒体・公開主体：音楽ナタリー
+- 公開日：2020-06-30
+- 確認日：2026-11-29
+- リンク状態：`active`（ブラウザで閲覧）
+
+直接確認できる内容：2020年6月30日の解散発表。メンバーは同年を各自の独創性の発展や活動の拡張に費やす予定だったが、昨今の情勢を考慮しつつ、個人の理想の追求や抱える問題の解決のために話し合い、解散を決めたこと。メンバー4人はTETRA RECORDSを通して活動を続けること。
+
+ページに無い内容：「情勢」が何を指すかの明示。シャムキャッツの調査概要が2020年の音楽ナタリーの記述として挙げる「2010年代の東京インディーロックシーンを語るうえで欠かせないバンド」という位置づけ（本文を検索して見つからなかった）。
+
 ## 既存の調査記録から参照する出典
 
 以下は他の対象の調査記録で確認済みの出典である。本調査では再読していないため、確認内容は各記録を正本とする。
@@ -229,7 +242,7 @@
 | [東京BOREDOM](../../events/tokyo-boredom/sources.md) | source_009（音楽ナタリー 2020-07-27） | #13のGOODMANを中心とする配信 |
 | [Taiko Super Kicks](../../artists/taiko-super-kicks/sources.md) | source_tsk_012（ぴあ音楽 2020-11-18） | 『ありあけ』の発売日と制作方法 |
 | [Have a Nice Day!](../../artists/have-a-nice-day/sources.md) | source_hnd_013（音楽ナタリー 2020-07-27） | 『Rhapsodies 2020』とコロナ期の制作 |
-| [シャムキャッツ](../../artists/sham-cats/sources.md) | source_sc_006（音楽ナタリー） | 2020-06-30の解散発表と説明された理由。2020年の報道による「2010年代の東京インディーロックシーン」への位置づけは[調査概要](../../artists/sham-cats/overview.md)を参照 |
+| [シャムキャッツ](../../artists/sham-cats/sources.md) | source_sc_006（音楽ナタリー） | 2020-06-30の解散発表。本調査ではsource_0019として再読した |
 | [来来来チーム](../../artists/rairairai-team/sources.md) | source_rrr_009 | 2022-09-04の下北沢LIVE HAUSでの発売記念公演 |
 | [東京BOREDOM](../../events/tokyo-boredom/claims.md) | source_003、source_016（claim_015） | 2011-08-15の東京BOREDOM×FUKUSHIMA!の秋葉原CLUB GOODMANでの実施 |
 | [東日本大震災と東京インディー](../great-east-japan-earthquake-and-tokyo-indie/claims.md) | claim_0016の支持出典 | 2011-05-14のceroの仙台での支援イベント出演 |
