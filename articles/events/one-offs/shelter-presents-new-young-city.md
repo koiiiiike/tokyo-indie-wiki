@@ -1,17 +1,21 @@
 # SHELTER presents “New Young City”
 
-[SHELTER] presents “New Young City”は、2012年2月6日に[下北沢SHELTER]で行われた会場主催企画である。確認できた出演者は[スカート]と[ミツメ]である。
+[SHELTER] presents “New Young City”は、2012年2月6日に[下北沢SHELTER]で行われた会場主催企画である。[スカート]と[ミツメ]が初めて対バンした公演として知られる。
 
 ## 基本情報
 
 - 開催日：2012年2月6日
 - 会場：[下北沢SHELTER]
-- 主催：[SHELTER] presents表記による会場主催企画。正式な主催者クレジットの詳細は確認できない。
-- 形式：[スカート]と[ミツメ]の対バン
-- 実施状況：[スカート]の後年の回想と、当夜の演奏を用いたライブ盤への言及により実施を確認した。同時代の会場告知は今回確認できていない。
+- 主催：[SHELTER] presents表記による会場主催企画
+- 開場・開演：18時30分／19時
+- 料金：前売2,000円、当日2,500円
 
 ## 出演者
 
+会場の公演ページには次の4組が記載されている。
+
+- よしむらひらく（バンド編成）
+- マリリンモンローズ
 - [スカート]
 - [ミツメ]
 
@@ -23,3 +27,4 @@
 
 - [スカート / 10周年記念ニューアルバム「アナザー・ストーリー」特設サイト](https://kakubarhythm.com/special/skirt_anotherstory/)（2026年09月07日閲覧）
 - [澤部渡（スカート）×川辺素（ミツメ）×吉田靖直（トリプルファイヤー）鼎談｜音楽ナタリー](https://natalie.mu/music/column/401495)（2026年09月07日閲覧）
+- [SHELTER presents “New Young City”｜LOFT PROJECT](https://www.loft-prj.co.jp/schedule/shelter/4159)（2026年11月28日閲覧）
