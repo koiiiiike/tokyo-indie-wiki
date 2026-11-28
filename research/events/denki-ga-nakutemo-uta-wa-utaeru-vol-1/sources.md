@@ -106,3 +106,50 @@
 ### 注意点
 
 - 告知・実施の別：`announced`。
+
+## source_0005
+
+- 資料名：[募金のご報告（CLUB Que WEBSITE）](https://web.archive.org/web/20110718143833/http://www.ukproject.com/que/topics/matome.html)
+- 発行者・運営者：下北沢CLUB Que
+- 資料種別：`official_announcement`
+- 公開日：2011年（取得版は2011-07-18保存）
+- URL：http://www.ukproject.com/que/topics/matome.html
+- アーカイブURL：https://web.archive.org/web/20110718143833/http://www.ukproject.com/que/topics/matome.html
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：CLUB Queの震災募金（2011年3月〜）
+
+### 直接確認できる内容
+
+- 3月12日〜4月11日にCLUB Que及びZher the ZOOで集まった募金274,948円を、福島県郡山市・南相馬市へ義援金として送ったこと。4月12日以降の分も東北地方の義援金として送るとすること。
+
+### この資料が支える区分
+
+- [x] その他：会場の募金の送金報告
+
+### 注意点
+
+- 告知・実施の別：`held`（会場の事後報告）。公演ごとの内訳はなく、vol.1の募金がこの中に含まれるかは書かれていない。vol.1の寄付実績の根拠にはしない。
+
+## source_0006
+
+- 資料名：[CLUB Que WEBSITE（トップ）](https://web.archive.org/web/20110716/http://www.ukproject.com/que/)
+- 発行者・運営者：下北沢CLUB Que
+- 資料種別：`official_announcement`
+- 公開日：2011年（取得版は2011-07-16保存）
+- URL：http://www.ukproject.com/que/
+- アーカイブURL：https://web.archive.org/web/20110716/http://www.ukproject.com/que/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：電気がなくても歌は歌える（同年6月21日の回）
+
+### 直接確認できる内容
+
+- Swinging Popsicleの新曲の告知文で、「6/21に行われたCLUB Queの企画 "電気がなくても歌は歌える"」と記す。
+
+### この資料が支える区分
+
+- [x] イベント名・主催
+
+### 注意点
+
+- 告知・実施の別：`held`。6月21日の回についての記述で、vol.1（3月22日）の主催を直接示すものではない。
+
