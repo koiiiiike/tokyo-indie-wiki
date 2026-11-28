@@ -10,6 +10,7 @@
     "music:check": "node tools/check-music-research.mjs",
     "cosense": "node tools/convert-to-cosense.mjs",
     "cosense:all": "node tools/convert-to-cosense.mjs articles",
+    "cosense:sync": "node tools/sync-to-cosense.mjs",
     "publish": "node tools/publish-to-cosense.mjs",
     "publish:artists": "node tools/publish-all-to-cosense.mjs --artists",
     "publish:all": "node tools/publish-all-to-cosense.mjs",

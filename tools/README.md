@@ -30,7 +30,7 @@ npm run check
 
 調査記録からGit対象外の入力原本を指すリンクは来歴として件数を表示し、原本のないcloneでも検査できるようにする。他の文書からGit対象外へのファイルリンクはエラーとする。適用先を基準に書かれたイベント調査テンプレートの3リンクは、対応する元テンプレートの実在を確認する。これらの対応は`document-checks.mjs`に記載している。
 
-`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 22・24で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。トークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
+`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 22・24で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。mainへの記事の変更は別の[Cosense同期](../.github/workflows/cosense-sync.yml)が反映する。検査のworkflowのトークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
 
 ## 依存関係の脆弱性検査
 
@@ -48,7 +48,7 @@ cosense --version
 cosense --help
 ```
 
-他の版を使う場合は、`readPage`、`previewEdit --new --input-file`、`submitEdit`の引数と応答形式を各`--help`で確認する。CLIの認証と投稿は管理者の運用作業であり、通常のPR作業では不要。
+他の版を使う場合は、`readPage`、`previewEdit --new --input-file`、既存ページ編集の`previewEdit --input-file`、`submitEdit`の引数と応答形式を各`--help`で確認する。CLIの認証と投稿は管理者の運用作業であり、通常のPR作業では不要。
 
 投稿ツールはCLIへの入力に必要なMarkdown変換、対象の検証、投稿後の本文照合、進捗保存を担当する。全記事・アーティスト・イベントの一括投稿は`publish-all-to-cosense.mjs`を共用する。作品・楽曲の段階的投稿には`publish-music-to-cosense.mjs`を使用する。
 
@@ -58,6 +58,7 @@ cosense --help
 |---|---|---|
 | `cosense`、`cosense:all` | `exports/cosense/<記事の相対パス>.txt` | なし |
 | `publish` | CLI入力用の一時ファイルのみ。終了時に除去 | なし |
+| `cosense:sync` | CLI入力用の一時ファイルのみ。終了時に除去 | なし。同期済みの範囲はGitの`cosense-synced`タグで管理 |
 | `publish:all` | `exports/cosense/<記事の相対パス>.txt` | `publishing/cosense/publish-all-manifest.json` |
 | `publish:artists` | `exports/cosense/artists/<slug>.txt` | `publishing/cosense/publish-manifest.json` |
 | `publish:events` | `exports/cosense/events/<イベントの相対パス>.txt` | `publishing/cosense/events/publish-events-manifest.json` |
@@ -128,6 +129,10 @@ npm run publish -- --dry-run articles/about-this-wiki.md
 ```
 
 公開対象は一度に一記事、かつ`articles/`以下のMarkdownに限定する。CLIの新規作成プレビューでタイトルを確認し、既存の永続ページと同名なら確定しない。
+
+## mainの差分の同期
+
+`npm run cosense:sync -- --from <rev> [--to <rev>] [--dry-run]`は、二つのコミット間の`articles/`の追加・変更をCosenseへ反映する。既存ページはCosenseの本文がGitにある版と一致するときだけ行単位で更新し、Cosense側で編集されたページは`conflict`として残す。削除は報告だけを行う。通常は[Cosense同期のworkflow](../.github/workflows/cosense-sync.yml)がmainへのpush時に実行する。手順と判断基準は[`editorial/cosense-publishing.md`](../editorial/cosense-publishing.md#mainマージ後の自動同期)を参照する。
 
 ## 全アーティスト記事の一括公開
 

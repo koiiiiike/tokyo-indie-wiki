@@ -67,6 +67,6 @@ AIによる調査・執筆支援は利用できます。生成回答自体を出
 
 認証情報、ブラウザプロファイル、実行ログ、変換結果、未検証の調査パッケージ原本はPRへ含めません。資料の全文転載や利用許諾のない画像の追加を避け、根拠に必要なURLと確認内容を記録してください。
 
-`publishing/`の投稿マニフェスト、`exports/`、`fromGPT/`、`.local/`は案内READMEも含めてGit管理の対象外です。認証情報や実行状態をPRへ追加しません。調査の`search-log.md`や`review.md`は判断根拠を共有する記録なので、必要に応じて更新します。PRをマージしてもCosenseへ自動投稿されません。
+`publishing/`の投稿マニフェスト、`exports/`、`fromGPT/`、`.local/`は案内READMEも含めてGit管理の対象外です。認証情報や実行状態をPRへ追加しません。調査の`search-log.md`や`review.md`は判断根拠を共有する記録なので、必要に応じて更新します。`articles/`の記事をmainへマージすると、追加・変更は自動同期でCosenseへ反映されます。記事案のPRでは、マージ後にそのまま公開されることを前提に内容を確認してください。同期の仕組みは[Cosense公開手順](editorial/cosense-publishing.md#mainマージ後の自動同期)を参照してください。
 
 `.gitignore`は公開しない保存先を明示して除外しています。`tests/`、`docs/`、`.nvmrc`など、新しい共有ファイルを追加するための許可設定は不要です。`git status --short --untracked-files=all`で提出対象を確認し、表示されない場合は`git check-ignore -v -- <path>`で理由を調べてください。`git add -f`で除外を回避しません。ローカル専用データは既存の対象外フォルダへ保存するか、必要な除外設定を同じPRに追加します。

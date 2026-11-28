@@ -57,12 +57,16 @@ export async function collectArticleFiles(targets = ["articles"], { root = proce
   return files;
 }
 
+export function parseArticleTitle(markdown, filename) {
+  const title = markdown.match(/^#\s+(.+?)\s*$/m)?.[1]?.trim();
+  if (!title) throw new Error(`The Markdown article has no level-one heading: ${filename}`);
+  return title;
+}
+
 export async function readArticleMetadata(filename, root = process.cwd()) {
   const absolute = await assertArticlePath(filename, root);
   const markdown = await readFile(absolute, "utf8");
-  const title = markdown.match(/^#\s+(.+?)\s*$/m)?.[1]?.trim();
-  if (!title) throw new Error(`The Markdown article has no level-one heading: ${filename}`);
-  return { absolute, source: path.relative(root, absolute), title, markdown };
+  return { absolute, source: path.relative(root, absolute), title: parseArticleTitle(markdown, filename), markdown };
 }
 
 export function assertUniqueTitles(articles) {

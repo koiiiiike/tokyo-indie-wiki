@@ -1,0 +1,86 @@
+name: Cosense sync
+
+# Applies article changes merged into main to the tokyo-indie Cosense project.
+# The range starts at the `cosense-synced` tag, which moves only after a
+# successful sync, so a failed run is retried by the next push or a manual run.
+
+on:
+  push:
+    branches: [main]
+    paths: ['articles/**']
+  workflow_dispatch:
+    inputs:
+      from:
+        description: 'Start revision (default: the cosense-synced tag)'
+        required: false
+        type: string
+      dry_run:
+        description: 'Read Cosense and print the plan without editing'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cosense-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Sync articles to Cosense
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment: cosense
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '^24.22.2'
+          check-latest: true
+          package-manager-cache: false
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+      - name: Check documents and run tests
+        run: npm run check
+      - name: Install Cosense CLI
+        run: |
+          npm install -g @helpfeel/cosense-cli@1.14.2
+          cosense --version
+      - name: Resolve sync range
+        id: range
+        env:
+          INPUT_FROM: ${{ inputs.from }}
+        run: |
+          if [ -n "$INPUT_FROM" ]; then
+            from="$INPUT_FROM"
+          elif git rev-parse -q --verify refs/tags/cosense-synced >/dev/null; then
+            from="$(git rev-parse refs/tags/cosense-synced^{commit})"
+          else
+            echo "::error::The cosense-synced tag is missing. Set it to the commit that Cosense matches (see editorial/cosense-publishing.md)."
+            exit 1
+          fi
+          echo "from=$from" >> "$GITHUB_OUTPUT"
+      - name: Sync articles
+        env:
+          COSENSE_PAT: ${{ secrets.COSENSE_PAT }}
+          FROM: ${{ steps.range.outputs.from }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '--dry-run' || '' }}
+        run: npm run cosense:sync -- --from "$FROM" --to "$GITHUB_SHA" $DRY_RUN
+      - name: Move cosense-synced tag
+        if: github.event_name == 'push' || !inputs.dry_run
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          git tag -f cosense-synced "$GITHUB_SHA"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" refs/tags/cosense-synced
