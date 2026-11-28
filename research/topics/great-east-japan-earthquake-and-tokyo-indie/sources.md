@@ -269,3 +269,63 @@
 - リンク状態：`active`
 
 直接確認できる内容：おとぎ話、シャムキャッツ、SuiseiNoboAzなどを含む選評において、震災と原発事故後の作品を「覚悟」という観点から論じたこと。媒体の評価であり、当事者の制作意図とは区別する。
+
+## source_0025
+
+- 出典ID：source_0025
+- 資料種別：`official`
+- 題名：[お知らせ（隠空）](https://web.archive.org/web/20110518132811/http://web.mac.com:80/inkuu1/iWeb/Site/040176E6-2348-42B4-B394-8F2769FABC62.html)
+- 媒体・公開主体：隠空（NO MUSIC! NO SENDAI! NO MIYAGI!の主催者の店）
+- 公開日：2011年5月（5月11日〜17日の記事）
+- 確認日：2026-11-29
+- リンク状態：`archived`
+
+直接確認できる内容：5月12日に発表した日割り（14日にPort of Notes、yumbo、イルリメ、cero）、5月15日の終演後の出演者への礼（ceroを含む）、5月17日のロゴステッカー販売総額509,318円。主催者の報告。詳細は`research/events/no-music-no-sendai-no-miyagi/`のsource_0004。
+
+## source_0026
+
+- 出典ID：source_0026
+- 資料種別：`official`
+- 題名：[イベント報告（隠空）](https://web.archive.org/web/20110810081329/http://web.mac.com:80/inkuu1/iWeb/Site/8123C017-346D-42F7-9933-A8A2903B6923.html)
+- 媒体・公開主体：隠空（NO MUSIC! NO SENDAI! NO MIYAGI!の主催者の店）
+- 公開日：2011年（2011-08-10保存）
+- 確認日：2026-11-29
+- リンク状態：`archived`
+
+直接確認できる内容：運営費用を引いた収益に店が補填し、200,000円を石巻で在宅避難者や子どもの救援をしているNPO「フェアトレード」へ寄付したこと。主催者の自己報告で、寄付先側の受領記録は未確認。詳細は同source_0005。
+
+## source_0027
+
+- 出典ID：source_0027
+- 資料種別：`official`
+- 題名：[《寄付先のご報告》cero×田我流 〜東日本大震災チャリティライブ〜（WWW）](https://web.archive.org/web/20130906235147/http://www-shibuya.jp/news/201306/004050.html)
+- 媒体・公開主体：WWW、カクバリズム、Mary Joy Recordings
+- 公開日：2013-06-18
+- 確認日：2026-11-29
+- リンク状態：`archived`
+
+直接確認できる内容：2013-03-11の公演に380名が来場し、チケット収益785,852円をあしなが育英会「東北レインボーハウス」の建設・運営資金へ寄付し、2013-06-10に送金を完了したこと。詳細は`research/events/cero-tagaryu-great-east-japan-earthquake-charity-live/`のsource_0005。
+
+## source_0028
+
+- 出典ID：source_0028
+- 資料種別：`official`
+- 題名：[《チャリティー公演 寄付金のご報告》cero×田我流 〜東日本大震災チャリティライブ〜（WWW）](https://web.archive.org/web/20130719102751/http://www-shibuya.jp/news/201303/003706.html)
+- 媒体・公開主体：WWW、カクバリズム、Mary Joy Recordings
+- 公開日：2013-03-12
+- 確認日：2026-11-29
+- リンク状態：`archived`
+
+直接確認できる内容：公演が前日に行われたこと、チケット収益785,852円とインターネット募金215,000円、合計1,000,852円（2013-03-12時点）。詳細は同source_0004。インターネット募金の寄付先はJustGivingのページでチャリティ・プラットフォームと確認（同source_0009）。
+
+## source_0029
+
+- 出典ID：source_0029
+- 資料種別：`official`
+- 題名：[募金のご報告（CLUB Que WEBSITE）](https://web.archive.org/web/20110718143833/http://www.ukproject.com/que/topics/matome.html)
+- 媒体・公開主体：下北沢CLUB Que
+- 公開日：2011年（2011-07-18保存）
+- 確認日：2026-11-29
+- リンク状態：`archived`
+
+直接確認できる内容：3月12日〜4月11日にCLUB Que及びZher the ZOOで集まった募金274,948円を、福島県郡山市・南相馬市へ義援金として送ったこと。公演ごとの内訳はない。詳細は`research/events/denki-ga-nakutemo-uta-wa-utaeru-vol-1/`のsource_0005。
