@@ -31,9 +31,12 @@
 
 公式アーカイブでは#3、#4、#10、#11の番号と開催情報を確認できる。一方、#5〜#8については番号と開催内容を結び付ける資料を確認できていないため、推定で補完しない。
 
+旧公式サイトの分類では、#5は東京BOREDOM in 東京大学 2010（2010年9月25日・26日）、#6はそのアフターパーティー（2010年10月15日、新宿motion）、#7はTokyo BOREDOM in Kyoto（2011年7月23日・24日、京都club METRO）にあたる。
+
 ## 出典
 
 - [東京BOREDOM（OTOTOY）](https://ototoy.jp/feature/20100918)（2026年09月07日閲覧）
 - [東京BOREDOM #12（CINRA）](https://www.cinra.net/index.php/news/20170512-tokyoboredom)（2026年09月07日閲覧）
 - [東京BOREDOM #13（音楽ナタリー）](https://natalie.mu/music/news/389214)（2026年09月07日閲覧）
 - [東京BOREDOM公式 ARCHIVES](https://tokyoboredom.jimdofree.com/archives/)（2026年09月07日閲覧）
+- [TOKYO BOREDOM（旧公式サイト、Internet Archive保存版）](https://web.archive.org/web/20130814023407/http://www4.atword.jp/tokyoboredom/)（2026年11月28日閲覧）

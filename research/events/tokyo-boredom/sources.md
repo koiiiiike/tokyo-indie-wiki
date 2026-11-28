@@ -377,3 +377,76 @@
 - P-iPLEは、音楽ナタリー（2017-05-15）とCINRA（source_008）の出演者告知には含まれない。告知後の追加か、別枠での出演かは未確認。
 - 映像の内容は題名と説明文で確認し、映像の全編は視聴していない。
 
+## source_022
+- 資料名：[TOKYO BOREDOM（旧公式サイト）](https://web.archive.org/web/20130814023407/http://www4.atword.jp/tokyoboredom/)
+- 発行者・運営者：東京BOREDOM
+- 資料種別：`official_archive`
+- 公開日：未確認（取得版は2013-08-14保存。2011-09-23、2012-04-10の保存版も確認）
+- URL：http://www4.atword.jp/tokyoboredom/
+- アーカイブURL：https://web.archive.org/web/20130814023407/http://www4.atword.jp/tokyoboredom/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：#1〜#9（番号対応）
+### 直接確認できる内容
+- 投稿カテゴリーに、東京BOREDOM#1、#2、#3 in 東京大学、#4、#5 in 東京大学、#6、#7 in 京都、#8 in E.K、#9が並ぶ（2011-09-23保存版は#7まで）。
+- カテゴリー欄には「スピンオフ企画（5）」「台北倦怠（1）」「報告（9）」もある。スピンオフ企画に属する個々の投稿は照合していない。
+- 2013-07-17の投稿「2013.09.21-22 台北倦怠」は、in E.K.を「2011年4月に東高円寺を舞台に行った」と記す（conflict_0002）。
+### この資料が支える区分
+- [x] イベント名・主催
+### 注意点
+- 告知・実施の別：`held`として扱わず、番号と開催回の対応の根拠に限る。
+- #8 in E.K.の本告知の投稿自体は「報告」カテゴリーに分類されており、#8との対応はカテゴリー名による。
+- 正式な主催クレジットは保存ページにない。
+
+## source_023
+- 資料名：[2010.9.25-26 東京大学駒場（TOKYO BOREDOM）](https://web.archive.org/web/20110704110420/http://www4.atword.jp:80/tokyoboredom/2010/09/26/2010925-26-%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%A7%92%E5%A0%B4/)
+- 発行者・運営者：東京BOREDOM（旧公式サイト）
+- 資料種別：`official_announcement`
+- 公開日：2010-09-26（投稿日。取得版は2011-07-04保存）
+- URL：http://www4.atword.jp/tokyoboredom/2010/09/26/2010925-26-%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%A7%92%E5%A0%B4/
+- アーカイブURL：https://web.archive.org/web/20110704110420/http://www4.atword.jp:80/tokyoboredom/2010/09/26/2010925-26-%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E9%A7%92%E5%A0%B4/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：#5（東京BOREDOM in 東京大学 2010）
+### 直接確認できる内容
+- カテゴリー「東京BOREDOM#5 in 東京大学」。2010-09-25〜26、東京大学駒場キャンパス多目的ホール「駒場小空間」、カンパ制、日別出演者。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。公式ARCHIVES（source_015）にも同じ回が「東京BOREDOM in 東京大学 2010」として掲載される。
+
+## source_024
+- 資料名：[東京BOREDOM#6（TOKYO BOREDOM カテゴリー頁）](https://web.archive.org/web/20110704110440/http://www4.atword.jp:80/tokyoboredom/category/%E6%9D%B1%E4%BA%ACboredom6/)
+- 発行者・運営者：東京BOREDOM（旧公式サイト）
+- 資料種別：`official_announcement`
+- 公開日：2010-11-05（投稿日。取得版は2011-07-04保存）
+- URL：http://www4.atword.jp/tokyoboredom/category/%E6%9D%B1%E4%BA%ACboredom6/
+- アーカイブURL：https://web.archive.org/web/20110704110440/http://www4.atword.jp:80/tokyoboredom/category/%E6%9D%B1%E4%BA%ACboredom6/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：#6（東京BOREDOM in 東京大学2010 AFTER PARTY）
+### 直接確認できる内容
+- カテゴリー「東京BOREDOM#6」の唯一の投稿「2010.10.15(金) AFTER PARTY」。10/15（金）新宿motion、21:00〜オールナイト、前売・当日1,000円。LIVE：日比谷カタン、GROUNDCOVER.、BOSSSTON CRUIZING MANIA、otori、LOOLOWNINGEN & THE FAR EAST IDIOTS。DJ：L?K?O、FUKUYOKA。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`（投稿日は開催後だが、文面は告知のまま）。
+
+## source_025
+- 資料名：[2011年7月の投稿一覧（TOKYO BOREDOM）](https://web.archive.org/web/20110718135019/http://www4.atword.jp/tokyoboredom/2011/07/)
+- 発行者・運営者：東京BOREDOM（旧公式サイト）
+- 資料種別：`official_announcement`
+- 公開日：2011年7月（取得版は2011-07-18保存）
+- URL：http://www4.atword.jp/tokyoboredom/2011/07/
+- アーカイブURL：https://web.archive.org/web/20110718135019/http://www4.atword.jp/tokyoboredom/2011/07/
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：#7（Tokyo BOREDOM in Kyoto）
+### 直接確認できる内容
+- 出演者紹介の投稿にカテゴリー「東京BOREDOM#7 出演者紹介」が付き、本文に京都編、METROの記述がある。
+### この資料が支える区分
+- [x] イベント名・主催
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。日程・会場（2011-07-23〜24、京都club METRO）は公式ARCHIVES（source_015）と一致する。
+

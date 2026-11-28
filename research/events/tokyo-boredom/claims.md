@@ -30,4 +30,8 @@
 | claim_026 | #2は2009-06-12に渋谷LUSH・HOMEで開催したと公式アーカイブに記録される。 | #2 | source_015、005、010 | held | 採用 |
 | claim_027 | #9（THE ROLLING BOREDOM）は2012-11-10に新宿LOFTで開催したと公式アーカイブに記録される。 | #9 | source_015、013 | held | 採用 |
 | claim_028 | #12は2017-06-17に秋葉原CLUB GOODMAN・IkeBECKで開催され、P-iPLEが演奏した。 | #12 | source_021、009 | held | 採用 |
+| claim_029 | 旧公式サイトの分類では、#5は東京BOREDOM in 東京大学 2010（2010-09-25〜26、駒場小空間）である。 | #5 | source_022、023、015 | confirmed | 台帳のみ |
+| claim_030 | #6は東京BOREDOM in 東京大学2010 AFTER PARTY（2010-10-15、新宿motion）である。 | #6 | source_022、024、015 | confirmed | 台帳のみ |
+| claim_031 | #7はTokyo BOREDOM in Kyoto（2011-07-23〜24、京都club METRO）である。 | #7 | source_022、025、015 | confirmed | 台帳のみ |
+| claim_032 | #8は東京BOREDOM in E.K.!!!!!（2012-04-22）である。 | #8 | source_022 | confirmed | 採用 |
 
