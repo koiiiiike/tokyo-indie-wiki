@@ -11,14 +11,14 @@
 
 ## 収録曲
 
-1. [Intro]
-2. [Fly]
+1. [Intro (uri gagarn)]
+2. [Fly (uri gagarn)]
 3. [Manner]
 4. [Doom]
 5. [Closet]
 6. [Fear of Sale]
 7. [Clearance]
-8. [Gold]
+8. [Gold (uri gagarn)]
 9. [Seesaw]
 
 ## 制作クレジット

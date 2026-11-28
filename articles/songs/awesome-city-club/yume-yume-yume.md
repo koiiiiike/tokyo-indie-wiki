@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=NeZWSWDjrz8]
 
-「ユメ ユメ ユメ」は、[Awesome City Club]の楽曲。2022年11月2日に[ユメ ユメ ユメ]で発表された。
+ユメ ユメ ユメは、[Awesome City Club]の楽曲。2022年11月2日に[ユメ ユメ ユメ]で発表された。
 
 ## 公式映像
 

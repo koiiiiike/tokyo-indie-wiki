@@ -12,7 +12,7 @@
 
 ## バージョン
 
-[Dead Montano]にはAlbum versionとして収録された。
+[Dead Montano (アルバム)]にはAlbum versionとして収録された。
 
 ## 公式映像
 

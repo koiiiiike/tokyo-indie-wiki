@@ -1,4 +1,4 @@
-# 朝顔 (折坂悠太の楽曲)
+# 朝顔 (折坂悠太)
 
 [https://www.youtube.com/watch?v=tZs7LDOxRes]
 

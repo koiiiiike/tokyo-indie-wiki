@@ -90,7 +90,7 @@ CINRAは2009年、RAW LIFEやボロフェスタに出演するやけのはらを
 - [なれのはてな]（2003年、アルファベッツ）
 - [more than TV]（2012年7月、younGSounds）
 - [BISHINTAI]（2021年、UNKNOWN ME）
-- [HYPER NU AGE TEKNO]（2022年、TARO NOHARA）
+- [Hyper Nu Age Tekno! (アルバム)]（2022年、TARO NOHARA）
 
 ### 参加作品
 

@@ -39,7 +39,7 @@ Ykiki Beatは、同じ大学に在籍していた5人によって東京で結成
 
 ## 活動史
 
-初ライブを見た[関山雄太]を介して、東京のインディー・バンドが出演する企画へ参加するようになった。2013年12月、初のEP[Tired of Dreams]をBandcampで自主配信。2014年には[Summer Camp]の初来日公演に[ミツメ]と出演し、6月に[Forever]を配信、9月3日に同作の7インチを発売した。同年12月8日には[LIQUIDROOM]で[The Drums]の東京公演に出演した。
+初ライブを見た[関山雄太]を介して、東京のインディー・バンドが出演する企画へ参加するようになった。2013年12月、初のEP[Tired of Dreams]をBandcampで自主配信。2014年には[Summer Camp]の初来日公演に[ミツメ]と出演し、6月に[Forever (Ykiki Beat)]を配信、9月3日に同作の7インチを発売した。同年12月8日には[LIQUIDROOM]で[The Drums]の東京公演に出演した。
 
 2015年2月28日、[SuperDeluxe]でミツメとのツーマン公演[YUNG COOL JAPAN]を開催。3月2日には、東京の音楽家とファッションブランドを組み合わせたZINE[WEARY]の発売企画に出演した。7月22日、P-VINEからファースト・アルバム[When the World is Wide]を発表した。
 
@@ -82,7 +82,7 @@ ele-kingは2015年のインタビューでYkiki Beatを東京インディ・シ�
 
 ### シングル
 
-- [Forever]
+- [Forever (Ykiki Beat)]
   - 2014年6月
   - 配信
   - 2014年9月3日

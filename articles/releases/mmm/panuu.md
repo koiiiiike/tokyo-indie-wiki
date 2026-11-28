@@ -20,9 +20,9 @@
 5. [there there]
 6. [アドア]
 7. [外人さん]
-8. [tokyo]
+8. [tokyo (mmm)]
 9. [troubled mind]
-10. [あまのじゃく]
+10. [あまのじゃく (mmm)]
 11. [宇宙人]
 
 ## 出典

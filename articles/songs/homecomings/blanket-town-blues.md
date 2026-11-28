@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=LxVQc3p_3jU]
 
-「Blanket Town Blues」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Blanket Town Bluesは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

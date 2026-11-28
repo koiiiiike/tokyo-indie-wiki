@@ -1,12 +1,12 @@
-# 煙突
+# 煙突 (ミツメ)
 
 [https://www.youtube.com/watch?v=_gQ_SBXPk3s]
 
-煙突は、[ミツメ]の楽曲。初出は[fly me to the mars]である。
+煙突は、[ミツメ]の楽曲。初出は[fly me to the mars (シングル)]である。
 
 ## 初出
 
-- [fly me to the mars]
+- [fly me to the mars (シングル)]
   - 2012年2月1日
   - 2曲目
 - [eye]

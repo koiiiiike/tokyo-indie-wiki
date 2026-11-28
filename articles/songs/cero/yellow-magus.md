@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=iyIaweKZvcM]
 
-「Yellow Magus」は、[cero]の楽曲。2013年のシングル『Yellow Magus』に初出し、[Obscure Ride]には「Yellow Magus（Obscure）」の表記で収録された。
+Yellow Magusは、[cero]の楽曲。2013年のシングル『Yellow Magus』に初出し、[Obscure Ride]には「Yellow Magus（Obscure）」の表記で収録された。
 
 ## 初出
 

@@ -4,7 +4,7 @@
 
 - [Night Piece](night-piece.md)：2004年
 - [L.S.T.](lst.md)：2005年8月25日
-- [EXIT (トクマルシューゴのアルバム)](exit.md)：2007年10月19日
+- [EXIT](exit.md)：2007年10月19日
 - [Port Entropy](port-entropy.md)：2010年4月21日
 - [In Focus?](in-focus.md)：2012年11月7日
 - [TOSS](toss.md)：2016年10月19日

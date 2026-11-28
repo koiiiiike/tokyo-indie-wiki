@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=h-iu5qQdwl0]
 
-fetish!は、[オワリカラ]の楽曲。初出はアルバム[PAVILION (オワリカラのアルバム)]である。
+fetish!は、[オワリカラ]の楽曲。初出はアルバム[PAVILION (アルバム)]である。
 
 ## 初出
 
-- [PAVILION (オワリカラのアルバム)]
+- [PAVILION (アルバム)]
   - 2019年4月17日
   - 2曲目
 

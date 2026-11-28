@@ -1,8 +1,8 @@
-# GOLD
+# GOLD (Awesome City Club)
 
 [https://www.youtube.com/watch?v=8cP9HeZS37E]
 
-「GOLD」は、[Awesome City Club]の楽曲。2015年9月16日に[Awesome City Tracks 2]で発表された。
+GOLDは、[Awesome City Club]の楽曲。2015年9月16日に[Awesome City Tracks 2]で発表された。
 
 ## 公式映像
 

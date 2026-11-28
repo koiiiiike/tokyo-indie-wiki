@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=xtalXWRUWWM]
 
-BREATHは、[おとぎ話]の楽曲。初出は[REALIZE (おとぎ話のアルバム)]である。
+BREATHは、[おとぎ話]の楽曲。初出は[REALIZE (アルバム)]である。
 
 ## 公式映像
 

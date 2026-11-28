@@ -1,4 +1,4 @@
-# COSMOS
+# COSMOS (おとぎ話)
 
 [https://www.youtube.com/watch?v=binndMiHcyg]
 

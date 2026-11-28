@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=3fAu79uJOx8]
 
-Changes feat. JJJは、[STUTS]の楽曲。初出は2018年9月5日発売の[Eutopia]。
+Changes feat. JJJは、[STUTS]の楽曲。初出は2018年9月5日発売の[Eutopia (アルバム)]。
 
 ## 初出
 
-- [Eutopia]
+- [Eutopia (アルバム)]
   - 2018年9月5日
   - 15曲目
 

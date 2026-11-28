@@ -43,7 +43,7 @@ SuiseiNoboAzは、2007年夏に東京都新宿区で結成されたロックバ�
 
 2007年夏、石原正晴、溝渕匠良、櫻井範夫の3人で活動を始めた。2009年7月に[FUJI ROCK FESTIVAL]の[ROOKIE A GO-GO]へ出演。2010年1月20日に1stアルバム[SuiseiNoboAz (アルバム)]を発表し、同年のコンピレーション[TOKYO NEW WAVE 2010]と連動企画[GO BACK TO SHINJUKU]に参加した。
 
-2011年7月6日に2ndアルバム[THE (OVERUSED) END OF THE WORLD and I MISS YOU MUH-FUH]を発売。2013年には[SXSW]へ出演し、6月12日に[cutting edge]から3rdアルバム[ubik]を発表してメジャーデビューした。同月23日には[Shimokitazawa Indie Fanclub 2013]へ出演した。
+2011年7月6日に2ndアルバム[THE (OVERUSED) END OF THE WORLD and I MISS YOU MUH-FUH]を発売。2013年には[SXSW]へ出演し、6月12日に[cutting edge]から3rdアルバム[ubik (アルバム)]を発表してメジャーデビューした。同月23日には[Shimokitazawa Indie Fanclub 2013]へ出演した。
 
 2014年6月に溝渕と櫻井が脱退した。2015年11月、7インチシングル[mizukamakiri]を新編成で発表して活動を再開。2017年3月22日に4thアルバム[liquid rainbow (アルバム)]、2020年12月9日に5thアルバム[3020 (アルバム)]を発表した。
 
@@ -65,7 +65,7 @@ TOKYO NEW WAVE 2010では[オワリカラ]、[SEBASTIAN X]、[Far France]、[シ
 
 ### 制作と流通
 
-1stアルバムはバンド初の全国流通作品だった。2ndアルバム以降はバンド名を冠した[SuiseiNorecoRd]から作品を発表し、2013年のメジャーデビュー作[ubik]は[cutting edge]から発売した。その後は再びSuiseiNorecoRdを軸に作品を発表している。
+1stアルバムはバンド初の全国流通作品だった。2ndアルバム以降はバンド名を冠した[SuiseiNorecoRd]から作品を発表し、2013年のメジャーデビュー作[ubik (アルバム)]は[cutting edge]から発売した。その後は再びSuiseiNorecoRdを軸に作品を発表している。
 
 ### 言説
 
@@ -81,7 +81,7 @@ OTOTOYは2010年、TOKYO NEW WAVEを新宿Motionで出会ったアーティス�
 - [THE (OVERUSED) END OF THE WORLD and I MISS YOU MUH-FUH]
   - 2011年7月6日
   - CD、配信
-- [ubik]
+- [ubik (アルバム)]
   - 2013年6月12日
   - CD、配信
 - [liquid rainbow (アルバム)]
@@ -146,7 +146,7 @@ OTOTOYは2010年、TOKYO NEW WAVEを新宿Motionで出会ったアーティス�
 
 ### 参加作品
 
-- [TOKYO NEW WAVE 2010]
+- [TOKYO NEW WAVE 2010 (コンピレーション)]
   - 2010年7月7日
   - CD
 

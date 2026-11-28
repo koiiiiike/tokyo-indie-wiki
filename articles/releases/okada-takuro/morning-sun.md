@@ -15,11 +15,11 @@
 
 1. [Morning Sun]
 2. [Nights]
-3. [Birds]
+3. [Birds (岡田拓郎)]
 4. [Lost]
 5. [Shades]
 6. [No Way]
-7. [Stay]
+7. [Stay (岡田拓郎)]
 8. [New Morning]
 
 ## 制作クレジット

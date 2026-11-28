@@ -84,7 +84,7 @@ LEARNERSは、紗羅マリーと松田“CHABE”岳二のユニットから発�
 - [RHODE ISLAND IS FAMOUS FOR YOU feat EDDI READER]（2015年4月、7インチ）
 - [TEENAGE KICKS]（2015年11月3日、7インチ）
 - [恋はヒートウェーブ]（2015年11月3日、7インチ）
-- [Water The Flowers]（2017年7月6日、7インチ）
+- [WATER THE FLOWERS]（2017年7月6日、7インチ）
 - [Always On My Mind]（2019年3月20日、7インチ）
 - [つきかけ]（2020年6月26日、7インチ）
 - [Twinkle Winter Day]（2022年、配信）

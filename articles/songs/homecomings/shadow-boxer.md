@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=ikg-vbqWh5A]
 
-「Shadow Boxer」は、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
+Shadow Boxerは、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
 
 ## 公式映像
 

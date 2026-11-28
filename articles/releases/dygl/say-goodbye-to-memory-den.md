@@ -12,13 +12,13 @@
 
 ## 収録曲
 
-1. [Come Together]
+1. [Come Together (DYGL)]
 2. [Crazy]
 3. [Let It Sway]
 4. [Take It Away]
 5. [Thousand Miles]
 6. [Boys On TV]
-7. [Don’t Know Where It Is]
+7. [Don't Know Where It Is]
 8. [Let It Out]
 9. [Feel the Way]
 10. [All I Want]

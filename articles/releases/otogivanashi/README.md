@@ -16,7 +16,7 @@
 - 2015年1月14日：[CULTURE CLUB](culture-club.md)
 - 2016年10月26日：[ISLAY](islay.md)
 - 2018年6月6日：[眺め](nagame.md)
-- 2019年9月20日：[REALIZE (おとぎ話のアルバム)](realize.md)
+- 2019年9月20日：[REALIZE (アルバム)](realize.md)
 - 2021年1月20日：[BESIDE](beside.md)
 - 2022年6月22日：[US](us.md)
 - 2024年5月29日：[HELL](hell.md)

@@ -17,7 +17,7 @@
 3. [入曽]
 4. [あののか]
 5. [outdoors]
-6. [ターミナル]
+6. [ターミナル (cero)]
 7. [exotic penguin steps (intro)]
 8. [exotic penguin night]
 9. [大停電の夜に]

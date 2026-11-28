@@ -19,7 +19,7 @@
 4. [SUNDAYS BEST]
 5. [白い光]
 6. [散歩日和に布団がぱたぱたと]
-7. [CITY LIGHTS]
+7. [CITY LIGHTS (never young beach)]
 8. [SURELY]
 9. [海辺の町へ]
 

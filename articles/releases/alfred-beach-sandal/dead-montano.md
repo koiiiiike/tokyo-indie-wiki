@@ -1,4 +1,4 @@
-# Dead Montano
+# Dead Montano (アルバム)
 
 [Alfred Beach Sandal]が2013年12月4日に発表したアルバム。岩見継吾、光永渉、遠藤里美が録音に参加した。
 
@@ -13,7 +13,7 @@
 
 ## 収録曲
 
-1. [Rainbow]
+1. [Rainbow (Alfred Beach Sandal)]
 2. [Typhoon Sketch]
 3. [仕立屋]
 4. [ビールの王冠]

@@ -24,7 +24,7 @@
 11. [Bproom]
 12. [Dawn of New York]
 13. [Taxi Driver (Rainy)]
-14. [Stay]
+14. [Stay (STUTS)]
 
 ## 出典
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=TiVx0iTFRvk]
 
-「タイムスペース」は、[Awesome City Club]の楽曲。2020年7月8日に[Grow apart]で発表された。
+タイムスペースは、[Awesome City Club]の楽曲。2020年7月8日に[Grow apart]で発表された。
 
 ## 公式映像
 

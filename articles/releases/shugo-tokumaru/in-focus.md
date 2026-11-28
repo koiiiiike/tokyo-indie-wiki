@@ -17,7 +17,7 @@
 2. [Katachi]
 3. [Gamma]
 4. [Decorate]
-5. [Call]
+5. [Call (トクマルシューゴ)]
 6. [Mubyo]
 7. [Poker]
 8. [Ord Gate]

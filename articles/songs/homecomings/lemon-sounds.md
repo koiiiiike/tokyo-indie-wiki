@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=ij_-rRkBeU0]
 
-「LEMON SOUNDS」は、[Homecomings]の楽曲。[Somehow, Somewhere]に初出した。
+LEMON SOUNDSは、[Homecomings]の楽曲。[Somehow, Somewhere]に初出した。
 
 ## 初出
 

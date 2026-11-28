@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=gSBJ0qJG2wQ]
 
-Moebiusは、[王舟]が2016年1月20日に発表した[PICTURE]の収録曲。
+Moebiusは、[王舟]が2016年1月20日に発表した[PICTURE (アルバム)]の収録曲。
 
 ## 初出
 
-- [PICTURE]
+- [PICTURE (アルバム)]
   - 2016年1月20日
   - 3曲目
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=EJ5cwXt8p1s]
 
-「またたき」は、[Awesome City Club]の楽曲。2021年4月21日に[またたき]で発表された。
+またたきは、[Awesome City Club]の楽曲。2021年4月21日に[またたき]で発表された。
 
 ## 公式映像
 

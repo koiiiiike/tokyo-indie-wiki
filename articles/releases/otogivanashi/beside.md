@@ -21,7 +21,7 @@
 6. [大脱走]
 7. [少年 (おとぎ話)]（FEEDBACK BOYS / 2021 new arrangement）
 7. [BE STRONG]
-8. [BOYS DON’T CRY]
+8. [Boys don’t cry]
 9. [少年少女]
 10. [ファンファーレサーカス]
 11. [エースをねらえ]

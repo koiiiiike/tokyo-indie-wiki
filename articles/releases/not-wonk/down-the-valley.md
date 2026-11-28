@@ -18,7 +18,7 @@
 3. [Of Reality]
 4. [Shattered]
 5. [Come Right Back]
-6. [Count / Elation]
+6. [COUNT / ELATION]
 7. [I Won't Cry]
 8. [The Bare Surface, I've Longed for You]
 9. [Love Me Not Only in Weekends]

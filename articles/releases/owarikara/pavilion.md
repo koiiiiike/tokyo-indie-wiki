@@ -1,4 +1,4 @@
-# PAVILION (オワリカラのアルバム)
+# PAVILION (アルバム)
 
 [オワリカラ]が2019年4月17日に[PAVILION]／VIVID SOUNDから発表したアルバム。
 

@@ -11,11 +11,11 @@
 
 ## 出演者
 
-Qeticの告知は[cero]と[田我流]をラインナップとして記載した。ele-kingの事前掲載には、DJとして[サイトウ"JxJx"ジュン]（[YOUR SONG IS GOOD]）も記載されている。いずれも告知・事前掲載による出演予定であり、実演は確認できない。
+Qeticの告知は[cero]と[田我流]をラインナップとして記載した。ele-kingの事前掲載には、DJとして[サイトウ“JxJx”ジュン]（[YOUR SONG IS GOOD]）も記載されている。いずれも告知・事前掲載による出演予定であり、実演は確認できない。
 
 - [cero]
 - [田我流]
-- DJ：[サイトウ"JxJx"ジュン]（[YOUR SONG IS GOOD]、ele-king掲載）
+- DJ：[サイトウ“JxJx”ジュン]（[YOUR SONG IS GOOD]、ele-king掲載）
 
 ## 内容
 

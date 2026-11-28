@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=5rtj8GePvIs]
 
-「PLAY YARD SYMPHONY」は、[Homecomings]の楽曲。2017年の[SYMPHONY]に初出した。
+PLAY YARD SYMPHONYは、[Homecomings]の楽曲。2017年の[SYMPHONY]に初出した。
 
 ## 公式映像
 

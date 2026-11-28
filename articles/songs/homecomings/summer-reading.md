@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Vk_RPztRxTI]
 
-「Summer Reading」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Summer Readingは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

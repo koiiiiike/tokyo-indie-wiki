@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=siMkgZUQBdk]
 
-「バイタルサイン」は、[Awesome City Club]の楽曲。2020年4月8日に[バイタルサイン]で発表された。
+バイタルサインは、[Awesome City Club]の楽曲。2020年4月8日に[バイタルサイン]で発表された。
 
 ## 公式映像
 

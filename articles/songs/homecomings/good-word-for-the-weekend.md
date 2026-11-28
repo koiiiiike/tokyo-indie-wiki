@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=ADdi8nyXeys]
 
-「Good Word For The Weekend」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Good Word For The Weekendは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

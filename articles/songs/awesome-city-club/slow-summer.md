@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=vqVrtiT1MiI]
 
-「スロウ・サマー」は、[Awesome City Club]の楽曲。2025年8月13日に[スロウ・サマー]で発表された。
+スロウ・サマーは、[Awesome City Club]の楽曲。2025年8月13日に[スロウ・サマー]で発表された。
 
 ## 公式映像
 

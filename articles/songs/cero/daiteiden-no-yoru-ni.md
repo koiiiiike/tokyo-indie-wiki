@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=WvUV0oeQY0A]
 
-「大停電の夜に」は、[cero]の楽曲。初出は[WORLD RECORD]である。
+大停電の夜には、[cero]の楽曲。初出は[WORLD RECORD]である。
 
 ## 初出
 

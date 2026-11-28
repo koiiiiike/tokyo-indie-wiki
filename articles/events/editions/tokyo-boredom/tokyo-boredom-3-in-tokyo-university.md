@@ -11,7 +11,7 @@
 
 ## 出演者
 
-19日は[ULTRA BIDE]、[Melt-Banana]、[ECD]＋[イリシット・ツボイ]、[worst taste]、[BOSSSTON CRUIZING MANIA]、[the mornings]ほか、20日は[KIRIHITO]、[PANICSMILE]、[Qomolangma Tomato]、[GROUNDCOVER.]、[Limited Express (has gone?)]、[SuiseiNoboAz]ほかが公式アーカイブに記録されている。
+19日は[ULTRA BIDE]、[MELT-BANANA]、[ECD]＋[イリシット・ツボイ]、[worst taste]、[BOSSSTON CRUIZING MANIA]、[the mornings]ほか、20日は[KIRIHITO]、[PANICSMILE]、[Qomolangma Tomato]、[GROUNDCOVER.]、[Limited Express (has gone?)]、[SuiseiNoboAz]ほかが公式アーカイブに記録されている。
 
 ## 内容
 

@@ -21,7 +21,7 @@
 6. [Pity Xmas]
 7. [Lift Thies Weight]
 8. [Cycle Of Life]
-9. [Color]
+9. [Color (HAPPY)]
 10. [Win Key Gun]
 
 ## 発表と展開

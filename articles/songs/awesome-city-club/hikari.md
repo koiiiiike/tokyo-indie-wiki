@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=i3QWBkCsE-E]
 
-「ヒカリ」は、[Awesome City Club]の楽曲。2024年1月15日に[ヒカリ]で発表された。
+ヒカリは、[Awesome City Club]の楽曲。2024年1月15日に[ヒカリ]で発表された。
 
 ## 公式映像
 

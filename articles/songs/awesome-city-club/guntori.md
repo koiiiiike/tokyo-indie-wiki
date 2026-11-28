@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=3RiTVjfJ3Q8]
 
-「群鳥」は、[Awesome City Club]の楽曲。2026年1月30日に[Cheers to 10!!]で発表された。
+群鳥は、[Awesome City Club]の楽曲。2026年1月30日に[Cheers to 10!!]で発表された。
 
 ## 公式映像
 

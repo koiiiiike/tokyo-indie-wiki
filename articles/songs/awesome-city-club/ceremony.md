@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=rpOO_P615dc]
 
-「ceremony」は、[Awesome City Club]の楽曲。2020年10月14日に[ceremony]で発表された。
+ceremonyは、[Awesome City Club]の楽曲。2020年10月14日に[ceremony]で発表された。
 
 ## 公式映像
 

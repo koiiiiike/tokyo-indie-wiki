@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=XZZCTYu24is]
 
-「4月のマーチ」は、[Awesome City Club]の楽曲。2015年4月8日に[Awesome City Tracks]で発表された。
+4月のマーチは、[Awesome City Club]の楽曲。2015年4月8日に[Awesome City Tracks]で発表された。
 
 ## 公式映像
 

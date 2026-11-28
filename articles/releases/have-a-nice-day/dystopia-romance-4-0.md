@@ -1,4 +1,4 @@
-# DYSTOPIA ROMANCE 4.0
+# DYSTOPIA ROMANCE 4.0 (アルバム)
 
 [Have a Nice Day!]が2019年11月06日に発表したアルバム。
 

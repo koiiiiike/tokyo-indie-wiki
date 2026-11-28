@@ -14,7 +14,7 @@
 ## 収録曲
 
 1. [片想インダdisco]
-2. [My Favorite Things]
+2. [My Favorite Things (片想い)]
 3. [Funky Initiations]
 4. [V.I.P.]
 5. [VIVA! Milagro]

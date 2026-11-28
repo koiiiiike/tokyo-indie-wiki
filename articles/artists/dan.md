@@ -32,7 +32,7 @@ D.A.N.は、2014年に東京で活動を始めた3人組のバンドである。
 
 - [小林うてな]
   - ライブのサポートとして参加
-  - [NO MOON]にゲスト参加
+  - [NO MOON (アルバム)]にゲスト参加
 
 ### バンド内でのエピソード
 
@@ -42,7 +42,7 @@ D.A.N.は、2014年に東京で活動を始めた3人組のバンドである。
 
 D.A.N.は2014年8月に3人で活動を開始した。2015年6月11日に[渋谷WWW]の新人紹介企画[NEWWW vol.6]へ出演し、[never young beach]、[LUCKY TAPES]と共演した。同年7月8日に1st EP [EP (D.A.N.)]を発売し、[FUJI ROCK FESTIVAL '15]の[ROOKIE A GO-GO]へ出演した。
 
-2016年4月20日に1stアルバム[D.A.N. (アルバム)]、2017年4月19日にミニアルバム[TEMPEST]、2018年7月18日に2ndアルバム[Sonatine]を発売した。2018年のツアーでは[never young beach]、[VIDEOTAPEMUSIC]とも共演した。2021年10月27日には3rdアルバム[NO MOON]を発売した。
+2016年4月20日に1stアルバム[D.A.N. (アルバム)]、2017年4月19日にミニアルバム[TEMPEST (D.A.N.)]、2018年7月18日に2ndアルバム[Sonatine]を発売した。2018年のツアーでは[never young beach]、[VIDEOTAPEMUSIC]とも共演した。2021年10月27日には3rdアルバム[NO MOON (アルバム)]を発売した。
 
 2022年12月末をもってライブ活動を休止し、D.A.N.としての創作活動は続けると発表した。2025年8月3日に[日比谷野外大音楽堂]で10周年公演[Microsound]を開催し、同年12月10日に再始動後初のシングル[Daydreaming]を発売した。
 
@@ -72,14 +72,14 @@ Mikikiは2016年、D.A.N.を東京のインディー・シーンを賑わせて�
   - 2016年4月20日
 - [Sonatine]
   - 2018年7月18日
-- [NO MOON]
+- [NO MOON (アルバム)]
   - 2021年10月27日
 
 ### EP・ミニアルバム
 
 - [EP (D.A.N.)]
   - 2015年7月8日
-- [TEMPEST]
+- [TEMPEST (D.A.N.)]
   - 2017年4月19日
 
 ### シングル
@@ -89,7 +89,7 @@ Mikikiは2016年、D.A.N.を東京のインディー・シーンを賑わせて�
 - [SSWB]
   - 2017年3月15日
   - 12インチ
-- [Chance]
+- [Chance (D.A.N.)]
   - 2018年2月24日
 - [Chance / Replica]
   - 2018年4月20日
@@ -105,7 +105,7 @@ Mikikiは2016年、D.A.N.を東京のインディー・シーンを賑わせて�
   - 2021年8月25日
 - [Fallen Angle]
   - 2021年9月22日
-- [The Encounters feat. Takumi (MIRRROR), tamanaramen]
+- [The Encounters feat. Takumi (MIRRROR) / tamanaramen]
   - 2021年10月6日
 - [No Moon (Cornelius Remix)]
   - 2022年8月10日
@@ -140,7 +140,7 @@ Mikikiは2016年、D.A.N.を東京のインディー・シーンを賑わせて�
 - [Sonatine]
   - 2019年4月17日
   - 12インチ2枚組
-- [NO MOON]
+- [NO MOON (アルバム)]
   - 2022年4月22日
   - 12インチ2枚組
 

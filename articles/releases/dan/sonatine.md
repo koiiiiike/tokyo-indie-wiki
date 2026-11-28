@@ -14,14 +14,14 @@
 ## 収録曲
 
 1. [Start]
-2. [Chance]
+2. [Chance (D.A.N.)]
 3. [Sundance]
 4. [Cyberphunk]
 5. [Debris]
 6. [Pendulum]
 7. [Replica]
 8. [Borderland]
-9. [Orange]
+9. [Orange (D.A.N.)]
 
 ## アートワークと仕様
 
@@ -29,7 +29,7 @@
 
 ## 発表と展開
 
-[Chance]と[Sundance]には、D.A.N.公式YouTubeチャンネルで公開されたミュージックビデオがある。
+[Chance (D.A.N.)]と[Sundance]には、D.A.N.公式YouTubeチャンネルで公開されたミュージックビデオがある。
 
 ## 出典
 

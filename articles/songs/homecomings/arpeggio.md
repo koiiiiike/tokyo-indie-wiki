@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=UEaVv3kayLg]
 
-「アルペジオ」は、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
+アルペジオは、[Homecomings]の楽曲。配信シングルに初出し、[New Neighbors]にも収録された。
 
 ## 公式映像
 

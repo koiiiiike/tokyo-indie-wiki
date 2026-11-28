@@ -14,7 +14,7 @@
 
 1. [In nowhere...]
 2. [Naked Mind]
-3. [Gold]
+3. [Gold (HAPPY)]
 4. [yesyes (Speeding on Landscape)]
 5. [50 Century Song]
 6. [Jesus Bach]

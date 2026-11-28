@@ -23,7 +23,7 @@
 8. [NO TITLE]
 9. [Smells Like Teenage Riot]
 10. [メタロマンス]
-11. [Night on the Planet]
+11. [Night on the Planet (Have a Nice Day!)]
 12. [Kill All Internet]
 13. [僕らの時代]
 

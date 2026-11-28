@@ -17,7 +17,7 @@
 3. [ASSHOLE DANCEHALL]
 4. [ナチュラルボーンタフガイ]
 5. [BOOGIE NIGHTS]
-6. [Blood on the Mosh-Pit]
+6. [blood on the mosh pit]
 7. [xoxo]
 8. [GORILLA feat.BOOL]
 9. [dawn of prom]

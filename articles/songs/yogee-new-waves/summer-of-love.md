@@ -12,7 +12,7 @@ Summer of Loveは、[Yogee New Waves]の楽曲。初出は2018年10月10日発�
 
 ## バージョン
 
-[BLUEHARLEM]に収録された。
+[BLUEHARLEM (アルバム)]に収録された。
 
 ## 公式映像
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=IfrsM183j2U]
 
-「Run and Run」は、[Awesome City Club]の楽曲。2025年7月16日に[Run and Run]で発表された。
+Run and Runは、[Awesome City Club]の楽曲。2025年7月16日に[Run and Run]で発表された。
 
 ## 公式映像
 

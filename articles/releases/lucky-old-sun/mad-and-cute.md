@@ -18,7 +18,7 @@
 3. [キラキラ]
 4. [It's just a joke]
 5. [Feedback Noisy Sullivan Show]
-6. [BLUE]
+6. [BLUE (ラッキーオールドサン)]
 7. [白夜]
 8. [天使突抜]
 9. [ヘヴン]

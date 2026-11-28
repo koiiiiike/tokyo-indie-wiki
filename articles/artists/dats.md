@@ -42,11 +42,11 @@ MONJOEと[清水旺]を中心に2013年に始動した。バンド名は清水�
 
 ## 活動史
 
-2014年に[出れんの!?サマソニ!?]のクリマン賞を受賞し、[SUMMER SONIC]へ出演した。2015年6月3日に[UK.PROJECT]からEP[DIVE]を発売し、同年もSUMMER SONICへ出演した。
+2014年に[出れんの!?サマソニ!?]のクリマン賞を受賞し、[SUMMER SONIC]へ出演した。2015年6月3日に[UK.PROJECT]からEP[DIVE (DATS)]を発売し、同年もSUMMER SONICへ出演した。
 
 2017年3月8日に[RALLYE LABEL]からタワーレコード限定シングル[Mobile]、6月7日にファーストアルバム[Application]を発売。同年6月25日に[TSUTAYA O-nest]で初のワンマンライブを行った。2018年2月10日のEP[Message]発売記念ワンマンでメジャーデビューを発表し、6月20日に[Digital Analog Translation System]を発表した。
 
-2019年にEP[オドラサレテル (EP)]とシングル[Game Over]、2020年にアルバム[School]を発表。2022年には音源とアートワークをメンバー自身でプロデュースし、[Spotlight]から[Desire]まで12か月連続でデジタル作品を配信した。
+2019年にEP[オドラサレテル (EP)]とシングル[Game Over]、2020年にアルバム[School (DATS)]を発表。2022年には音源とアートワークをメンバー自身でプロデュースし、[Spotlight]から[Desire]まで12か月連続でデジタル作品を配信した。
 
 ## 音楽性
 
@@ -74,12 +74,12 @@ TOWER RECORDS ONLINEは2015年、DATSを東京のインディーズ・シーン�
   - 2017年6月7日
 - [Digital Analog Translation System]
   - 2018年6月20日
-- [School]
+- [School (DATS)]
   - 2020年9月25日
 
 ### EP
 
-- [DIVE]
+- [DIVE (DATS)]
   - 2015年6月3日
 - [FRAGMENT]
   - 2016年2月10日
@@ -104,7 +104,7 @@ TOWER RECORDS ONLINEは2015年、DATSを東京のインディーズ・シーン�
 - [Hero]
   - 2022年2月16日
   - 第2弾
-- [Gold]
+- [Gold (DATS)]
   - 2022年3月16日
   - 第3弾
 - [Into]

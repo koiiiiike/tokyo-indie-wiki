@@ -15,7 +15,7 @@
 1. [ガム]
 2. [ナポ]
 3. [アド]
-4. [GHOST WORLD]
+4. [GHOST WORLD (Hi,how are you?)]
 5. [GOSSIP GIRL]
 6. [デートごっこ]
 7. [あせらなきゃ！恋]

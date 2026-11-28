@@ -14,8 +14,8 @@
 ## 収録曲
 
 1. [TRAIN SONG]
-2. [インターステラー（ミレニアム）]
-3. [Vampire]
+2. [インターステラー(ミレニアム)]
+3. [Vampire (Have a Nice Day!)]
 4. [FIRE WALK WITH ME]
 5. [うねる]
 6. [STROM]

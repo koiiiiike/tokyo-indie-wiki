@@ -21,7 +21,7 @@
 6. [Do you know what I mean?]
 7. [分からなくなる前に]
 8. [1DK]
-9. [chance]
+9. [chance (吉田ヨウヘイgroup)]
 10. [サースティ]
 11. [シアン]
 12. [拡がった現実]

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=tlxoF8joVg4]
 
-「GREAT ESCAPE」は、[Homecomings]の楽曲。2014年の[GREAT ESCAPE / GHOST WORLD]に初出し、[Somehow, Somewhere]にも収録された。
+GREAT ESCAPEは、[Homecomings]の楽曲。2014年の[GREAT ESCAPE / GHOST WORLD]に初出し、[Somehow, Somewhere]にも収録された。
 
 ## 公式映像
 

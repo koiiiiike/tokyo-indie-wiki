@@ -1,13 +1,13 @@
 # Everything Starts From This Town (アルバム)
 
-[CAR10]が2014年4月16日に[SAUNA COOL]から発表したアルバム。CD／配信で全12曲を収録する。
+[CAR10]が2014年4月16日に[Sauna Cool]から発表したアルバム。CD／配信で全12曲を収録する。
 
 ## 基本情報
 
 - アーティスト：[CAR10]
 - 発売日：2014年4月16日
 - 作品区分：アルバム
-- レーベル：[SAUNA COOL]
+- レーベル：[Sauna Cool]
 - 規格品番：SC2
 - 形態：CD、配信
 

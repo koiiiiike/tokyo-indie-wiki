@@ -16,7 +16,7 @@
 1. [あの日あの夏] feat. [T.V.not January]
 2. [フィーヨ] feat. [折坂悠太]
 3. [鯨と人魚のはなし] feat. [3日満月、]
-4. [七夕ロコモーション] performed by [Heitanaka]
+4. [七夕ロコモーション] performed by [Hei Tanaka]
 5. [ゼロのたまご] performed by [辻村豪文]
 6. [夢] feat. [東郷清丸]
 7. [塩基] performed by [片想い]

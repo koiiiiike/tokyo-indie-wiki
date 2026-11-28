@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=yY_EcsUN1oI]
 
-CLOCCAは、[トクマルシューゴ]の楽曲。初出は[EXIT (トクマルシューゴのアルバム)]である。
+CLOCCAは、[トクマルシューゴ]の楽曲。初出は[EXIT]である。
 
 ## 初出
 
-- [EXIT (トクマルシューゴのアルバム)]
+- [EXIT]
   - 2007年10月19日
   - 3曲目
 

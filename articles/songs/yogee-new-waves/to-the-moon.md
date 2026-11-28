@@ -12,7 +12,7 @@ to the moonは、[Yogee New Waves]の楽曲。初出は2019年10月18日発売�
 
 ## バージョン
 
-to the MOON e.p.と[WINDORGAN]に収録された。
+to the MOON e.p.と[WINDORGAN (アルバム)]に収録された。
 
 ## 公式映像
 

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Ws3KaGnCUsM]
 
-「Continue」は、[Homecomings]の楽曲。[Moving Days]に初出した。
+Continueは、[Homecomings]の楽曲。[Moving Days]に初出した。
 
 ## 初出
 

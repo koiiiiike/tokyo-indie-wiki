@@ -98,7 +98,7 @@ Victor EntertainmentはTOKYO NEW WAVE 2010を新宿を中心とするオルタ�
 
 ### 参加作品
 
-- [TOKYO NEW WAVE 2010]
+- [TOKYO NEW WAVE 2010 (コンピレーション)]
   - 2010年7月7日
   - コンピレーションアルバム
 

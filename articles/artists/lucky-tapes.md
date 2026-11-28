@@ -121,7 +121,7 @@ CINRAは2015年、LUCKY TAPESとYogee New Wavesの対談を東京インディー
 - [BITTER! (シングル)]
   - 2021年12月24日
   - 配信
-- [Get Back]
+- [Get Back (LUCKY TAPES)]
   - 2022年
   - 配信
 - [ナイトダイバー]

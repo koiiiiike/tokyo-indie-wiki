@@ -1,4 +1,4 @@
-# FOREVER
+# FOREVER (Enjoy Music Club)
 
 [Enjoy Music Club]が2015年11月4日に発表したアルバム。VYBE MUSICからCD、LP、配信で発売された。CDの規格品番はVBCD-0075。
 

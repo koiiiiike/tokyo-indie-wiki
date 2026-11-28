@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=skrJnWtGtLA]
 
-weekendは、[おとぎ話]の楽曲。初出は[HOKORI]である。
+weekendは、[おとぎ話]の楽曲。初出は[HOKORI (アルバム)]である。
 
 ## 公式映像
 

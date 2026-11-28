@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=aDMcE14YZq0]
 
-Night Slidersは、[Yogee New Waves]の楽曲。初出は2021年10月13日発売の[WINDORGAN]である。
+Night Slidersは、[Yogee New Waves]の楽曲。初出は2021年10月13日発売の[WINDORGAN (アルバム)]である。
 
 ## 初出
 
-- [WINDORGAN]
+- [WINDORGAN (アルバム)]
   - 2021年10月13日
   - 4曲目
 

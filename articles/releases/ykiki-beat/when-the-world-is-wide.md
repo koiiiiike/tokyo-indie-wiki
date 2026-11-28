@@ -17,7 +17,7 @@
 2. [Modern Lies]
 3. [Never Let You Go]
 4. [Dances]
-5. [Forever]
+5. [Forever (Ykiki Beat)]
 6. [All The Words To Say]
 7. [Winter]
 8. [Vogues of Vision]

@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=RhbyKtEBJkI]
 
-「青春の胸騒ぎ」は、[Awesome City Club]の楽曲。2017年1月25日に[Awesome City Tracks 4]で発表された。
+青春の胸騒ぎは、[Awesome City Club]の楽曲。2017年1月25日に[Awesome City Tracks 4]で発表された。
 
 ## 公式映像
 

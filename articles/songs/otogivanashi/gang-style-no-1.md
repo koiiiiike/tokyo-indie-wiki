@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=5K-euiJAyoE]
 
-GANG STYLE NO.1は、[おとぎ話]の楽曲。初出は[HOKORI]である。
+GANG STYLE NO.1は、[おとぎ話]の楽曲。初出は[HOKORI (アルバム)]である。
 
 ## 公式映像
 

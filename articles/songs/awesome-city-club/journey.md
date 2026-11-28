@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=oadIvnphnQA]
 
-「journey」は、[Awesome City Club]の楽曲。2025年9月10日に[journey]で発表された。
+journeyは、[Awesome City Club]の楽曲。2025年9月10日に[journey]で発表された。
 
 ## 公式映像
 

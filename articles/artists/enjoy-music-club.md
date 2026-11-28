@@ -1,6 +1,6 @@
 # Enjoy Music Club
 
-Enjoy Music Clubは、[MC ENJOY]、[MC MUSIC]、[MC CLUB]からなる3人組ラップグループ。略称はEMC。2012年に結成され、SoundCloudでの公開や自主制作CD-Rの頒布を経て、2015年にファーストアルバム[FOREVER]を発表した。
+Enjoy Music Clubは、[MC ENJOY]、[MC MUSIC]、[MC CLUB]からなる3人組ラップグループ。略称はEMC。2012年に結成され、SoundCloudでの公開や自主制作CD-Rの頒布を経て、2015年にファーストアルバム[FOREVER (Enjoy Music Club)]を発表した。
 
 ## 基本情報
 
@@ -37,7 +37,7 @@ MC ENJOYとMC CLUBは小学校時代からの幼馴染で、MC MUSICとMC CLUB�
 
 2012年末に[EMCのラップ道]を録音してSoundCloudで公開し、2013年2月3日に[コミティア]でデモCD-Rを頒布した。同年8月17日に[下北沢THREE]で初ライブを行い、[Vibes EP]を会場販売した。2014年12月にはEMCのラップ道を7インチで発表した。
 
-2015年11月4日、[VYBE MUSIC]からファーストアルバム[FOREVER]を発売した。12月18日には7インチ[クリスマスをしようよ]を発表。2016年8月12日に[Summer Magic EP]を発売し、同日に[武蔵野公会堂]で自主企画[エンジョイスーパーライブ]を開催した。
+2015年11月4日、[VYBE MUSIC]からファーストアルバム[FOREVER (Enjoy Music Club)]を発売した。12月18日には7インチ[クリスマスをしようよ]を発表。2016年8月12日に[Summer Magic EP]を発売し、同日に[武蔵野公会堂]で自主企画[エンジョイスーパーライブ]を開催した。
 
 2017年にはドラマ[住住]の主題歌[そんな夜]を配信。2018年3月に上海と広州を巡る初の中国ツアーを行い、2019年5月9日に[東京で考え中]を発表した。
 
@@ -65,7 +65,7 @@ Mikikiの高木“JET”晋一郎はFOREVERについて、初期のスチャダ�
 
 ### アルバム
 
-- [FOREVER]
+- [FOREVER (Enjoy Music Club)]
   - 2015年11月4日
 
 ### EP

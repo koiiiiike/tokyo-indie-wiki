@@ -2,11 +2,11 @@
 
 [https://www.youtube.com/watch?v=QW2F-_1lYvM]
 
-GREEN RAINは、[トクマルシューゴ]の楽曲。初出は[EXIT (トクマルシューゴのアルバム)]である。
+GREEN RAINは、[トクマルシューゴ]の楽曲。初出は[EXIT]である。
 
 ## 初出
 
-- [EXIT (トクマルシューゴのアルバム)]
+- [EXIT]
   - 2007年10月19日
   - 2曲目
 

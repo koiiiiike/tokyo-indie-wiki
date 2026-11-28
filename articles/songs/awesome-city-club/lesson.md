@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=_x1-e2N59BM]
 
-「Lesson」は、[Awesome City Club]の楽曲。2015年1月16日に[Lesson]で発表された。
+Lessonは、[Awesome City Club]の楽曲。2015年1月16日に[Lesson]で発表された。
 
 ## 公式映像
 

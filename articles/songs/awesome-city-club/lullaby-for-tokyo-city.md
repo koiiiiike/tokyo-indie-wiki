@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=FPtCnECVGX4]
 
-「Lullaby for TOKYO CITY」は、[Awesome City Club]の楽曲。2015年9月16日に[Awesome City Tracks 2]で発表された。
+Lullaby for TOKYO CITYは、[Awesome City Club]の楽曲。2015年9月16日に[Awesome City Tracks 2]で発表された。
 
 ## 公式映像
 

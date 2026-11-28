@@ -61,7 +61,6 @@
 - `はじまりの場所`
 - `まるばつさんかくしかくとわたし`
 - `眩しくて可愛い！`
-- `午前０時のシンパシー`
 - `終わらないGood Times`
 - `ポーカーフェイス`
 - `あなたとNegi With You!（reprise）`
@@ -70,12 +69,15 @@
 - `fog`
 - `三月の歌`
 - `Wonky Bridge`
-- `heart`
-- `朝顔`
+- `Heart (DATS)`
+- `heart (SaToA)`
+- `朝顔 (SaToA)`
 - `早起き`
 - `ホットウーロン`
 - `Gemstone`
-- `虹`
+- `虹 (平賀さち枝)`
+- `虹 (Negicco)`
+- `虹 (SaToA)`
 - `クローバー`
 
 - `Many Shapes (アルバム)`
@@ -136,7 +138,6 @@
 - `Subtle Flicker`
 - `Shattered`
 - `Come Right Back`
-- `Count / Elation`
 - `I Won't Cry`
 - `The Bare Surface, I've Longed for You`
 - `Love Me Not Only in Weekends`
@@ -147,11 +148,15 @@
 - `get off the car`
 - `200530`
 - `dimensions`
-- `interlude`
+- `Interlude (DATS)`
+- `Interlude (Have a Nice Day!)`
+- `Interlude (LUCKY TAPES)`
+- `Interlude (ミツメ)`
+- `interlude (NOT WONK)`
+- `Interlude (STUTS)`
 - `the place where nothing's ever born`
 - `About Foreverness`
 - `George Ruth`
-- `Embrace Me`
 - `Same Corner`
 - `Changed`
 - `Asshole`
@@ -180,7 +185,9 @@
 - `Touch!`
 - `Gun`
 - `MOON`
-- `パレード`
+- `パレード (平賀さち枝)`
+- `パレード (LUCKY TAPES)`
+- `パレード (おとぎ話)`
 - `TONIGHT!`
 - `レイディ・ブルース`
 - `Gravity`
@@ -193,7 +200,7 @@
 - `Happiness feat. ハル`
 - `BLUE feat. kojikoji`
 - `BLUE feat. kojikoji (Acoustic)`
-- `Get Back`
+- `Get Back (LUCKY TAPES)`
 - `ナイトダイバー`
 - `Gimme`
 - `うつろい`
@@ -206,20 +213,25 @@
 - `Zidane`
 - `Ghana`
 - `Native Dancer`
-- `Dive`
-- `Time Machine`
+- `DIVE (DATS)`
+- `Dive (D.A.N.)`
+- `Time Machine (D.A.N.)`
+- `Time Machine (DATS)`
 - `Navy`
 - `Curtain`
 - `POOL`
 - `Start`
-- `Chance`
+- `Chance (D.A.N.)`
+- `CHANCE (昆虫キッズ)`
+- `chance (吉田ヨウヘイgroup)`
 - `Sundance`
 - `Cyberphunk`
 - `Debris`
 - `Pendulum`
 - `Replica`
 - `Borderland`
-- `Orange`
+- `Orange (D.A.N.)`
+- `Orange (トクマルシューゴ)`
 - `Anthem`
 - `Floating in Space feat. Utena Kobayashi`
 - `The Encounters feat. Takumi (MIRRROR) / tamanaramen`
@@ -239,7 +251,8 @@
 - `EP (D.A.N.)`
 - `POOL (シングル)`
 - `SSWB (シングル)`
-- `TEMPEST`
+- `TEMPEST (D.A.N.)`
+- `TEMPEST (SuiseiNoboAz)`
 - `Chance / Replica`
 - `No Moon (シングル)`
 - `Fallen Angle (シングル)`
@@ -304,7 +317,6 @@
 - `川前ころ`
 - `21世紀の始まりに`
 - `108人の笹口ちゃん`
-- `1984（≒2025？）`
 - `（シン・）ファウスト`
 - `虎（馬）に翼`
 - `NOW AND THEN`
@@ -382,8 +394,31 @@
 - `この子が大人になるまでには`
 - `お酒を飲むと楽しいね`
 - `スピリチュアルボーイ`
+- `From Now On (アルバム)`
+- `Smart Citizen (アルバム)`
+- `paradise lost, it begins (アルバム)`
+- `ar (アルバム)`
+- `Happiness Comes in Waves (アルバム)`
+- `月光密造の夜 (スカート)`
+- `Dead Montano (アルバム)`
+- `Catch The One (アルバム)`
+- `Rhapsodies 2020 (アルバム)`
+- `DYSTOPIA ROMANCE 2021 (アルバム)`
+- `うすらい (アルバム)`
+- `夜のすべて (アルバム)`
+- `stars in video game (アルバム)`
+- `理由なき反抗 (アルバム)`
+- `HOKORI (アルバム)`
+- `ドアたち (アルバム)`
+- `Eutopia (アルバム)`
+- `ubik (アルバム)`
+- `エキサイティングフラッシュ (アルバム)`
+- `スキルアップ (アルバム)`
+- `Hyper Nu Age Tekno! (アルバム)`
 
 ## 同名ページの区別
+
+区別の規則は[リンク方針](linking-policy.md)の「同名ページ」を正本とする。Cosenseは大文字・小文字を区別しないため、表記だけが異なるページ名も同名として扱う。
 
 | ページ名 | 種別 | 対象 |
 |---|---|---|
@@ -406,15 +441,15 @@
 | `No Moon` | 楽曲 | D.A.N. |
 | `No Moon (シングル)` | シングル | D.A.N. |
 | `平成` | 楽曲 | 折坂悠太 |
-| `平成 (折坂悠太のアルバム)` | アルバム | 折坂悠太 |
+| `平成 (アルバム)` | アルバム | 折坂悠太 |
 | `馬市` | 楽曲 | 折坂悠太 |
 | `馬市 (シングル)` | シングル | 折坂悠太 |
 | `抱擁` | 楽曲 | 折坂悠太 |
 | `抱擁 (シングル)` | シングル | 折坂悠太 |
 | `トーチ` | 楽曲 | 折坂悠太 |
 | `トーチ (シングル)` | シングル | 折坂悠太 |
-| `朝顔` | 楽曲 | SaToA |
-| `朝顔 (折坂悠太の楽曲)` | 楽曲 | 折坂悠太 |
+| `朝顔 (SaToA)` | 楽曲 | SaToA |
+| `朝顔 (折坂悠太)` | 楽曲 | 折坂悠太 |
 | `朝顔 (シングル)` | シングル | 折坂悠太 |
 | `Fallen Angle` | 楽曲 | D.A.N. |
 | `outfit of the day` | 楽曲 | möscow çlub |
@@ -437,10 +472,10 @@
 | `7泊8日 (アルバム)` | アルバム | VIDEOTAPEMUSIC |
 | `世界各国の夜` | 楽曲 | VIDEOTAPEMUSIC |
 | `世界各国の夜 (アルバム)` | アルバム | VIDEOTAPEMUSIC |
-| `ON THE AIR` | 楽曲 | VIDEOTAPEMUSIC |
+| `On The Air` | 楽曲 | VIDEOTAPEMUSIC |
 | `ON THE AIR (アルバム)` | アルバム | VIDEOTAPEMUSIC |
-| `Niwatori` | 楽曲 | uri gagarn |
-| `Niwatori (GELLERSの楽曲)` | 楽曲 | GELLERS |
+| `Niwatori (uri gagarn)` | 楽曲 | uri gagarn |
+| `Niwatori (GELLERS)` | 楽曲 | GELLERS |
 | `Guatemala` | 楽曲 | GELLERS |
 | `Guatemala (シングル)` | シングル | GELLERS |
 | `Cumparsita` | 楽曲 | GELLERS |
@@ -468,7 +503,7 @@
 | `ひみつ (アルバム)` | アルバム | スカート |
 | `Dystopia Romance` | 楽曲 | Have a Nice Day! |
 | `Dystopia Romance (アルバム)` | アルバム | Have a Nice Day! |
-| `CALL` | 楽曲 | スカート |
+| `CALL (スカート)` | 楽曲 | スカート |
 | `CALL (アルバム)` | アルバム | スカート |
 | `トワイライト` | 楽曲 | スカート |
 | `トワイライト (アルバム)` | アルバム | スカート |
@@ -504,11 +539,11 @@
 | `3020 (アルバム)` | アルバム | SuiseiNoboAz |
 | `GHOST IN THE MACHINE DRUM` | 楽曲 | SuiseiNoboAz |
 | `GHOST IN THE MACHINE DRUM (アルバム)` | アルバム | SuiseiNoboAz |
-| `ノスタルジア` | 楽曲 | 岡田拓郎 |
+| `ノスタルジア (岡田拓郎)` | 楽曲 | 岡田拓郎 |
 | `ノスタルジア (アルバム)` | アルバム | 岡田拓郎 |
 | `Before` | 楽曲 | 岡田拓郎 |
 | `Before (アルバム)` | アルバム | 岡田拓郎 |
-| `Passing` | 楽曲 | 岡田拓郎 |
+| `Passing (岡田拓郎)` | 楽曲 | 岡田拓郎 |
 | `Passing (アルバム)` | アルバム | 岡田拓郎 |
 | `Like A Water, Like A Song` | 楽曲 | 岡田拓郎 |
 | `Like A Water, Like A Song (アルバム)` | アルバム | 岡田拓郎 |
@@ -534,6 +569,196 @@
 | `旅するギター (アルバム)` | アルバム | ラッキーオールドサン |
 | `Hi,how are you?` | アーティスト | Hi,how are you? |
 | `Hi,how are you? (アルバム)` | アルバム | Hi,how are you? |
+| `BIRDS (昆虫キッズ)` | 楽曲 | 昆虫キッズ |
+| `BLUE (ラッキーオールドサン)` | 楽曲 | ラッキーオールドサン |
+| `Birds (岡田拓郎)` | 楽曲 | 岡田拓郎 |
+| `Blue (CAR10)` | 楽曲 | CAR10 |
+| `CHANCE (昆虫キッズ)` | 楽曲 | 昆虫キッズ |
+| `CITY LIGHTS (never young beach)` | 楽曲 | never young beach |
+| `CITY LIGHTS (やけのはら)` | 楽曲 | やけのはら |
+| `CLOUD NINE (Have a Nice Day!)` | アルバム | Have a Nice Day! |
+| `COSMOS (おとぎ話)` | 楽曲 | おとぎ話 |
+| `Call (トクマルシューゴ)` | 楽曲 | トクマルシューゴ |
+| `Chance (D.A.N.)` | 楽曲 | D.A.N. |
+| `Color (HAPPY)` | 楽曲 | HAPPY |
+| `Come Together (DYGL)` | 楽曲 | DYGL |
+| `Come Together (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
+| `DANCING IN THE MOONLIGHT (Homecomings)` | 楽曲 | Homecomings |
+| `DIVE (DATS)` | EP | DATS |
+| `Dancing in the moonlight (DATS)` | 楽曲 | DATS |
+| `Dive (D.A.N.)` | 楽曲 | D.A.N. |
+| `FLY (昆虫キッズ)` | 楽曲 | 昆虫キッズ |
+| `FOREVER (Enjoy Music Club)` | アルバム | Enjoy Music Club |
+| `Fly (uri gagarn)` | 楽曲 | uri gagarn |
+| `Forever (Ykiki Beat)` | 楽曲 | Ykiki Beat |
+| `GALAXY (おとぎ話)` | 楽曲 | おとぎ話 |
+| `GET BACK (シャムキャッツ)` | 楽曲 | シャムキャッツ |
+| `GHOST WORLD (Hi,how are you?)` | 楽曲 | Hi,how are you? |
+| `GHOST WORLD (Homecomings)` | 楽曲 | Homecomings |
+| `GOLD (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `Galaxy (岡田拓郎)` | 楽曲 | 岡田拓郎 |
+| `Get Back (LUCKY TAPES)` | 楽曲 | LUCKY TAPES |
+| `Gold (DATS)` | シングル | DATS |
+| `Gold (HAPPY)` | 楽曲 | HAPPY |
+| `Gold (uri gagarn)` | 楽曲 | uri gagarn |
+| `HELL (SuiseiNoboAz)` | 楽曲 | SuiseiNoboAz |
+| `HELL (おとぎ話)` | アルバム | おとぎ話 |
+| `Have a nice day! (ラッキーオールドサン)` | 楽曲 | ラッキーオールドサン |
+| `Heart (DATS)` | 楽曲 | DATS |
+| `Interlude (DATS)` | 楽曲 | DATS |
+| `Interlude (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
+| `Interlude (LUCKY TAPES)` | 楽曲 | LUCKY TAPES |
+| `Interlude (STUTS)` | 楽曲 | STUTS |
+| `Interlude (ミツメ)` | 楽曲 | ミツメ |
+| `Intro (uri gagarn)` | 楽曲 | uri gagarn |
+| `Intro (ミツメ)` | 楽曲 | ミツメ |
+| `LOCOMOTION (YOUR SONG IS GOOD)` | 楽曲 | YOUR SONG IS GOOD |
+| `LOVE (おとぎ話)` | 楽曲 | おとぎ話 |
+| `Locomotion (GELLERS)` | 楽曲 | GELLERS |
+| `Love (岡田拓郎)` | 楽曲 | 岡田拓郎 |
+| `M (GELLERS)` | 楽曲 | GELLERS |
+| `M (おとぎ話)` | 楽曲 | おとぎ話 |
+| `MAGIC NUMBER (YOUR SONG IS GOOD)` | 楽曲 | YOUR SONG IS GOOD |
+| `Magic Number (思い出野郎Aチーム)` | 楽曲 | 思い出野郎Aチーム |
+| `My Favorite Things (柴田聡子)` | アルバム | 柴田聡子 |
+| `My Favorite Things (片想い)` | 楽曲 | 片想い |
+| `NIGHT ON THE PLANET (Hi,how are you?)` | 楽曲 | Hi,how are you? |
+| `New Song (平賀さち枝とホームカミングス)` | 楽曲 | 平賀さち枝とホームカミングス |
+| `New Song (王舟)` | 楽曲 | 王舟 |
+| `Night on the Planet (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
+| `Orange (D.A.N.)` | 楽曲 | D.A.N. |
+| `Orange (トクマルシューゴ)` | 楽曲 | トクマルシューゴ |
+| `Out (YOUR SONG IS GOOD)` | 楽曲 | YOUR SONG IS GOOD |
+| `PIKA (SuiseiNoboAz)` | 楽曲 | SuiseiNoboAz |
+| `Passing (柴田聡子)` | 楽曲 | 柴田聡子 |
+| `Rainbow (Alfred Beach Sandal)` | 楽曲 | Alfred Beach Sandal |
+| `Rainbow (mmm)` | 楽曲 | mmm |
+| `Roji (cero)` | 楽曲 | cero |
+| `Roji (王舟)` | 楽曲 | 王舟 |
+| `SUNDAY (シャムキャッツ)` | 楽曲 | シャムキャッツ |
+| `School (DATS)` | アルバム | DATS |
+| `Shadow (DYGL)` | 楽曲 | DYGL |
+| `Shadow (ミツメ)` | 楽曲 | ミツメ |
+| `Shadow (岡田拓郎)` | シングル | 岡田拓郎 |
+| `She's Gone (Negicco)` | 楽曲 | Negicco |
+| `She's Gone (シャムキャッツ)` | 楽曲 | シャムキャッツ |
+| `Stay (STUTS)` | 楽曲 | STUTS |
+| `Stay (岡田拓郎)` | 楽曲 | 岡田拓郎 |
+| `Sunday (Homecomings)` | 楽曲 | Homecomings |
+| `TEMPEST (D.A.N.)` | ミニアルバム | D.A.N. |
+| `TEMPEST (SuiseiNoboAz)` | 楽曲 | SuiseiNoboAz |
+| `TOKYO (DATS)` | 楽曲 | DATS |
+| `Time Machine (D.A.N.)` | 楽曲 | D.A.N. |
+| `Time Machine (DATS)` | 楽曲 | DATS |
+| `Vampire (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `Vampire (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
+| `WAVES (Yogee New Waves)` | アルバム | Yogee New Waves |
+| `Waves (DYGL)` | シングル | DYGL |
+| `Waves (YOUR SONG IS GOOD)` | シングル | YOUR SONG IS GOOD |
+| `YOU (平賀さち枝)` | 楽曲 | 平賀さち枝 |
+| `YOU (来来来チーム)` | EP | 来来来チーム |
+| `blue (mmm)` | 楽曲 | mmm |
+| `chance (吉田ヨウヘイgroup)` | 楽曲 | 吉田ヨウヘイgroup |
+| `cloud nine (cero)` | 楽曲 | cero |
+| `color (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `cosmos (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `heart (SaToA)` | 楽曲 | SaToA |
+| `interlude (NOT WONK)` | 楽曲 | NOT WONK |
+| `new song (おとぎ話)` | 楽曲 | おとぎ話 |
+| `out (ayU tokiO)` | 楽曲 | ayU tokiO |
+| `pika (mmm)` | 楽曲 | mmm |
+| `school (カメラ＝万年筆)` | 楽曲 | カメラ＝万年筆 |
+| `taro (SaToA)` | 楽曲 | SaToA |
+| `taro (タロ)` | EP | タロ |
+| `tokyo (mmm)` | 楽曲 | mmm |
+| `you (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `あまのじゃく (Hi,how are you?)` | シングル | Hi,how are you? |
+| `あまのじゃく (mmm)` | 楽曲 | mmm |
+| `アメリカ (シャムキャッツ)` | 楽曲 | シャムキャッツ |
+| `アメリカ (昆虫キッズ)` | 楽曲 | 昆虫キッズ |
+| `シンデレラ (おとぎ話)` | 楽曲 | おとぎ話 |
+| `シンデレラ (昆虫キッズ)` | 楽曲 | 昆虫キッズ |
+| `ターミナル (cero)` | 楽曲 | cero |
+| `ターミナル (ミツメ)` | 楽曲 | ミツメ |
+| `ノスタルジア (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
+| `ノスタルジア (Negicco)` | 楽曲 | Negicco |
+| `ノスタルジア (壊れかけのテープレコーダーズ)` | 楽曲 | 壊れかけのテープレコーダーズ |
+| `ハレルヤ (ザ・なつやすみバンド)` | 楽曲 | ザ・なつやすみバンド |
+| `ハレルヤ (壊れかけのテープレコーダーズ)` | アルバム | 壊れかけのテープレコーダーズ |
+| `パラシュート (スカート)` | 楽曲 | スカート |
+| `パラシュート (在日ファンク)` | 楽曲 | 在日ファンク |
+| `パレード (LUCKY TAPES)` | 楽曲 | LUCKY TAPES |
+| `パレード (おとぎ話)` | 楽曲 | おとぎ話 |
+| `パレード (平賀さち枝)` | 楽曲 | 平賀さち枝 |
+| `ファンファーレ (Awesome City Club)` | 楽曲 | Awesome City Club |
+| `ファンファーレ (おとぎ話)` | 楽曲 | おとぎ話 |
+| `ファンファーレ (ザ・なつやすみバンド)` | 楽曲 | ザ・なつやすみバンド |
+| `富士山 (あだち麗三郎)` | 楽曲 | あだち麗三郎 |
+| `富士山 (トリプルファイヤー)` | 楽曲 | トリプルファイヤー |
+| `抱きしめたい (トリプルファイヤー)` | 楽曲 | トリプルファイヤー |
+| `抱きしめたい (森は生きている)` | 共同シングル | 森は生きている |
+| `月光密造の夜 (スカート)` | 楽曲 | スカート |
+| `無題 (mmm)` | 楽曲 | mmm |
+| `無題 (壊れかけのテープレコーダーズ)` | 楽曲 | 壊れかけのテープレコーダーズ |
+| `煙突 (VIDEOTAPEMUSIC)` | 楽曲 | VIDEOTAPEMUSIC |
+| `煙突 (ミツメ)` | 楽曲 | ミツメ |
+| `虹 (Negicco)` | 楽曲 | Negicco |
+| `虹 (SaToA)` | 楽曲 | SaToA |
+| `虹 (平賀さち枝)` | 楽曲 | 平賀さち枝 |
+| `蜃気楼 (ザ・なつやすみバンドとミツメ)` | 楽曲 | ザ・なつやすみバンドとミツメ |
+| `蜃気楼 (吉田ヨウヘイgroup)` | 楽曲 | 吉田ヨウヘイgroup |
+| `OUT (アルバム)` | アルバム | YOUR SONG IS GOOD |
+| `Dead Montano` | 楽曲 | Alfred Beach Sandal |
+| `Dead Montano (アルバム)` | アルバム | Alfred Beach Sandal |
+| `Catch The One` | 楽曲 | Awesome City Club |
+| `Catch The One (アルバム)` | アルバム | Awesome City Club |
+| `Poly Life Multi Soul` | 楽曲 | cero |
+| `POLY LIFE MULTI SOUL (アルバム)` | アルバム | cero |
+| `DYSTOPIA ROMANCE 2021` | 楽曲 | Have a Nice Day! |
+| `DYSTOPIA ROMANCE 2021 (アルバム)` | アルバム | Have a Nice Day! |
+| `Dystopia Romance 4.0` | 楽曲 | Have a Nice Day! |
+| `DYSTOPIA ROMANCE 4.0 (アルバム)` | アルバム | Have a Nice Day! |
+| `Rhapsodies 2020` | 楽曲 | Have a Nice Day! |
+| `Rhapsodies 2020 (アルバム)` | アルバム | Have a Nice Day! |
+| `Whale Living` | 楽曲 | Homecomings |
+| `WHALE LIVING (アルバム)` | アルバム | Homecomings |
+| `うすらい` | 楽曲 | ラッキーオールドサン |
+| `うすらい (アルバム)` | アルバム | ラッキーオールドサン |
+| `Chasing Giants` | 楽曲 | mmm |
+| `CHASING GIANTS (アルバム)` | アルバム | mmm |
+| `Picture` | 楽曲 | 王舟 |
+| `PICTURE (アルバム)` | アルバム | 王舟 |
+| `夜のすべて` | 楽曲 | 思い出野郎Aチーム |
+| `夜のすべて (アルバム)` | アルバム | 思い出野郎Aチーム |
+| `leonids` | 楽曲 | oono yuuki |
+| `LEONIDS (アルバム)` | アルバム | oono yuuki |
+| `stars in video game` | 楽曲 | oono yuuki |
+| `stars in video game (アルバム)` | アルバム | oono yuuki |
+| `HOKORI (アルバム)` | アルバム | おとぎ話 |
+| `理由なき反抗` | 楽曲 | おとぎ話 |
+| `理由なき反抗 (アルバム)` | アルバム | おとぎ話 |
+| `ドアたち` | 楽曲 | オワリカラ |
+| `ドアたち (アルバム)` | アルバム | オワリカラ |
+| `Eutopia` | 楽曲 | STUTS |
+| `Eutopia (アルバム)` | アルバム | STUTS |
+| `ubik` | 楽曲 | SuiseiNoboAz |
+| `ubik (アルバム)` | アルバム | SuiseiNoboAz |
+| `エキサイティングフラッシュ` | 楽曲 | トリプルファイヤー |
+| `エキサイティングフラッシュ (アルバム)` | アルバム | トリプルファイヤー |
+| `スキルアップ` | 楽曲 | トリプルファイヤー |
+| `スキルアップ (アルバム)` | アルバム | トリプルファイヤー |
+| `Hyper Nu Age Tekno!` | 楽曲 | TARO NOHARA |
+| `Hyper Nu Age Tekno! (アルバム)` | アルバム | TARO NOHARA |
+| `blueharlem` | 楽曲 | Yogee New Waves |
+| `BLUEHARLEM (アルバム)` | アルバム | Yogee New Waves |
+| `windorgan` | 楽曲 | Yogee New Waves |
+| `WINDORGAN (アルバム)` | アルバム | Yogee New Waves |
+| `AMAZON` | アーティスト | AMAZON |
+| `Amazon (DATS)` | 楽曲 | DATS |
+| `TOKYO NEW WAVE 2010` | イベント／企画群 | TOKYO NEW WAVE 2010 |
+| `TOKYO NEW WAVE 2010 (コンピレーション)` | コンピレーション | TOKYO NEW WAVE 2010 |
+| `SCUM PARK` | イベント | Have a Nice Day! |
+| `scum park (Have a Nice Day!)` | 楽曲 | Have a Nice Day! |
 
 新たに同名ページを作成した場合は、この表へページ名、種別、対象アーティストを同時に追加する。楽曲は無修飾のページ名、作品は`(アルバム)`、`(EP)`、`(シングル)`などの種別を補う。
 
@@ -550,14 +775,16 @@
 
 - `Homecomings`
 - `SETTLE DOWN`
-- `DANCING IN THE MOONLIGHT`
+- `Dancing in the moonlight (DATS)`
+- `DANCING IN THE MOONLIGHT (Homecomings)`
 - `GREAT ESCAPE`
 - `MALL`
 - `WINTER BARGAIN`
 - `SOMEWHERE`
 - `LEMON SOUNDS`
 - `PAPER TOWN`
-- `GHOST WORLD`
+- `GHOST WORLD (Hi,how are you?)`
+- `GHOST WORLD (Homecomings)`
 - `THEME FROM SALE OF BROKEN DREAMS`
 - `ALPHABET FLOATING IN THE BED`
 - `HURTS`
@@ -625,7 +852,8 @@
 - `夏風邪`
 - `スピット・オン・ア・ストレンジャー`
 - `おやすみ`
-- `New Song`
+- `New Song (王舟)`
+- `new song (おとぎ話)`
 - `Pavement`
 - `白い光の朝に (シングル)`
 - `白い光の朝に (7インチ)`
@@ -633,7 +861,7 @@
 - `かがやき / New Song (シングル)`
 
 - `uri gagarn`
-- `Niwatori`
+- `Niwatori (uri gagarn)`
 - `Korobbokuru`
 - `Octuplets`
 - `The Count`
@@ -643,14 +871,19 @@
 - `Tower`
 - `Detroit`
 - `3minute Sweety`
-- `Intro`
-- `Fly`
+- `Intro (ミツメ)`
+- `Intro (uri gagarn)`
+- `FLY (昆虫キッズ)`
+- `Fly (uri gagarn)`
 - `Manner`
 - `Doom`
 - `Closet`
 - `Fear of Sale`
 - `Clearance`
-- `Gold`
+- `Gold (DATS)`
+- `GOLD (Awesome City Club)`
+- `Gold (HAPPY)`
+- `Gold (uri gagarn)`
 - `Seesaw`
 - `Few`
 - `IJDB`
@@ -687,7 +920,9 @@
 - `あひる`
 - `晴耕雨読`
 - `一人暮らし`
-- `out`
+- `OUT (アルバム)`
+- `out (ayU tokiO)`
+- `Out (YOUR SONG IS GOOD)`
 - `BIG ROMANTIC`
 - `AWDR/LR2`
 
@@ -793,7 +1028,6 @@
 - `ごはんのテーマ`
 - `あいらぶゆー`
 - `パーク`
-- `あそぼう`
 - `結婚しようぜ`
 - `ライブ`
 - `小池隼人`
@@ -825,9 +1059,11 @@
 
 - `Yogee New Waves`
 - `PARAISO`
-- `WAVES`
-- `BLUEHARLEM`
-- `WINDORGAN`
+- `Waves (DYGL)`
+- `WAVES (Yogee New Waves)`
+- `Waves (YOUR SONG IS GOOD)`
+- `BLUEHARLEM (アルバム)`
+- `WINDORGAN (アルバム)`
 - `CLIMAX NIGHT`
 - `Hello Ethiopia`
 - `Like Sixteen Candles`
@@ -866,7 +1102,8 @@
 - `towers`
 - `hotel`
 - `Disco`
-- `煙突`
+- `煙突 (ミツメ)`
+- `煙突 (VIDEOTAPEMUSIC)`
 - `20`
 - `コース`
 - `停滞夜`
@@ -899,9 +1136,9 @@
 - `なめらかな日々`
 - `クロール`
 - `タイム`
-- `ターミナル`
+- `ターミナル (cero)`
+- `ターミナル (ミツメ)`
 - `モーメント`
-- `Intro`
 - `フィクション`
 - `変身`
 - `ダンス`
@@ -911,26 +1148,27 @@
 - `VIDEO`
 - `リピート`
 - `コンタクト`
-- `Interlude`
 - `トニック・ラブ`
 - `Basic (feat.STUTS)`
 - `トヤマタクロウ`
 - `YosukeTsuchida`
 - `仲原達彦`
-- `Shadow`
+- `Shadow (DYGL)`
+- `Shadow (岡田拓郎)`
+- `Shadow (ミツメ)`
 - `恋はかけあし`
 - `田中章義`
 - `山崎翼`
 - `うつろ`
 - `めまい`
 - `ブルーハワイ`
-- `エスパー`
 - `tofubeats`
 - `メビウス`
 - `メビウス (ミツメ)`
 - `メビウス (Have a Nice Day!)`
 - `チョコレート`
-- `蜃気楼`
+- `蜃気楼 (ザ・なつやすみバンドとミツメ)`
+- `蜃気楼 (吉田ヨウヘイgroup)`
 - `爆弾こわい`
 - `連絡`
 - `笑うな`
@@ -995,10 +1233,11 @@
 - `CULTURE CLUB`
 - `ISLAY`
 - `眺め`
-- `REALIZE (おとぎ話のアルバム)`
+- `REALIZE (アルバム)`
 - `BESIDE`
 - `US`
-- `HELL`
+- `HELL (おとぎ話)`
+- `HELL (SuiseiNoboAz)`
 - `OTOGIVANASHI Tour 2026`
 - `SLOW DAYS`
 - `住所不定無職`
@@ -1007,11 +1246,12 @@
 - `青春GALAXY ep.`
 - `KIDS / クラッシュ`
 - `THANK YOU / This is just a Healing Song`
-- `COSMOS`
+- `cosmos (Awesome City Club)`
+- `COSMOS (おとぎ話)`
 - `JEALOUS LOVE`
 - `セレナーデ`
 - `めぐり逢えたら`
-- `REALIZE (おとぎ話のシングル)`
+- `REALIZE (シングル)`
 - `HELP / 綺麗（インスト）`
 - `10 YEARS CARAT`
 - `Earthbound Vol.1`
@@ -1024,7 +1264,6 @@
 - `少年`
 - `少年 (Hi,how are you?)`
 - `少年 (おとぎ話)`
-- `COSMOS`
 - `きゅーと研究会`
 - `WHITE SONG`
 - `こどものブギー`
@@ -1035,9 +1274,6 @@
 - `STAR SHIP`
 - `ANIMAL`
 - `weekend`
-- `セレナーデ`
-- `JEALOUS LOVE`
-- `めぐり逢えたら`
 - `TEENAGE KIXX`
 - `KIDS`
 - `NEW MOON`
@@ -1176,13 +1412,14 @@
 - `さっちゃん`
 - `23歳`
 - `ギフト／いつもふたりで`
-- `カントリーロード／ヴィレッジ・ファーマシー`
 - `まっしろな気持ちで会いに行くだけ`
 - `恋は朝に`
 - `風のつよい日`
 - `阿佐ヶ谷の部屋`
 - `きょうの出来事`
-- `YOU`
+- `you (Awesome City Club)`
+- `YOU (来来来チーム)`
+- `YOU (平賀さち枝)`
 - `私生活`
 - `希望にあふれた雨雲でいっぱい`
 - `おだいじに`
@@ -1191,7 +1428,6 @@
 - `眠ったり起きたり`
 - `高円寺にて`
 - `今は帰らない`
-- `江の島`
 - `目黒川`
 - `春が来そうでさびしいだけ`
 - `春の嵐`
@@ -1202,7 +1438,6 @@
 - `あけましておめでとう`
 - `春一番の風が吹くってよ`
 - `雨の日`
-- `青い車`
 - `Lovin'you`
 - `夏の朝にはアセロラジュースを`
 - `シャンソンシゲル`
@@ -1220,7 +1455,10 @@
 - `NEWHERE MUSIC`
 - `Temporal Drift`
 - `硝子瓶のアイロニー`
-- `ノスタルジア`
+- `ノスタルジア (Have a Nice Day!)`
+- `ノスタルジア (壊れかけのテープレコーダーズ)`
+- `ノスタルジア (Negicco)`
+- `ノスタルジア (岡田拓郎)`
 - `ノスタルジア (アルバム)`
 - `The Beach EP`
 - `Morning Sun`
@@ -1229,7 +1467,8 @@
 - `Konoma`
 - `Before`
 - `Before (アルバム)`
-- `Passing`
+- `Passing (柴田聡子)`
+- `Passing (岡田拓郎)`
 - `Passing (アルバム)`
 - `Like A Water, Like A Song`
 - `Like A Water, Like A Song (アルバム)`
@@ -1249,12 +1488,14 @@
 - `When`
 - `Ozu`
 - `Evening Song`
-- `Birds`
+- `BIRDS (昆虫キッズ)`
+- `Birds (岡田拓郎)`
 - `Nights`
 - `Lost`
 - `No Way`
 - `Shades`
-- `Stay`
+- `Stay (岡田拓郎)`
+- `Stay (STUTS)`
 - `New Morning`
 - `谷口雄`
 - `増村和彦`
@@ -1292,26 +1533,24 @@
 - `Mahidere Birhan`
 - `Sunrise`
 - `Nefertite`
-- `Galaxy`
+- `Galaxy (岡田拓郎)`
+- `GALAXY (おとぎ話)`
 - `Portrait of Yanagi`
-- `Love`
+- `Love (岡田拓郎)`
+- `LOVE (おとぎ話)`
 - `November Owens Valley`
 - `優河`
 - `South Penguin`
 - `alaska`
 - `柴田聡子inFIRE`
-- `優河`
 - `COTTON CLUB`
 - `都市計画`
 - `duenn`
 - `熱のあとに Original Soundtrack`
-- `New Morning`
 - `To Waters of Lethe`
 - `香田悠真`
 - `Morning Sun (シングル)`
 - `Rails`
-- `Reflections / Entering #2`
-- `Mahidere Birhan`
 - `テルーの唄`
 
 - `ラッキーオールドサン`
@@ -1360,7 +1599,7 @@
 - `夜久一`
 - `のろしレコード (アルバム)`
 - `たむけ`
-- `平成 (折坂悠太のアルバム)`
+- `平成 (アルバム)`
 - `CDショップ大賞`
 - `心理`
 - `呪文`
@@ -1376,7 +1615,7 @@
 - `抱擁`
 - `朝顔 (シングル)`
 - `トーチ`
-- `春 (折坂悠太のシングル)`
+- `春 (シングル)`
 - `ウイスキーが、お好きでしょ`
 - `あけぼの（2023）`
 - `人人`
@@ -1425,7 +1664,7 @@
 - `ハチス`
 - `櫂`
 - `芍薬`
-- `朝顔 (折坂悠太の楽曲)`
+- `朝顔 (折坂悠太)`
 - `塩田正幸`
 - `鈴木聖`
 - `Pennacky`
@@ -1457,7 +1696,6 @@
 - `HOT! HOT! HOT! HOT! HOT! HOT!`
 - `THE ACTION`
 - `B.A.N.D.`
-- `OUT`
 - `Extended`
 - `Sessions`
 - `BEST`
@@ -1473,7 +1711,6 @@
 - `SUPER SOUL MEETIN’ / SWEET SPOT`
 - `あいつによろしく`
 - `Re-search / Dripping`
-- `Waves`
 - `Double Sider`
 - `Double Sider (シングル)`
 - `On`
@@ -1493,7 +1730,8 @@
 - `関山雄太`
 - `Tired of Dreams`
 - `Summer Camp`
-- `Forever`
+- `FOREVER (Enjoy Music Club)`
+- `Forever (Ykiki Beat)`
 - `The Drums`
 - `SuperDeluxe`
 - `YUNG COOL JAPAN`
@@ -1515,7 +1753,6 @@
 - `Take It Away`
 - `Thousand Miles`
 - `Boys On TV`
-- `Don’t Know Where It Is`
 - `Feel the Way`
 - `All I Want`
 - `Happy Life`
@@ -1599,7 +1836,6 @@
 - `Slumber Party Girl's Diary`
 - `世界各国の夜`
 - `世界各国の夜 (アルバム)`
-- `ON THE AIR`
 - `ON THE AIR (アルバム)`
 - `Souvenir`
 - `The Secret Life Of VIDEOTAPEMUSIC`
@@ -1637,7 +1873,6 @@
 - `Her Favorite Song`
 - `Her Favorite Moments feat. NOPPAL`
 - `Fiction Romance`
-- `煙突`
 - `教えて`
 - `南国電影 feat. 横山剣`
 - `Stork feat. 折坂悠太`
@@ -1713,14 +1948,15 @@
 - `トら三`
 - `夕方のおすすめ`
 - `Snow cake`
-- `あまのじゃく`
+- `あまのじゃく (Hi,how are you?)`
+- `あまのじゃく (mmm)`
 - `今夜、地球の音楽では～ローズレコーズ・コンピレーション～`
 - `While We’re Dead.: The First Year`
 
 - `Music Related`
 - `Night Piece`
 - `L.S.T.`
-- `EXIT (トクマルシューゴのアルバム)`
+- `EXIT`
 - `Port Entropy`
 - `所沢航空記念公園`
 - `TONOFON FESTIVAL`
@@ -1756,7 +1992,6 @@
 - `魔法の絨毯`
 - `ラムヒー`
 - `Sleigh Ride`
-- `Decorate`
 - `Hikageno / Vektor feat. Maywadenki`
 - `Mazume/Hora`
 - `Rum Hee / Katachi`
@@ -1784,11 +2019,13 @@
 - `9 teeth picabia`
 - `Buscape`
 - `Colorado`
-- `M`
-- `Locomotion`
+- `M (GELLERS)`
+- `M (おとぎ話)`
+- `Locomotion (GELLERS)`
+- `LOCOMOTION (YOUR SONG IS GOOD)`
 - `Pink Hawaiian Moon`
 - `Sugar`
-- `Niwatori (GELLERSの楽曲)`
+- `Niwatori (GELLERS)`
 - `Guatemala`
 - `Guatemala (シングル)`
 - `咲きっぽ`
@@ -1811,7 +2048,6 @@
 - `MC CLUB`
 - `EMCのラップ道`
 - `Vibes EP`
-- `FOREVER`
 - `クリスマスをしようよ`
 - `Summer Magic EP`
 - `そんな夜`
@@ -1868,7 +2104,6 @@
 - `uminecosounds (アルバム)`
 - `masala`
 - `味噌`
-- `苔のように/平常心`
 - `春はまだかい`
 - `春はまだかい (シングル)`
 - `苔のように / 平常心`
@@ -1882,7 +2117,6 @@
 - `東京インディー`
 - `東日本大震災と東京インディー`
 - `田我流`
-- `新型コロナウイルス感染症と東京インディー`
 - `DIY`
 - `ZINE`
 
@@ -1913,7 +2147,8 @@
 - `豊田道倫`
 - `遊佐春菜`
 - `踊り場から、ずっと / 羽があれば`
-- `ハレルヤ`
+- `ハレルヤ (壊れかけのテープレコーダーズ)`
+- `ハレルヤ (ザ・なつやすみバンド)`
 
 - `ARATASI-YOAKE`
 - `ASO ROCK FESTIVAL`
@@ -1950,7 +2185,8 @@
 - `MISO`
 - `MISO / REMEMBER`
 - `Happy 1982`
-- `PIKA`
+- `pika (mmm)`
+- `PIKA (SuiseiNoboAz)`
 - `REMEMBER`
 - `SEBASTIAN X`
 - `SuiseiNoboAz`
@@ -2012,7 +2248,8 @@
 - `MECHANICAL HEART`
 - `METALLIC DREAM`
 - `rising sun`
-- `無題`
+- `無題 (壊れかけのテープレコーダーズ)`
+- `無題 (mmm)`
 - `イノセンス・ロスト`
 - `boys & girls`
 - `stand by me`
@@ -2040,7 +2277,6 @@
 - `三木肇`
 - `森千咲`
 - `船木和倖`
-- `ハヤシライスレコード`
 - `GOK SOUND`
 - `TANGOK STUDIO`
 - `PEACE MUSIC`
@@ -2061,7 +2297,6 @@
 - `H Mountains`
 - `LIKE A FOOL RECORDS`
 - `TAKE A SHOWER RECORDS`
-- `YOU`
 - `muchujin`
 - `らむたら`
 - `カーネーション`
@@ -2132,7 +2367,6 @@
 - `1DK`
 - `Do you know what I mean?`
 - `Music, you all`
-- `chance`
 - `piece 1`
 - `piece 2`
 - `アワーミュージック`
@@ -2183,16 +2417,15 @@
 - `久山直道`
 - `原宿アストロホール`
 - `原宿ストロボカフェ`
-- `増村和彦`
 - `広島CLUB QUATTRO`
-- `抱きしめたい`
+- `抱きしめたい (森は生きている)`
+- `抱きしめたい (トリプルファイヤー)`
 - `日々の泡沫`
 - `森は生きている (アルバム)`
 - `森雅之`
 - `煙夜の夢`
 - `竹川悟史`
 - `笹倉慎介`
-- `谷口雄`
 - `昼下がりの夢`
 - `雨上がりの通り`
 - `回想電車`
@@ -2209,7 +2442,6 @@
 - `気まぐれな朝`
 - `青磁色の空`
 - `グッド・ナイト (アルバム)`
-- `ONIONSKIN`
 
 - `#フィルAPIスパイラル`
 - `0.5`
@@ -2223,9 +2455,7 @@
 - `2011、冬のデモ`
 - `2011、夏のデモ`
 - `2019年のサヨナラ（リリーへ）`
-- `21st CENTURY SOUNDTRACK`
 - `21世紀の日照りの都に雨が降る`
-- `22`
 - `2兆円`
 - `4 Song Warning`
 - `4way split`
@@ -2236,7 +2466,6 @@
 - `909 STATE e.p.`
 - `A Daze In A Haze`
 - `A GOOD TIME`
-- `A Long Day`
 - `A Paper Dream`
 - `A Pervasive Awareness`
 - `A.Y.A TOUR 2023 SECOND`
@@ -2252,10 +2481,10 @@
 - `すてねこ`
 - `おくまんこうねん`
 - `落ち着かないのさ`
-- `GET BACK`
 - `忘れていたのさ`
 - `チャイナは桃色`
-- `アメリカ`
+- `アメリカ (昆虫キッズ)`
+- `アメリカ (シャムキャッツ)`
 - `僕の都合`
 - `へびな午後`
 - `くらげとかもめ`
@@ -2286,7 +2515,8 @@
 - `31 Blues`
 - `逃亡前夜`
 - `もういいよ`
-- `She's Gone`
+- `She's Gone (Negicco)`
+- `She's Gone (シャムキャッツ)`
 - `Stuffed Baby`
 - `BIG CAR`
 - `俺がヒーローに今からなるさ`
@@ -2301,21 +2531,17 @@
 - `FENCE`
 - `FOO`
 - `TSUBAME NOTE`
-- `SUNDAY`
+- `SUNDAY (シャムキャッツ)`
 - `LAY DOWN`
 - `PEARL MAN`
 - `SWEET DREAMS`
 - `MALUS`
 - `ANIME`
-- `ANOTHER NEW YEAR`
 - `ANTHROPOCENE`
 - `ARABAKI ROCK FEST.`
 - `ASAYAKE`
 - `ASTRA / クレイマー、クレイマー`
-- `AWDR/LR2`
 - `Acervation`
-- `Actor`
-- `Aechmea`
 - `Afterglows`
 - `Alec`
 - `Alfred Beach Sandal`
@@ -2323,7 +2549,6 @@
 - `All Tomorrows`
 - `Alpaca Sports`
 - `Always On My Mind`
-- `Ancient Moods Mahollova Mind`
 - `And Summer Club`
 - `Anthem (Fumiya Tanaka Remix)`
 - `Around Hiroshima & Shibuya + 1`
@@ -2356,7 +2581,6 @@
 - `BEST HITS`
 - `BGM`
 - `BIOMAN`
-- `BITTER! (アルバム)`
 - `BITTER! (シングル)`
 - `BLUE DIVER`
 - `BLUE DIVER e.p.`
@@ -2365,38 +2589,30 @@
 - `Miss Heart`
 - `WIDE`
 - `BLUE GHOST remind`
-- `BLUE feat. kojikoji`
-- `BLUEHARLEM`
 - `BLUEHARLEM (LP)`
 - `BOY`
 - `Babi`
 - `Baby EP`
 - `Bad Kicks / Hard to Love`
 - `Banger`
-- `Basic (feat. STUTS)`
-- `Bayon Production`
 - `Bend / Elephant`
 - `Best Space. EP`
 - `Big fish`
-- `Bigfish Sounds`
 - `Black Lips`
-- `Blend`
 - `Block Party`
 - `Block Party at shimokitazawaTHREE`
 - `Bob`
 - `Booked!`
-- `Bout Foreverness`
 - `Bradbury e.p.`
 - `Bunkamuraオーチャードホール`
-- `CALL`
-- `CAN YOU FEEL IT`
+- `Call (トクマルシューゴ)`
+- `CALL (スカート)`
 - `CAR10`
 - `CAR10 (アルバム)`
 - `CAR10 x THE GUAYS room share ep`
 - `CELINE / CARVEN`
 - `CHILDISH TONES`
 - `CHILDISH TONES / LEARNERS`
-- `CLIMAX NIGHT`
 - `CLIMAX NIGHT e.p.`
 - `COLOR LIFE`
 - `COMPLEX`
@@ -2404,24 +2620,17 @@
 - `COUNT / ELATION`
 - `CUL-DE-SUX`
 - `CYM`
-- `Cakes`
 - `Candy`
 - `Catch The One`
-- `Chance`
-- `Chance / Replica`
-- `Changed`
 - `Cheers to 10!!`
 - `Chew`
 - `Children`
 - `Christmas EP`
-- `Cigarette & Alcohol`
 - `Climb The Mind × uri gagarn`
 - `Colourful Records`
 - `Congratulations on your 60th Birthday Dear skmts`
 - `Crawl`
 - `Cut the Collar`
-- `D.A.N.`
-- `D.A.N. (アルバム)`
 - `DECKREC`
 - `DEMO SINGLE SERIES`
 - `DEMO SINGLE SERIES 1`
@@ -2436,14 +2645,12 @@
 - `Dig Power`
 - `Don't Know Where It Is`
 - `Don’t Think, Feel`
-- `Down the Valley`
 - `Drag`
 - `Dreamin' Night 2`
 - `EASY`
 - `EASY 2`
 - `EASY TOUR`
 - `EP #1`
-- `EP (D.A.N.)`
 - `EVIL LINE RECORDS`
 - `EX THEATER ROPPONGI`
 - `EXTRA`
@@ -2460,7 +2667,6 @@
 - `FUJI ROCK FESTIVAL`
 - `FUJI ROCK FESTIVAL '15`
 - `Face`
-- `Fallen Angle`
 - `Fantasic Show / Climax Night`
 - `Fastcut Records`
 - `möscow çlub`
@@ -2512,11 +2718,8 @@
 - `GREENISH BLUE, BLUISH GREEN`
 - `GT / ジャパニーズ・ナイト`
 - `GUM`
-- `Get Back`
 - `Get Set`
-- `Ghosts`
 - `Gofishトリオと柴田聡子`
-- `Grape`
 - `Groove Comedy`
 - `Grow apart`
 - `Grower`
@@ -2530,15 +2733,12 @@
 - `HOGO地球のだらり`
 - `HOLIDAY feat. 塩塚モエカ`
 - `HOUSE MUSICS`
-- `HURTS`
 - `Hard Enough`
 - `HeadacheSounds SAMPLER CD volume FIVE`
 - `Helsinki Lambda Club`
 - `Hey Hey My My`
 - `Hi,how are you?`
-- `High Planet Cruise`
 - `Homecoming with me?`
-- `Homecomings`
 - `Honeymoon`
 - `Hostess`
 - `Hotel Mexico`
@@ -2547,7 +2747,6 @@
 - `I Want You Back`
 - `I Want You Back EP`
 - `I Wish I Could Feel`
-- `IN RAINBOW TOKYO`
 - `IN THE CUTUP STUDIO AND MORE`
 - `INNN HAWAII`
 - `IRORI Records`
@@ -2565,23 +2764,19 @@
 - `Kazuro Matsubara`
 - `Kazuya Torato`
 - `Keishi Tanaka`
-- `KiliKiliVilla`
 - `LEARNERS`
 - `LEARNERS (アルバム)`
 - `LEARNERS / The Swing Kids`
 - `LEARNERS HIGH`
-- `LEONIDS`
+- `LEONIDS (アルバム)`
 - `LIN`
 - `LIQUID LOFT`
-- `LIQUIDROOM`
 - `LIV TOWER`
 - `LIVE ARCHIVE : STRAND`
 - `LIVE IN (personal) SPACE`
 - `LOSTAGE / uri gagarn`
-- `LUCKY TAPES`
 - `LUVRAW`
 - `Lamp`
-- `Laughing Nerds And A Wallflower`
 - `Lemon House Inc.`
 - `Less+ Project.`
 - `Lesson`
@@ -2591,11 +2786,9 @@
 - `Live on Fire`
 - `MAGNIPH`
 - `MARK`
-- `MC.sirafu`
 - `MIRABELLE`
 - `MODELS`
 - `MODELS / LAY DOWN`
-- `MOON`
 - `MORE LEARNERS`
 - `MULE RECORDS`
 - `MUSIC TODAY REPLAY - LIVE`
@@ -2608,18 +2801,16 @@
 - `Mars`
 - `Mattia Coletti`
 - `Meeting Place`
-- `Mellow Fellow`
 - `Microsound`
 - `Miila and the Geeks`
 - `Mikiki`
 - `Miracle`
 - `Moebius`
 - `Monchhichi Birthday Party`
-- `Moon Shaped`
 - `Mostrotter on july 22`
 - `Moving Days`
-- `My Best! Records`
-- `My Favorite Things`
+- `My Favorite Things (柴田聡子)`
+- `My Favorite Things (片想い)`
 - `My Lost City`
 - `Möstrotter on july 10`
 - `NEO PARK`
@@ -2650,12 +2841,10 @@
 - `NEWWW vol.18`
 - `NO MOON`
 - `NO MOON REMIXES`
-- `NOT WONK`
 - `NRG`
 - `New Neighbors`
 - `Night Bazaar`
 - `Niw! Records`
-- `No Moon`
 - `No Moon (Cornelius Remix)`
 - `No Steps (jam 2023)`
 - `Nohtenkigengo`
@@ -2665,7 +2854,6 @@
 - `OPTIMO`
 - `OTOTOY`
 - `Obscure Ride`
-- `Of Reality`
 - `Of Reality Another Version (feat. Keisaku Nakamura)`
 - `On Your Mark`
 - `One Day Calypso`
@@ -2674,15 +2862,13 @@
 - `Overthinker (Stones Taro Remix)`
 - `P-VINE`
 - `P-VINE RECORDS`
-- `PARAISO`
 - `PARAISO 10th Anniversary Remastered Edition`
 - `PARAISO 12inch Vinyl`
 - `PARAISO 12inch Vinyl (10th Anniversary Remastered Edition)`
 - `PASSiON RECORDS`
 - `PHANTASIA`
-- `PICTURE`
-- `POLY LIFE MULTI SOUL`
-- `POOL`
+- `PICTURE (アルバム)`
+- `POLY LIFE MULTI SOUL (アルバム)`
 - `PORIN`
 - `PPU e.p.`
 - `PSYKICK UNDERAGE`
@@ -2690,13 +2876,11 @@
 - `Parade`
 - `Party Kills Me`
 - `Daily Disco`
-- `Passing`
 - `Passing (PAS TASTA Remix)`
 - `Passing / Passing (PAS TASTA Remix)`
 - `Pattheskin`
 - `Peace and Magic`
 - `Penfield`
-- `Pineal Wave`
 - `Pulchra Ondo`
 - `QUIERO V.I.P.`
 - `RADIO VIETNAM e.p.`
@@ -2706,7 +2890,6 @@
 - `RUSH TO THE FUNSPOT`
 - `RUSH TO THE FUNSPOT (アルバム)`
 - `Reebok / Reebok (tofubeats remix)`
-- `Replica`
 - `Ric`
 - `Ride on Wave`
 - `Ringo No Shitsukan`
@@ -2720,7 +2903,6 @@
 - `SECOND ROYAL RECORDS`
 - `SEVENTEEN AGAiN`
 - `SHINYA KAWATA`
-- `SISSOU`
 - `SONGS`
 - `SPACE SHOWER MUSIC`
 - `SPEEDSTAR RECORDS`
@@ -2745,31 +2927,22 @@
 - `Santa is Happy !`
 - `Sauna Cool`
 - `Say Goodbye to Memory Den`
-- `Shadow`
-- `Shadow Boxer`
 - `Share the Light`
 - `Shibuya O-nest`
 - `Shimokitazawa Indie Fanclub`
 - `Shimokitazawa Indie Fanclub 2011`
 - `Shimokitazawa Indie Fanclub 2013`
-- `Shimokitazawa Indie Fanclub 2015`
 - `Shimokitazawa SOUND CRUISING 2016`
 - `Shout! Shout! (Knock Yourself Out)`
 - `Side Step`
 - `Sink`
 - `Slow Beach`
-- `Some of You`
 - `Somehow, Somewhere`
-- `Sonatine`
-- `Songbirds`
 - `Songs of Innocence & Experience`
 - `Special Today`
 - `Split EP`
-- `Station M.C.Ç.B.`
 - `Station M.C.Ç.B. Release Party`
 - `Suchmos`
-- `Summer of Love`
-- `Sundowner`
 - `Sunset Rollercoaster`
 - `Surfin' (Longboard ver.)`
 - `Swim`
@@ -2778,7 +2951,6 @@
 - `TAKAMASA NAGAI`
 - `TAKE CARE`
 - `TEENAGE KICKS`
-- `TEMPEST`
 - `TEMPESTAS`
 - `TETRA RECORDS`
 - `THE CHOICE OF NEW GENERATION`
@@ -2799,21 +2971,15 @@
 - `Thailand`
 - `Thailand & Agree`
 - `The Encounters (Silent Poets Remix)`
-- `The Encounters feat. Takumi (MIRRROR), tamanaramen`
 - `The Flaming Lips`
-- `The Remixes 2016-2020`
-- `The SHOW`
 - `The Swing Kids`
 - `Thirst`
-- `This Ordinary`
 - `Timed`
 - `Timeless`
 - `To The Next`
 - `Tonofon Festival 2011`
-- `Touch!`
 - `Town Dune`
 - `Traffic`
-- `Trouble`
 - `Twinkle Winter Day`
 - `UMINOTE LAST ONEMAN LIVE&DOCUMENT`
 - `UMINOTE TO BE COMPLETED`
@@ -2821,9 +2987,8 @@
 - `USEN STUDIO COAST`
 - `Under My Skin`
 - `Unknown Moments`
-- `VIDEOTAPEMUSIC`
-- `VYBE MUSIC`
-- `Vampire`
+- `Vampire (Awesome City Club)`
+- `Vampire (Have a Nice Day!)`
 - `Vampire Weekend`
 - `Dirty Projectors`
 - `Deerhoof`
@@ -2835,12 +3000,10 @@
 - `Villa Tereze`
 - `Virgin Graffiti`
 - `Virtual Gravity`
-- `WAVES`
 - `WEEKEND SOUL BAND`
-- `WHALE LIVING`
+- `WHALE LIVING (アルバム)`
 - `WHERE, WHO, WHAT IS PETROLZ?`
 - `WILD&CRAZY大全`
-- `WINDORGAN`
 - `WORLD RECORD`
 - `WOWWOW`
 - `WWMM`
@@ -2872,7 +3035,6 @@
 - `第6回 月光密造の夜`
 - `真説・月光密造の夜`
 - `第7回 月光密造の夜`
-- `TOKYO NEW WAVE 2010`
 - `TOKYO NEW WAVE 2010 presents GO BACK TO SHINJUKU`
 - `TOKYO NEW WAVE 2010 vol.1`
 - `TOKYO NEW WAVE 2010 vol.2`
@@ -2882,17 +3044,12 @@
 - `Wang`
 - `Ward／虹`
 - `Waste of Time / Sightless`
-- `Water The Flowers`
-- `Waves`
 - `We were dinosaur in 2013`
-- `Where, Who, What is PETROLZ?`
 - `White Lily Light`
 - `Who's in the House?`
-- `Y.I.M.`
 - `YASHINOKI HOUSE`
 - `YAYA子`
 - `Yellow Magus`
-- `Yogee New Waves`
 - `You'll Never Get To Heaven`
 - `Your Favorite Things`
 - `Your Favorite Things (アルバム)`
@@ -2904,27 +3061,22 @@
 - `bikinikill e.p.`
 - `ceremony`
 - `cero`
-- `color`
-- `cosmos`
+- `color (Awesome City Club)`
+- `Color (HAPPY)`
 - `coup d'État`
 - `cutting edge`
 - `daisy miller e.p.`
 - `decade`
-- `dimen`
 - `disk union`
 - `don’t hurt pride / Muzhhik`
-- `dressing`
 - `e o`
 - `eastern youth`
 - `ep2`
 - `every breath`
-- `eye`
 - `fam fam`
-- `felicity`
-- `fly me to the mars!!!`
+- `fly me to the mars (シングル)`
 - `grandmother's milk`
 - `group_inou`
-- `i care`
 - `issy`
 - `jonathan hinton`
 - `journey`
@@ -2933,7 +3085,6 @@
 - `knit`
 - `max`
 - `mitsume (アルバム)`
-- `mitsume Live "Recording"`
 - `mitsume archives 01`
 - `mitsume archives 02`
 - `mmm`
@@ -2961,17 +3112,13 @@
 - `the place where nothing’s ever born (YODATARO Remix)`
 - `thinking of you e.p.`
 - `to the MOON e.p.`
-- `to the moon`
 - `tomoe`
 - `uri gagarn (アルバム)`
-- `you`
 - `Ç86`
 - `“the aquarium of illumination and night glare” December 18, 2025`
-- `Ⅵ`
 - `○→○`
 - `あきもと`
 - `あさがお`
-- `あだち麗三郎`
 - `あだち麗三郎と美味しい水`
 - `あだち麗三郎クワルテッット`
 - `あまり行かない喫茶店で`
@@ -2983,8 +3130,6 @@
 - `いろんな君がいて良い`
 - `うつくしきひかり`
 - `うつらない / 歩いてみたら`
-- `うつろ`
-- `うつろい`
 - `うどん兄弟`
 - `うみのFADE OUT`
 - `うみのて大ワンマン！～OVER THE RAINBOW TOKYO～完全版`
@@ -2999,7 +3144,6 @@
 - `こころのままに`
 - `このままがいいね`
 - `こばやしのぞみ`
-- `ささやき`
 - `さようならからこんにちは`
 - `さよならポニーテール`
 - `しばたさとこ島`
@@ -3054,7 +3198,8 @@
 - `大根島のうた`
 - `季節の中でつかまえて`
 - `宇宙のはじまり`
-- `富士山`
+- `富士山 (あだち麗三郎)`
+- `富士山 (トリプルファイヤー)`
 - `星の生誕祭`
 - `考えごと`
 - `野良犬たちは皆おどる`
@@ -3066,7 +3211,6 @@
 - `Afrikan Ghostz`
 - `Everything Flows on Mercedes`
 - `Harvest Mooon`
-- `Heitanaka`
 - `T.V.not January`
 - `3日満月、`
 - `いしいこうた`
@@ -3089,7 +3233,6 @@
 - `みらべる`
 - `みんなの戦艦2014`
 - `めくらまし！／デートソング`
-- `めまい`
 - `もちろんちょうだい`
 - `もっと超越した所へ。 オリジナルサウンドトラック`
 - `もはや平和ではない EP`
@@ -3101,23 +3244,19 @@
 - `アクティブの会`
 - `アナザー・ストーリー`
 - `アルビレオ`
-- `アルペジオ`
 - `イトケン`
 - `イ・ラン`
 - `ウェルカムハプニングストリオ`
 - `ウルトラソウルピクニック`
 - `エキサイティングフラッシュ`
-- `エスパー`
 - `エス・オー・エス`
 - `エピタフ`
 - `エンドロールの後に`
 - `オラリー`
-- `カクバリズム`
 - `カクバリズムの夏祭り`
 - `カチュカ・サウンズ`
 - `カリフラワー`
 - `カワムラ`
-- `カントリーロード/ヴィレッジ・ファーマシー`
 - `カーネーション・トリビュート・アルバム なんできみはぼくよりぼくのことくわしいの？`
 - `キクイマホ`
 - `キーマカリーズ`
@@ -3185,7 +3324,6 @@
 - `スペシャル`
 - `スロウ・サマー`
 - `スロー・イン`
-- `セダン`
 - `ソウルピクニック・ファンディング`
 - `タイワンド`
 - `タワーレコード渋谷店`
@@ -3197,10 +3335,8 @@
 - `テトリキッス feat. Uchida Mari`
 - `ディスクユニオン下北沢店`
 - `ディスコブラジル`
-- `トニック・ラブ`
 - `トリプルファイヤー`
 - `トワイライト`
-- `ナイトダイバー`
 - `ニューポニーテール`
 - `バタ供のうた`
 - `パラード`
@@ -3210,10 +3346,11 @@
 - `ファック松本`
 - `ファミリイ・コンテンツ`
 - `ファンファン`
-- `ファンファーレ`
+- `ファンファーレ (Awesome City Club)`
+- `ファンファーレ (ザ・なつやすみバンド)`
+- `ファンファーレ (おとぎ話)`
 - `フジワラサトシ`
 - `フードファイターズ`
-- `ブルーハワイ`
 - `ベルリンブルー`
 - `ポニーキャニオン`
 - `マイカ・ルブテ`
@@ -3221,12 +3358,10 @@
 - `マキノ`
 - `マツザカタクミ`
 - `マヨイガ`
-- `ミツメ`
 - `ミュージック`
 - `ミュージック・トゥデイ・リプレイ`
 - `ミラーボール ミュージック`
 - `ミラーボールの神様 EP`
-- `メビウス`
 - `モリシー`
 - `ユキエ`
 - `ラストアルバムvol.1`
@@ -3246,7 +3381,6 @@
 - `下中洋介`
 - `下北沢`
 - `下北沢440`
-- `下北沢BASEMENTBAR`
 - `下北沢CLUB Que`
 - `下北沢GARDEN`
 - `下北沢SHELTER`
@@ -3269,7 +3403,6 @@
 - `佐藤望`
 - `俺はこんなもんじゃない`
 - `先輩`
-- `光の庭と魚の夢`
 - `光永渉`
 - `光輪1時間ライブ 2014.12.11@神保町試聴室`
 - `六本木SuperDeluxe`
@@ -3280,7 +3413,6 @@
 - `初台WALL`
 - `前野健太`
 - `加地洋太朗`
-- `加藤修平`
 - `勿忘`
 - `北とぴあ`
 - `北里彰久`
@@ -3324,7 +3456,6 @@
 - `天使の分け前`
 - `太平洋不知火楽団`
 - `失敗しない生き方`
-- `奇数たちよ！`
 - `威文橋`
 - `安永まみこ`
 - `安部勇磨`
@@ -3345,7 +3476,6 @@
 - `山入端祥太`
 - `山本慶幸`
 - `岡島良樹`
-- `岡田拓郎`
 - `岩崎なおみ`
 - `岩淵弘樹`
 - `岩見継吾`
@@ -3411,7 +3541,6 @@
 - `村野瑞希`
 - `東京インディー三銃士`
 - `東京オペラシティ コンサートホール`
-- `東京キネマ倶楽部`
 - `東京サラダボウル オリジナル・サウンドトラック`
 - `東郷清丸`
 - `松下源`
@@ -3431,7 +3560,6 @@
 - `岡田和奈佳`
 - `橋本翼`
 - `櫻木大悟`
-- `歩み`
 - `水野里香`
 - `江の島OPPA-LA`
 - `沼澤成毅`
@@ -3455,13 +3583,11 @@
 - `渋谷O-WEST`
 - `渋谷O-nest`
 - `渋谷TSUTAYA O-nest`
-- `渋谷WWW`
 - `渋谷WWW X`
 - `渋谷Wasted Time`
 - `渚`
 - `滞空時間`
 - `澁谷浩次`
-- `澤部渡`
 - `濱田翼`
 - `片岡シン`
 - `片想い`
@@ -3482,7 +3608,6 @@
 - `相席屋に行きたい`
 - `相席屋に行きたい (Cornelius Remix)`
 - `真夏のトワイライト`
-- `睡魔`
 - `矢澤直紀`
 - `石`
 - `石塚周太`
@@ -3539,11 +3664,9 @@
 - `マヨイガ -PHIL REWORK-`
 - `ずっとIMI`
 - `#API`
-- `呼応`
 - `藤井航平`
 - `藤村頼正`
-- `蜃気楼`
-- `蜃気楼 (ザ・なつやすみバンドとミツメのシングル)`
+- `蜃気楼 (シングル)`
 - `街の報せ`
 - `東京BOREDOM`
 - `東京BOREDOM #1`
@@ -3567,11 +3690,8 @@
 - `27歳`
 - `ASTRA`
 - `Alain Delon`
-- `BIRDS`
 - `BLUE ME`
-- `CHANCE`
 - `COMA`
-- `FLY`
 - `GOOD LUCK`
 - `Little Boy`
 - `Metropolis`
@@ -3626,7 +3746,6 @@
 - `1981`
 - `1992`
 - `2`
-- `2,4,6,6,1,64 Number`
 - `24秒`
 - `3`
 - `3:33`
@@ -3669,7 +3788,7 @@
 - `All My Feelings are My Own (My Favorite Things Ver.)`
 - `All The Words To Say`
 - `Always From A-Town`
-- `Amazon`
+- `Amazon (DATS)`
 - `American Dream,Helters Disco Showcase`
 - `Ana no Mujina`
 - `Are You Ready?(suck my dick)`
@@ -3690,11 +3809,12 @@
 - `BLANK POP!!!!(空白の時代を塗り潰せ!)`
 - `BLOW IN THE WIND`
 - `BLOW IN THE WIND (Instrumental)`
-- `BLUE`
+- `Blue (CAR10)`
+- `BLUE (ラッキーオールドサン)`
+- `blue (mmm)`
 - `BLUE BLUE`
 - `BOOGIE NIGHTS`
 - `BOY'S BEAT`
-- `BOYS DON’T CRY`
 - `BRIGHT HORSE`
 - `BS`
 - `BYE`
@@ -3716,9 +3836,6 @@
 - `Birdman`
 - `Black and Blue`
 - `Blank Agenda`
-- `Blood on the Mosh-Pit`
-- `Blood on the mosh pit`
-- `Blue`
 - `Boo!Doo! Night`
 - `Boogaloo Super Express`
 - `Boys & Girls I (Lovely Telephone Remix)`
@@ -3732,10 +3849,10 @@
 - `C.A.M.P.`
 - `CALYPeeeeee!SO`
 - `CASH MONEY ENTERTAINMENT`
-- `CITY LIGHTS`
+- `CITY LIGHTS (never young beach)`
+- `CITY LIGHTS (やけのはら)`
 - `CITY LIGHTS (Instrumental)`
 - `COS`
-- `Call`
 - `Called Game feat. K.Lee & 呂布カルマ`
 - `Caltrain`
 - `Camp`
@@ -3752,7 +3869,6 @@
 - `Circle`
 - `Circle Interlude`
 - `Coke,Summertime`
-- `Color`
 - `Come to Me`
 - `Cool Wind`
 - `Cosmic Journey`
@@ -3774,7 +3890,6 @@
 - `Daily Swamp`
 - `Dances`
 - `Dancing Hell -can't help fallin'-`
-- `Dancing in the moonlight`
 - `Dawn of New York`
 - `Dazed in Paradise`
 - `Deep Concentration`
@@ -3784,7 +3899,6 @@
 - `Dive Into the Honeytime`
 - `Dody`
 - `Donuts`
-- `Don’t Think Feel`
 - `Down Down`
 - `Dreamin Boy`
 - `Driftin’`
@@ -3841,11 +3955,9 @@
 - `Future Heads [TNB×EMC]`
 - `Future Stage`
 - `GAKIAMI`
-- `GALAXY`
 - `GAZE`
 - `GET UP KIDS!!!`
 - `GHOST`
-- `GOLD`
 - `GOOD BYE`
 - `GOOD LOOKIN'`
 - `GOOD MORNING BABY`
@@ -3872,7 +3984,7 @@
 - `HOT SHOT`
 - `HUMAN PSYCHOLOGICAL PARTY`
 - `Have A Noble Meal`
-- `Have a nice day!`
+- `Have a nice day! (ラッキーオールドサン)`
 - `Have a nice day,Babylon.`
 - `Health`
 - `Heart of Gold`
@@ -3892,8 +4004,7 @@
 - `I WANNA 再!発! RIGHT NOW`
 - `I wanna be your boyfriend`
 - `I want you baby`
-- `I'd Rather Be`
-- `I'd rather be`
+- `i'd rather be`
 - `I.O.U.`
 - `IMAGE part2`
 - `IMAGE part2 (Instrumental)`
@@ -3935,10 +4046,8 @@
 - `Kotohanose`
 - `LA LA RADIO`
 - `LA Metro Night`
-- `LOCOMOTION`
 - `LOST CHILD`
 - `LOST PLANET`
-- `LOVE`
 - `LOVE CRY`
 - `LOVE GENERATION`
 - `LOVE LOVE`
@@ -3950,14 +4059,14 @@
 - `Listen`
 - `Lita-Ruta`
 - `Live & F@# k Forever`
-- `Long Days with Television`
 - `Long Dream`
 - `Look Down`
 - `Look Down (My Favorite Things Ver.)`
 - `Lucy`
 - `Lullaby for TOKYO CITY`
 - `Lust`
-- `MAGIC NUMBER`
+- `Magic Number (思い出野郎Aチーム)`
+- `MAGIC NUMBER (YOUR SONG IS GOOD)`
 - `MARY`
 - `MILK`
 - `MOOD for 真っ昼間`
@@ -3986,7 +4095,6 @@
 - `Moisture Of View`
 - `Monotone / モノトーン`
 - `Mood Mood`
-- `Moon River`
 - `Mori`
 - `Motel`
 - `Motion`
@@ -4002,8 +4110,8 @@
 - `NEON BOYS`
 - `NETTAI BOY ~熱帯ボーイ~`
 - `NEW ROMANCE`
-- `NIGHT ON THE PLANET`
-- `NIGHT RAINBOW`
+- `Night on the Planet (Have a Nice Day!)`
+- `NIGHT ON THE PLANET (Hi,how are you?)`
 - `NIGHT&NIGHT&YOU`
 - `NIGHTSWIMMING`
 - `NO AID`
@@ -4017,7 +4125,6 @@
 - `Never Let You Go`
 - `New Journey`
 - `Night Distortion`
-- `Night on the Planet`
 - `No Sense`
 - `No road, No surf.`
 - `Nothing on my mind`
@@ -4036,7 +4143,6 @@
 - `Orbit Outro`
 - `Orbit – STUTS Band Session, Jan 14, 2021`
 - `Ord Gate`
-- `Out`
 - `Over`
 - `PINK`
 - `Pah-Paka`
@@ -4074,7 +4180,8 @@
 - `ROLLING`
 - `Rabbit Hole`
 - `Railway`
-- `Rainbow`
+- `Rainbow (Alfred Beach Sandal)`
+- `Rainbow (mmm)`
 - `Re-search`
 - `Reebok`
 - `Reebok (My Favorite Things Ver.)`
@@ -4169,7 +4276,8 @@
 - `THE OUTRO`
 - `THEME of SP1`
 - `THIS PLANET にて`
-- `TOKYO`
+- `TOKYO (DATS)`
+- `tokyo (mmm)`
 - `TOO LONG VACATION`
 - `TRAIN SONG`
 - `TUNING OF IMAGE`
@@ -4244,7 +4352,6 @@
 - `arch`
 - `arizona`
 - `bells`
-- `blue`
 - `blueharlem`
 - `boys from bright`
 - `bulk of silly conscious shit, fuck`
@@ -4288,14 +4395,12 @@
 - `my disco`
 - `n,d,n,n,n`
 - `natsuo`
-- `new song`
 - `nib`
 - `no name`
 - `noumu`
 - `over the rainbow`
 - `past`
 - `past song`
-- `pika`
 - `poolside murder case`
 - `post`
 - `prayer prayer`
@@ -4303,7 +4408,7 @@
 - `rock'n roll`
 - `saginomiya counterpoint`
 - `sahara`
-- `scum park`
+- `scum park (Have a Nice Day!)`
 - `shoegazer`
 - `summer cut`
 - `superstar`
@@ -4314,7 +4419,6 @@
 - `there there`
 - `to live`
 - `tokimekinishisu`
-- `tokyo`
 - `tristeza de carnaval`
 - `tropical storm`
 - `troubled mind`
@@ -4474,7 +4578,6 @@
 - `アンビバレンス`
 - `アーモンドクラッシュ`
 - `イエローレゲエ -千尋ぬ海-`
-- `インターステラー（ミレニアム）`
 - `インタールード`
 - `イントロの才能`
 - `ウイッス!ウイッス!ウイッス!`
@@ -4514,7 +4617,8 @@
 - `シグナレス / ローカルサーファー (やけのはらREMIX)`
 - `ショーティの世界`
 - `シルバースタッフ`
-- `シンデレラ`
+- `シンデレラ (昆虫キッズ)`
+- `シンデレラ (おとぎ話)`
 - `シート`
 - `ジムニー`
 - `ジョイフル・コメリ・ホーマック`
@@ -4566,7 +4670,8 @@
 - `バンドやろうぜ！`
 - `パチンコがやめられない`
 - `パピコ`
-- `パラシュート`
+- `パラシュート (スカート)`
+- `パラシュート (在日ファンク)`
 - `パラドックス`
 - `ヒッピートレイル`
 - `ビデオインアメリカ`
@@ -4647,7 +4752,6 @@
 - `三つの屋根`
 - `三億年生きた笹口`
 - `不甲斐ない`
-- `不知火花火 -エンカ-`
 - `世界の休業`
 - `世界を笑うな`
 - `中一からやり直したい`
@@ -5023,11 +5127,10 @@
 - `松たか子`
 - `雨 (feat. iri, Benjazzy)`
 
-- `カメラ＝万年筆`
-- `coup d'État`
 - `bamboo boat (アルバム)`
 - `the old angel (アルバム)`
-- `school`
+- `School (DATS)`
+- `school (カメラ＝万年筆)`
 - `ジェリコのラッパ`
 - `F.M.J.`
 - `降り止んだ雨には悪意が混じる`
@@ -5063,7 +5166,6 @@
 - `生活リズム`
 - `早退`
 - `フラットなフロア`
-- `Magic Number`
 - `彼女のダンス`
 - `大切な朝`
 - `月曜日`
@@ -5094,14 +5196,12 @@
 - `Learners Yeah!!!`
 - `I Want You To Be My Baby`
 - `Da Doo Ron Ron`
-- `Teenage Kicks`
 - `Rhode Island Is Famous For You`
 - `(Love Is Like A) Heat Wave`
 - `You're Wondring Now`
 - `Gotta Lot Of Rhythm In My Soul`
 - `Shampoo Planet`
 - `He's My One And Only Jimmy Boy`
-- `Rhode Island IS Famous FOR YOU`
 - `Goodnight Baby (Outru)`
 - `GOOD MORNING LEARNERS! (INTRO)`
 - `WHY DO FOOLS FALL IN LOVE`
@@ -5132,7 +5232,6 @@
 - `角銅真実`
 - `賛成`
 - `踊る理由`
-- `退屈な日々に花束を`
 - `遊撃手`
 - `遠い春`
 - `遠やま`
@@ -5160,7 +5259,6 @@
 - `駆ける／標識の影・鉄塔の影`
 - `高円寺U.F.O. CLUB`
 - `高木潤`
-- `高橋一`
 - `高橋健介`
 - `高橋尭睦`
 - `高橋洋成`
@@ -5174,7 +5272,6 @@
 - `高橋海`
 - `高橋翔`
 - `高野京介`
-- `髙城晶平`
 - `鳥居真道`
 - `鳥獣虫魚`
 - `麓健一`
@@ -5211,7 +5308,6 @@
 - `くノ一BOMBER！`
 - `FINAL ATOMIC WAR`
 - `俺たちは...`
-- `DIRTY DADDY HARRY`
 - `UPPERCUT`
 - `チェ・下痢バラ`
 - `オープニング`
@@ -5259,7 +5355,7 @@
 - `Dystopia Romance 2.0`
 - `The Manual (How to Sell My Shit)`
 - `Dystopia Romance 3.0`
-- `DYSTOPIA ROMANCE 4.0`
+- `DYSTOPIA ROMANCE 4.0 (アルバム)`
 - `FOREVER YOUNG`
 - `FAUST`
 - `Rhapsodies 2020`
@@ -5279,9 +5375,11 @@
 - `インターステラー(ミレニアム)`
 - `ドライブ`
 - `スティルライフ`
-- `Come Together`
+- `Come Together (Have a Nice Day!)`
+- `Come Together (DYGL)`
 - `血汐`
-- `CLOUD NINE`
+- `CLOUD NINE (Have a Nice Day!)`
+- `cloud nine (cero)`
 - `Dystopia Romance (アルバム)`
 - `LOVE SUPREME`
 - `NEW ROMANCE feat. world's end girlfriend`
@@ -5314,7 +5412,6 @@
 - `MUSIC WORLD`
 - `Ykiki Beat`
 - `yahyel`
-- `DIVE`
 - `FRAGMENT`
 - `Mobile`
 - `Application`
@@ -5322,11 +5419,9 @@
 - `Digital Analog Translation System`
 - `オドラサレテル`
 - `Game Over`
-- `School`
 - `Showtime`
 - `Spotlight`
 - `Hero`
-- `Gold`
 - `Into`
 - `Lines`
 - `Lemonade`
@@ -5337,7 +5432,6 @@
 - `Skyline`
 - `Desire`
 - `Queen`
-- `Heart`
 - `Memory`
 - `Sunlight`
 - `オドラサレテル (EP)`
@@ -5345,7 +5439,6 @@
 - `Sachiko`
 - `Tomoko`
 - `Ami`
-- `Second Royal`
 - `kesäkuuta market`
 - `オルグスター感謝祭`
 - `mona records`
@@ -5378,7 +5471,6 @@
 - `みんなの戦艦2016`
 - `渋谷clubasia`
 - `NDG Champion Carnival`
-- `渋谷CLUB QUATTRO`
 - `THE BEST OF NDG NONSTOP MEGAMIX`
 - `BEST OF NDG+α`
 - `THE INFERNO`
@@ -5395,10 +5487,10 @@
 - `Next Music from Tokyo!!!`
 - `ドアたち`
 - `イギー・ポップと讃美歌`
-- `Q&A (オワリカラのアルバム)`
+- `Q&A (アルバム)`
 - `サイハテ・ソングス`
 - `ついに秘密はあばかれた`
-- `PAVILION (オワリカラのアルバム)`
+- `PAVILION (アルバム)`
 - `andymori`
 - `OWARIKARA BEST OF CULT 2010-2018 ～オワリカラの世界～`
 - `さよなら女王陛下e.p.`
@@ -5475,7 +5567,7 @@
 - `ほーひ`
 - `Safe Mode`
 - `エマーソン北村`
-- `CHASING GIANTS`
+- `CHASING GIANTS (アルバム)`
 - `ぐりんぐりん`
 - `Burnt`
 - `At Kinosaki: Music for Ayaka Ono Akira Nakazawa Spacenotblank`
@@ -5499,7 +5591,8 @@
 - `2070`
 - `気配／予報`
 - `古川悠木`
-- `taro`
+- `taro (タロ)`
+- `taro (SaToA)`
 - `タロ`
 - `宇宙人(2006?)`
 - `dtm training`
@@ -5518,18 +5611,10 @@
 - `毎日幸せさ`
 - `帰ろう`
 
-- `cero`
-- `WORLD RECORD`
-- `My Lost City`
-- `Obscure Ride`
-- `POLY LIFE MULTI SOUL`
-- `e o`
 - `ワールドレコード`
-- `21世紀の日照りの都に雨が降る`
 - `入曽`
 - `あののか`
 - `outdoors`
-- `ターミナル`
 - `exotic penguin steps (intro)`
 - `exotic penguin night`
 - `大停電の夜に`
@@ -5539,7 +5624,6 @@
 - `水平線のバラード`
 - `マウンテン・マウンテン`
 - `マイ・ロスト・シティー`
-- `cloud nine`
 - `大洪水時代`
 - `船上パーティー`
 - `スマイル`
@@ -5554,7 +5638,8 @@
 - `Rewind Interlude`
 - `ticktack`
 - `Orphans`
-- `Roji`
+- `Roji (cero)`
+- `Roji (王舟)`
 - `DRIFTIN'`
 - `夜去`
 - `Wayang Park Banquet`
@@ -5583,9 +5668,7 @@
 - `Sleepra スリプラ`
 - `Solon ソロン`
 - `Angelus Novus アンゲルス・ノーヴス`
-- `Yellow Magus`
 - `ロープウェー`
-- `街の報せ`
 
 <!-- docs:checkへの照合追加時に、記事で使用済みだが未掲載だったページ名を追加（2026年11月27日）。既存表記との表記揺れ（例：`藤井洋平＆…`と`藤井洋平 & …`、`NOT GREAT MEN`と`not great men`、`アルフレッド・ビーチサンダル`と`Alfred Beach Sandal`）は未判断。 -->
 - `Shimokitazawa Indie Fanclub 2012`
@@ -5622,8 +5705,6 @@
 - `厚海義朗トリオ`
 - `ジオラマシーン`
 - `ホナガヨウコ`
-- `藤井洋平＆The VERY Sensitive Citizens of TOKYO`
-- `Gellers`
 - `三輪二郎＆マザーコンプレックス`
 - `ホライズン山下宅配便`
 - `江古田Cafe FLYING TEAPOT`
@@ -5793,7 +5874,6 @@
 - `日比谷カタン`
 - `LOOLOWNINGEN & THE FAR EAST IDIOTS`
 - `Merry Ghosts`
-- `NOT GREAT MEN`
 - `THE RATEL`
 - `シャイガンティ`
 - `Spartankixx`
@@ -5809,7 +5889,6 @@
 - `東京大学駒場キャンパス多目的ホール`
 - `駒場小空間`
 - `ULTRA BIDE`
-- `Melt-Banana`
 - `イリシット・ツボイ`
 - `the mornings`
 - `KIRIHITO`
@@ -5854,7 +5933,6 @@
 - `G-boys`
 - `井手健介と母船`
 - `satomimagae`
-- `サイトウ"JxJx"ジュン`
 - `うつみようこ`
 - `浜崎直子`
 - `海北大輔`
@@ -5874,7 +5952,6 @@
 - `Cafe FLYING TEAPOT`
 - `GRAPEFRUIT MOON`
 - `Spotify O-EAST`
-- `SAUNA COOL`
 - `佐内正史`
 - `堂島孝平`
 - `TNB×EMC`

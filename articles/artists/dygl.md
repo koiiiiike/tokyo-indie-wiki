@@ -48,9 +48,9 @@ DYGL（デイグロー）は、2012年に明治学院大学のサークル内で
 
 2012年、明治学院大学在学中の4人によって結成された。2015年に初作品[EP #1]をカセットと配信で自主発表し、2016年5月4日に初の全国流通EP[Don't Know Where It Is]を発売した。
 
-2017年4月19日、1stアルバム[Say Goodbye to Memory Den]を発売した。同作はニューヨークで録音され、Albert Hammond Jr.とGus Obergが共同プロデュースした。
+2017年4月19日、1stアルバム[Say Goodbye to Memory Den (アルバム)]を発売した。同作はニューヨークで録音され、Albert Hammond Jr.とGus Obergが共同プロデュースした。
 
-以後、2019年に[Songs of Innocence & Experience]、2021年に[A Daze In A Haze]、2022年に[Thirst]、2025年に[Who's in the House?]を発表した。2026年にも自主企画と新作の発表を続けている。
+以後、2019年に[Songs of Innocence & Experience (アルバム)]、2021年に[A Daze In A Haze (アルバム)]、2022年に[Thirst (アルバム)]、2025年に[Who's in the House? (アルバム)]を発表した。2026年にも自主企画と新作の発表を続けている。
 
 ## 音楽性
 
@@ -74,15 +74,15 @@ Mikikiは2019年、DYGLの音楽について、歯切れのよいギターと性
 
 ### アルバム
 
-- [Say Goodbye to Memory Den]
+- [Say Goodbye to Memory Den (アルバム)]
   - 2017年4月19日
-- [Songs of Innocence & Experience]
+- [Songs of Innocence & Experience (アルバム)]
   - 2019年7月3日
-- [A Daze In A Haze]
+- [A Daze In A Haze (アルバム)]
   - 2021年7月7日
-- [Thirst]
+- [Thirst (アルバム)]
   - 2022年12月9日
-- [Who's in the House?]
+- [Who's in the House? (アルバム)]
   - 2025年8月13日
 
 ### EP
@@ -110,7 +110,7 @@ Mikikiは2019年、DYGLの音楽について、歯切れのよいギターと性
   - 2021年4月28日
 - [Did We Forget How to Dream in the Daytime?]
   - 2021年5月19日
-- [Waves]
+- [Waves (DYGL)]
   - 2022年3月23日
 - [I Wish I Could Feel]
   - 2022年10月7日
@@ -118,7 +118,7 @@ Mikikiは2019年、DYGLの音楽について、歯切れのよいギターと性
   - 2022年11月16日
 - [Acervation]
   - 2023年10月11日
-- [Shadow]
+- [Shadow (DYGL)]
   - 2023年12月13日
 - [Crawl]
   - 2024年9月6日

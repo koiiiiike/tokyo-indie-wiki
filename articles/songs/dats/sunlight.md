@@ -2,14 +2,14 @@
 
 [https://www.youtube.com/watch?v=2aFUaKYlyuo]
 
-Sunlightは、[DATS]の楽曲。2020年8月26日に配信され、同年9月25日発売のアルバム[School]に収録された。
+Sunlightは、[DATS]の楽曲。2020年8月26日に配信され、同年9月25日発売のアルバム[School (DATS)]に収録された。
 
 ## 初出
 
 - [Sunlight]
   - 2020年8月26日
   - 1曲目
-- [School]
+- [School (DATS)]
   - 2020年9月25日
   - 8曲目
 

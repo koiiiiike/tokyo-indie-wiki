@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=RajV0aqK0C8]
 
-「アウトサイダー」は、[Awesome City Club]の楽曲。2015年7月10日に[アウトサイダー]で発表された。
+アウトサイダーは、[Awesome City Club]の楽曲。2015年7月10日に[アウトサイダー]で発表された。
 
 ## 公式映像
 

@@ -1,4 +1,4 @@
-# ubik
+# ubik (アルバム)
 
 [SuiseiNoboAz]が2013年6月12日に発表した3rdアルバム。
 
@@ -17,7 +17,7 @@
 3. [No road, No surf.]
 4. [tokimekinishisu]
 5. [Sweet Destruction]
-6. [HELL]
+6. [HELL (SuiseiNoboAz)]
 7. [mizuiro]
 8. [Baseball Song]
 9. [T.D.B.B. PIRATES LANGUAGE]

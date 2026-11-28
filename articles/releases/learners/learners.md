@@ -17,14 +17,14 @@
 2. [Learners Yeah!!!]
 3. [I Want You To Be My Baby]
 4. [Da Doo Ron Ron]
-5. [Teenage Kicks]
+5. [TEENAGE KICKS]
 6. [Rhode Island Is Famous For You]
 7. [(Love Is Like A) Heat Wave]
 8. [You're Wondring Now]
 9. [Gotta Lot Of Rhythm In My Soul]
 10. [Shampoo Planet]
 11. [He's My One And Only Jimmy Boy]
-12. [Rhode Island IS Famous FOR YOU]
+12. [Rhode Island Is Famous For You]
 13. [Goodnight Baby (Outru)]
 
 ## 発表と展開

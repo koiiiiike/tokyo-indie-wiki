@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=Zlypy-1X9Vo]
 
-「ダンシングファイター」は、[Awesome City Club]の楽曲。2018年3月14日に[TORSO]で発表された。
+ダンシングファイターは、[Awesome City Club]の楽曲。2018年3月14日に[TORSO]で発表された。
 
 ## 公式映像
 
