@@ -138,7 +138,7 @@ Cosense CLIの認証情報を使う。認証トークンはCLIの設定領域に
 
 投稿前に、ユーザー自身が`cosense login https://scrapbox.io`でCosense CLIへ認証している必要がある。
 
-CLIが認証エラーを返した場合は、Codexが認証を代行しようとせず、ユーザーへ次のように依頼する。
+CLIが認証エラーを返した場合は、作業しているAIエージェントが認証を代行しようとせず、ユーザーへ次のように依頼する。
 
 > 別のターミナルで`cosense login https://scrapbox.io`を実行してCosense CLIへ認証し、完了したら教えてください。
 

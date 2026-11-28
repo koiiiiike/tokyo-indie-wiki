@@ -128,3 +128,31 @@ test("new undocumented commands, symlinks and zero article scopes fail validatio
   assert.ok(errors.some(error => error.message.includes("シンボリックリンク")));
   assert.ok(errors.some(error => error.message.includes("記事が0件")));
 });
+
+test("agent instruction files beside articles are not pages", async (t) => {
+  const root = await fixture(t);
+  await put(root, "articles/songs/demo/AGENTS.md", "Rules without a page title.\n");
+  await put(root, "articles/songs/demo/CLAUDE.md", "@AGENTS.md\n");
+  const { errors, stats } = await checkDocuments(root);
+  assert.deepEqual(errors, []);
+  assert.equal(stats.articles, 1);
+});
+
+test("article page links must be declared in the internal link list when it exists", async (t) => {
+  const root = await fixture(t);
+  await put(root, "articles/songs/demo/song.md", [
+    "# Song", "[https://www.youtube.com/watch?v=abc]", "[Known]と[Same name (アルバム)]。", "",
+    "`[Inline code]`", "```", "[Block code]", "```", "[Markdown link](https://example.com)", "",
+    "- [Unknown]（[Known]）", "",
+  ].join("\n"));
+  let result = await checkDocuments(root);
+  assert.deepEqual(result.errors, [], "the check is skipped without a list");
+  assert.equal(result.stats.wikiPages, 3);
+  await put(root, "editorial/internal-links.md", "# List\n\n- `Known`\n\n| ページ名 | 種別 |\n|---|---|\n| `Same name (アルバム)` | アルバム |\n");
+  result = await checkDocuments(root);
+  assert.equal(result.errors.length, 1);
+  assert.equal(result.errors[0].file, "articles/songs/demo/song.md");
+  assert.equal(result.errors[0].line, 11);
+  assert.match(result.errors[0].message, /\[Unknown\]/);
+  assert.equal(result.stats.wikiLinks, 4);
+});

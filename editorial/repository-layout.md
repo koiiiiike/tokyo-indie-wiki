@@ -13,7 +13,8 @@
 | `templates/` | 対象 | 記事・調査記録を追加するためのひな形 |
 | `tools/` | 対象 | 検査・変換・投稿の再利用可能なソースコード |
 | `.github/` | 対象 | PRテンプレート・CI等の共同編集設定 |
-| `README.md`、`CONTRIBUTING.md`、`AGENTS.md` | 対象 | 人とAI支援の作業入口 |
+| `README.md`、`CONTRIBUTING.md`、`AGENTS.md`、`CLAUDE.md` | 対象 | 人とAI支援の作業入口。`CLAUDE.md`は同じ階層の`AGENTS.md`を読み込むだけで、規則を複製しない |
+| `.claude/settings.json` | 対象 | Claude Codeの共有権限設定。個人用の`.claude/settings.local.json`は対象外 |
 | `package.json`、`package-lock.json` | 対象 | 依存関係と再現可能なインストールに必要 |
 | `.gitignore`・`.npmrc`・`.nvmrc`等の共有設定 | 対象 | Git管理範囲と実行環境の共有 |
 | `LICENSE.md`、`LICENSES/`、NOTICE類 | 対象 | 文章とコードの利用条件・第三者の権利。文章はCC BY-SA 4.0、コードはMITとし、適用範囲は`LICENSE.md`を正本とする |
@@ -61,5 +62,5 @@ Git対象外のディレクトリは、その案内READMEも含めて除外し�
 
 ## PR受付に向けた役割
 
-人向けの入口は`README.md`と`CONTRIBUTING.md`、AI支援の指示は`AGENTS.md`、詳細な編集規約は`editorial/`とします。同じ規則を複数の場所へ全文複製せず、案内から正本を参照します。
+人向けの入口は`README.md`と`CONTRIBUTING.md`、AI支援の指示は`AGENTS.md`（Claude Code向けの`CLAUDE.md`はその読み込みのみ）、詳細な編集規約は`editorial/`とします。同じ規則を複数の場所へ全文複製せず、案内から正本を参照します。
 

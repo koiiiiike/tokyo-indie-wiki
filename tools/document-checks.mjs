@@ -2,7 +2,7 @@ import { readFile, readdir, realpath } from "node:fs/promises";
 import path from "node:path";
 import ignore from "ignore";
 import { fromMarkdown } from "mdast-util-from-markdown";
-import { assertUniqueTitles } from "./article-files.mjs";
+import { assertUniqueTitles, isManagementFile } from "./article-files.mjs";
 
 // These links describe files created when the template is applied. Check the
 // corresponding source template, rather than requiring one particular artist
@@ -12,7 +12,6 @@ const templateLinks = new Map([
   ["templates/event-research.md:claims.md", "templates/claim-ledger.md"],
   ["templates/event-research.md:sources.md", "templates/source-record.md"],
 ]);
-const managementFile = filename => ["readme.md", "agents.md"].includes(path.posix.basename(filename).toLowerCase());
 const inside = relative => relative !== ".." && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative);
 const posix = filename => filename.split(path.sep).join("/");
 
@@ -89,15 +88,40 @@ function markdownLinks(tree) {
   return links;
 }
 
+// Bracketed page names in article prose, as Cosense reads them. Code, inline
+// code and the YouTube embed line ([https://...]) are not page links.
+function wikiLinks(tree) {
+  const links = [];
+  for (const node of nodes(tree)) {
+    if (node.type !== "text") continue;
+    for (const match of node.value.matchAll(/\[([^\[\]]+)\]/g)) {
+      if (/^https?:\/\//i.test(match[1])) continue;
+      const line = node.position.start.line + node.value.slice(0, match.index).split("\n").length - 1;
+      links.push({ name: match[1], line });
+    }
+  }
+  return links;
+}
+
+export const internalLinksFile = "editorial/internal-links.md";
+
+// Page names declared in the list items and the same-name table of the list.
+export function listedPageNames(markdown) {
+  const names = new Set();
+  for (const match of markdown.matchAll(/^(?:- `([^`]+)`\s*$|\| `([^`]+)` \|)/gm)) names.add(match[1] ?? match[2]);
+  return names;
+}
+
 export async function checkDocuments(rootInput) {
   const root = await realpath(rootInput);
   const errors = [];
-  const stats = { documents: 0, links: 0, articles: 0, indexes: 0, indexCounts: 0, provenanceLinks: 0 };
+  const stats = { documents: 0, links: 0, articles: 0, indexes: 0, indexCounts: 0, provenanceLinks: 0, wikiLinks: 0, wikiPages: 0 };
   const add = (file, line, message) => errors.push({ file, line, message });
   const source = await inventory(root, errors);
   const packageJson = JSON.parse(await readFile(path.join(root, "package.json"), "utf8"));
   const documents = new Map();
   const articles = new Map();
+  const usedPages = new Map();
 
   for (const file of [...source.files].filter(file => /\.md$/i.test(file)).sort()) {
     const markdown = await readFile(path.join(root, file), "utf8");
@@ -140,7 +164,7 @@ export async function checkDocuments(rootInput) {
         }
       }
     }
-    if (file.startsWith("articles/") && !managementFile(file)) {
+    if (file.startsWith("articles/") && !isManagementFile(file)) {
       const heading = tree.children.find(node => node.type === "heading" && node.depth === 1);
       const headingLine = heading ? markdown.split(/\r?\n/)[heading.position.start.line - 1] : "";
       const title = headingLine.match(/^#\s+(.+?)\s*$/)?.[1]?.trim();
@@ -150,10 +174,21 @@ export async function checkDocuments(rootInput) {
         if (publishingTitle !== title) add(file, heading.position.start.line, "コード例などにより投稿ツールとページ名の解釈が異なります。記事のH1を先に置いてください。");
         articles.set(file, { source: file, title });
       }
+      for (const link of wikiLinks(tree)) {
+        stats.wikiLinks += 1;
+        if (!usedPages.has(link.name)) usedPages.set(link.name, { file, line: link.line });
+      }
     }
     if (path.posix.basename(file).toLowerCase() === "readme.md") documents.set(file, { markdown, targets });
   }
   stats.articles = articles.size;
+  stats.wikiPages = usedPages.size;
+  if (source.files.has(internalLinksFile)) {
+    const listed = listedPageNames(await readFile(path.join(root, internalLinksFile), "utf8"));
+    for (const [name, first] of usedPages) {
+      if (!listed.has(name)) add(first.file, first.line, `内部リンク一覧にないページ名です: [${name}]（${internalLinksFile}へ追加するか、既存の表記に揃えてください）`);
+    }
+  }
   if (articles.size === 0) add("articles/", 1, "検査対象の記事が0件です。");
   try { assertUniqueTitles([...articles.values()]); }
   catch (error) { add("articles/", 1, error.message); }
