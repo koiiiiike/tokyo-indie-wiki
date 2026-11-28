@@ -36,7 +36,7 @@
 
 ## 活動史
 
-2007年9月にUK.PROJECTから1stアルバムSALE!を発表した。2008年に[理由なき反抗 (アルバム)]、2010年に[FAIRYTALE]を発売。2010年にはメンバーだけで録音した音源を契機に[曽我部恵一]と協議し、ROSE RECORDSから4thアルバム[HOKORI (アルバム)]を発表した。
+2007年9月にUK.PROJECTから1stアルバム[SALE!]を発表した。2008年に[理由なき反抗 (アルバム)]、2010年に[FAIRYTALE]を発売。2010年にはメンバーだけで録音した音源を契機に[曽我部恵一]と協議し、ROSE RECORDSから4thアルバム[HOKORI (アルバム)]を発表した。
 
 2011年と2012年に[下北沢インディーファンクラブ]へ出演した。2013年にはUK.PROJECTから[THE WORLD]を発売。2015年にfelicityへ移籍し、同年1月14日に[CULTURE CLUB]を発表した。その後も[ISLAY]、[眺め]、[REALIZE (アルバム)]、[BESIDE]、[US]を発表し、2024年7月23日に13作目のアルバム[HELL (おとぎ話)]を発売した。2025年にはライブアルバム[Earthbound Vol.1]、[Earthbound Vol.2]、[Earthbound Vol.3]を配信した。
 
