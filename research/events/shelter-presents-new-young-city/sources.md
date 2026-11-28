@@ -58,3 +58,32 @@
 
 - 告知・実施の別：`held`（出演者の後年回想）。
 - 同時代資料ではなく、全出演者と会場の正式クレジット詳細は確認できない。
+
+## source_0003
+
+- 資料名：[SHELTER presents “New Young City”｜LOFT PROJECT](https://www.loft-prj.co.jp/schedule/shelter/4159)
+- 発行者・運営者：下北沢SHELTER（LOFT PROJECT）
+- 資料種別：`venue_schedule`
+- 公開日：未確認（現行サイトの過去公演ページ）
+- URL：https://www.loft-prj.co.jp/schedule/shelter/4159
+- アーカイブURL：未確認
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：SHELTER presents “New Young City”（2012-02-06）
+
+### 直接確認できる内容
+
+- 2012-02-06（月）、SHELTER presents “New Young City”。OPEN 18:30／START 19:00。
+- 出演：よしむらひらく（バンド編成）、マリリンモンローズ、スカート、ミツメ。
+- 前売2,000円・当日2,500円。e＋は1月12日から、SHELTERは1月6日から販売。
+
+### この資料が支える区分
+
+- [x] イベント名・主催
+- [x] 開催日・会場
+- [x] 出演予定
+
+### 注意点
+
+- 告知・実施の別：`announced`（会場の公演ページ。開催後も残る告知表記）。よしむらひらく、マリリンモンローズの当日の実演は未確認。
+- 主催の表記は名称中の「SHELTER presents」のみで、別の主催クレジットは記されない。
+

@@ -79,3 +79,31 @@
 
 - 告知・実施の別：`unclear`（後年の鼎談・聞き手による記述）。
 - DJの実演と正式な主催クレジットをこれだけで確定しない。
+
+## source_0004
+
+- 資料名：[EVENT INFORMATION 2012年9月（下北沢SHELTER スケジュール）](https://web.archive.org/web/20191214234548/http://www.loft-prj.co.jp/SHELTER/schedule/shelter.cgi?form=2&year=2012&mon=9)
+- 発行者・運営者：下北沢SHELTER（LOFT PROJECT）
+- 資料種別：`venue_schedule`
+- 公開日：2012年（取得版は2019-12-14保存の「過去のスケジュール」頁）
+- URL：http://www.loft-prj.co.jp/SHELTER/schedule/shelter.cgi?form=2&year=2012&mon=9
+- アーカイブURL：https://web.archive.org/web/20191214234548/http://www.loft-prj.co.jp/SHELTER/schedule/shelter.cgi?form=2&year=2012&mon=9
+- 閲覧日：2026-11-28
+- 対象イベント・開催回：フラットスリー（2012-09-07）
+
+### 直接確認できる内容
+
+- 2012年9月7日（金）『フラットスリー』。出演：スカート、トリプルファイアー（表記ママ）、ミツメ。DJ：高橋翔（昆虫キッズ）／澤部渡（スカート）。
+- OPEN 19:00／START 19:30（当初のOPEN 18:30／START 19:00から変更）。前売1,000円・当日1,500円。各BAND予約・LAWSON・e＋（8月25日から）で販売。
+
+### この資料が支える区分
+
+- [x] 開催日・会場
+- [x] 出演予定
+- [x] 変更・中止・延期
+
+### 注意点
+
+- 告知・実施の別：`announced`（会場の過去スケジュール頁に残る告知表記）。DJの実演は示さない。
+- 「presents」等の主催表記はない。
+

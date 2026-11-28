@@ -21,3 +21,7 @@
 | review_001 | high | vol.1・vol.2の公開記事に対応する詳細記録とsource_0007〜0009が正本に未統合 | `sources.md`、`editions/vol-1.md`、`editions/vol-2.md` | 出典台帳・台帳・個別記録・記事を照合済み | 影響なし |
 | review_002 | medium | vol.1の告知出演者を実出演として扱う危険 | `editions/vol-1.md`、公開記事 | 出演予定として明記し、開催確認と分離済み | 影響なし |
 | review_003 | medium | vol.2の告知と実演の差 | `editions/vol-2.md`、`unresolved.md` | 現地レポートの9名義に限定し不参加・未確認を記録済み | 影響なし |
+
+## 再調査（2026-11-28）
+
+- [x] vol.1の会場告知（source_0010）とCINRAの記事（source_0011）を追加し、開演時刻の差とコンピ収録者の記述の食い違いをconflict_0001・0002に記録した。シークレットゲストの実名は未確認のまま。
