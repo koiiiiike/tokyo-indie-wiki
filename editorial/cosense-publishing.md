@@ -122,6 +122,52 @@ dry-runや再開でも過去の失敗理由を保持する。同じページ名�
 
 同名の確定済みページや正規記事との重複が見つかった場合、投稿コマンドは追記せず停止または`existing`として記録する。誤って今回作成した完全重複ページを削除する必要があるときは、削除前に正本・Cosense本文・リンク先を照合し、削除対象と残す正規ページをマニフェストまたは作業記録に残す。既存記事、調査記録、Markdown正本は削除しない。
 
+## mainマージ後の自動同期
+
+`articles/`を変更したコミットがmainへ入ると、[Cosense同期のworkflow](../.github/workflows/cosense-sync.yml)が`npm run cosense:sync`を実行し、記事の追加・変更をCosenseへ反映する。同期の範囲は`cosense-synced`タグのコミットから現在のmainまでとし、同期が成功したときだけタグを現在のコミットへ進める。失敗した範囲は次のpushまたは手動実行で再び対象になる。
+
+記事ごとの扱いは次のとおり。
+
+- 追加：新規ページを作成する。同名ページがあり本文が一致すれば反映済みとし、異なれば停止する。
+- 変更：Cosenseの本文が、範囲の開始時点または範囲内のコミットにあった版の変換結果と一致するときだけ、行単位で更新する。変更のない行は行IDと編集履歴を保つ。H1の変更はページ名の変更として扱う。
+- Cosense側で直接編集されたページ、見つからないページ、変更後のページ名が別ページで使われている場合は更新せず`conflict`として報告する。
+- Cosenseのページ名は大文字・小文字を区別せずに解決される。例えば旧ページ名`COSMOS`で照会すると別の曲の`cosmos`が返ることがある。ページ名が完全に一致しないページは別ページとして扱い、編集しない。
+- 削除：Cosenseのページは削除せず`deleted-in-git`として報告する。削除は管理者が手作業で判断する。
+- 改題したページへの他ページからのリンクは張り替えない。必要な場合はCLIの`replaceLinks`で別途対応する。
+
+`conflict`または`failed`が一件でもあれば終了コード`1`を返し、タグは進まない。管理者はCosenseのページをGitのいずれかの版へ戻すか、Cosense側の編集をMarkdown正本へ取り込むPRをマージしてから再実行する。
+
+Gitの正本を正とする判断をした場合は、管理者が次の指定で実行する。mainへのpushによる自動実行では使用しない。
+
+- `--overwrite`：Cosense側で編集されたページを現在の記事で置き換える。
+- `--create-missing`：変更された記事のページがCosenseにない場合に新規作成する。
+- ページ名の大文字・小文字だけが異なる別ページとの衝突は、どちらを指定しても`conflict`のまま残す。
+
+workflowの手動実行では`overwrite`・`create_missing`の入力で同じ指定ができる。先に`dry_run`のまま実行し、対象を確認する。ローカルで特定の記事だけを対象にする場合は`--path articles/<記事>.md`を記事ごとに指定する。
+
+```sh
+npm run cosense:sync -- --from cosense-synced --dry-run --overwrite --path articles/artists/mitsume.md
+```同期は何度実行しても反映済みのページを再編集しない。
+
+ローカルで確認する場合は、mainを取得した状態で次を実行する。`--dry-run`はCosenseのページを照会して予定を表示し、編集しない。`--to`は省略時にHEADとなり、チェックアウト中のコミットだけを指定できる。ページの照会は`--concurrency`（既定4、1〜16）件ずつ並行して行い、編集は常に一件ずつ行う。CosenseがHTTP 429（要求過多）を返した照会は、待ち時間を延ばしながら再試行する。
+
+```sh
+npm run cosense:sync -- --from cosense-synced --dry-run
+```
+
+### 初回設定
+
+1. GitHubのEnvironment `cosense`を作成し、Cosense CLIのPATをsecret `COSENSE_PAT`として登録する。必要に応じて承認者を設定する。編集はPATの持ち主の名前で記録される。
+2. 全記事の`publish:all -- --dry-run`などでGitの正本とCosenseの差を確認し、差を解消する。
+3. Cosenseと一致しているmainのコミットに`cosense-synced`タグを付けてpushする。タグがない場合、workflowは停止する。
+
+```sh
+git tag cosense-synced <commit>
+git push origin refs/tags/cosense-synced
+```
+
+手動実行（workflow_dispatch）は既定で`dry_run`が有効で、タグを動かさない。`from`を指定すると開始コミットを変更できる。
+
 ## 投稿の仕組み
 
 `tools/publish-to-cosense.mjs`は次の順で処理する。
@@ -152,7 +198,7 @@ CLIの新規作成プレビューは、入力の1行目をページタイトル�
 
 CLIの`readPage`で`persistent: false`のページは未確定として扱い、新規作成プレビューへ進む。プレビューが`create`であり、タイトルが一致することを確認してから確定する。`persistent: true`のページは、単一投稿では停止し、一括投稿では`existing`としてスキップする。
 
-既存記事の更新は現在の公開スクリプトの対象外である。エラーを無視してURLを手動で開いたり、追記を強制したりしない。更新方法を別途決めてから作業する。
+既存記事の更新は、ここに挙げた新規投稿用のスクリプトでは行わない。更新は[mainマージ後の自動同期](#mainマージ後の自動同期)の`cosense:sync`で行う。エラーを無視してURLを手動で開いたり、追記を強制したりしない。
 
 ## 成功と失敗の判断
 

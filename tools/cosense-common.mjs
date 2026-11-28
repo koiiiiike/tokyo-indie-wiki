@@ -7,14 +7,21 @@ import os from "node:os";
 import { promisify } from "node:util";
 
 const require = createRequire(import.meta.url);
-import { readArticleMetadata } from "./article-files.mjs";
+import { parseArticleTitle, readArticleMetadata } from "./article-files.mjs";
 const execFileAsync = promisify(execFile);
 
 export const root = process.cwd();
 export const project = "tokyo-indie";
 
 export async function buildArticle(filename) {
-  const { absolute, title, markdown } = await readArticleMetadata(filename, root);
+  const { absolute, markdown } = await readArticleMetadata(filename, root);
+  return { absolute, ...await buildArticleFromMarkdown(markdown, path.relative(root, absolute)) };
+}
+
+// Converts Markdown that is not read from the working tree, such as an older
+// Git revision. `source` is the repository-relative path used in messages.
+export async function buildArticleFromMarkdown(markdown, source) {
+  const title = parseArticleTitle(markdown, source);
   const md2sb = require("md2sb").default;
 
   const converted = (await md2sb(markdown)).replace(/\r\n/g, "\n").replace(/\n$/, "");
@@ -31,8 +38,7 @@ export async function buildArticle(filename) {
   const text = lines.join("\n");
 
   return {
-    absolute,
-    source: path.relative(root, absolute),
+    source,
     title,
     lines,
     text,
@@ -45,19 +51,38 @@ export function pageUrl(title) {
   return `https://scrapbox.io/${project}/${encodeURIComponent(title)}`;
 }
 
-export async function getPageState(title) {
+const isRateLimited = (error) => /HTTP 429|TooManyRequests/.test(`${error.stderr ?? ""}\n${error.message ?? ""}`);
+
+// Cosense answers HTTP 429 when pages are read too quickly. Reads are retried
+// with exponential backoff; COSENSE_RETRY_BASE_MS shortens the wait in tests.
+export async function withRateLimitRetry(task, { retries = 6, baseMs = Number(process.env.COSENSE_RETRY_BASE_MS ?? 2000) } = {}) {
+  for (let attempt = 0; ; attempt += 1) {
+    try { return await task(); }
+    catch (error) {
+      if (attempt >= retries || !isRateLimited(error)) throw error;
+      const wait = baseMs * 2 ** attempt * (1 + Math.random() / 2);
+      await new Promise((resolve) => setTimeout(resolve, wait));
+    }
+  }
+}
+
+export async function readPage(title) {
   try {
-    const { stdout } = await execFileAsync("cosense", ["readPage", pageUrl(title)], { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 });
-    const page = JSON.parse(stdout);
-    return {
-      exists: page.persistent === true,
-      persistent: page.persistent === true,
-      title: page.title,
-      text: Array.isArray(page.lines) ? page.lines.map((line) => line.text).join("\n") : null,
-    };
+    const { stdout } = await withRateLimitRetry(() => execFileAsync("cosense", ["readPage", pageUrl(title)], { encoding: "utf8", maxBuffer: 20 * 1024 * 1024 }));
+    return JSON.parse(stdout);
   } catch (error) {
     throw new Error(`Could not check existing page ${title} through cosense CLI: ${error.message}`);
   }
+}
+
+export async function getPageState(title) {
+  const page = await readPage(title);
+  return {
+    exists: page.persistent === true,
+    persistent: page.persistent === true,
+    title: page.title,
+    text: Array.isArray(page.lines) ? page.lines.map((line) => line.text).join("\n") : null,
+  };
 }
 
 export function pageMatchesArticle(article, state) {
