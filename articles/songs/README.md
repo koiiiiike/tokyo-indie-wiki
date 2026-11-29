@@ -16,7 +16,6 @@ articles/songs/
 ## 既存記事の例外と未達項目
 
 - [Homecomingsの索引](homecomings/README.md)にある共同名義9曲は、管理者の明示的な依頼により公式映像未確認のまま作成された既存の例外である。他の楽曲へ自動適用しない。
-- [シャムキャッツの索引](sham-cats/README.md)にあるMODELSとLAY DOWNは、記事は存在するが公式YouTube直接URLが未確認である。記事の存在と不足事項を分けて記載し、既存本文と照合記録を保存する。
 
 ## 正本と共同名義
 

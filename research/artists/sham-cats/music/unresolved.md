@@ -6,5 +6,6 @@
 4. 曲別の演奏者、サポート、ゲスト（帯、ブックレット、盤面の確認待ち）
 5. 曲別の作詞、作曲、編曲、制作クレジット（公開商品データで確認できない範囲は現物確認待ち）
 6. 公式チャンネルの現行Videos一覧で確認できるMV・PV・公式リリックビデオは21件を索引化済み。`LAY DOWN`と初期P-VINE期の一部は同時代の公開記事で実在を確認したが、現行YouTube URLまたは投稿主体を確認できないため、個別のURL復元は継続課題
+   - 2026-11-29：`AFTER HOURS`、`MODELS`、`GIRL AT THE BUS STOP`、`LAY DOWN`は、P-VINE CHANNELが2020-10-09に再掲載した現行URLを確認した（旧投稿はアカウントの不具合で削除と説明）。`MODELS`と`GIRL AT THE BUS STOP`は公開時記事のリリック表記と再掲載版の「Official Music Video」表記が異なり、映像内容は未視聴。P-VINE CHANNELには索引外の「なんだかやれそう」`-G45UvciB3k`、「本当の人」`uLeApXZsYEU`、「No.5」`TD5nAh52Huw`の「Official Music Video」も掲載されており、採否は未判定。
 7. ジャケット参照先24件を記録済み。初期作品等7作品は独立した参照画像が未発見で、画像本体は未保存。全件とも公開利用許諾は未確認
 8. We were dinosaur in 2012の初回頒布日、現物画像、完全なクレジット
