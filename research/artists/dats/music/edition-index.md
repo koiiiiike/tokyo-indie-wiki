@@ -10,8 +10,8 @@
 | Digital Analog Translation System | `dats-cd-2disc` | 2018-06-20 | 2CD | SME Records | SECL-2296〜2297 | 原曲盤+リミックス盤 | 公式画像参照 | verified | [作品](releases/digital-analog-translation-system.md) |
 | オドラサレテル | `odorasareteru-digital` | 2019-05-22 | 配信 | Sony Music Labels | SECL02436B00Z | 未確認 | OTOTOY掲載 | verified | [作品](releases/odorasareteru.md) |
 | オドラサレテル | `odorasareteru-cd` | 2019-05-22 | CD | Sony Music Labels | SCER-2436 | 配信版との同一性未確認 | 未確認 | verified | [作品](releases/odorasareteru.md) |
-| Game Over | `game-over-digital` | 2019-10-11 | 配信 | Sony Music Labels | SEXX01881B00Z | 未確認 | OTOTOY掲載 | verified | [作品](releases/game-over.md) |
-| Game Over | `game-over-cd` | 2019-11-27 | CD | Sony Music Labels | 未確認 | 配信版との同一性未確認 | 未確認 | verified | [作品](releases/game-over.md) |
+| Game Over | `game-over-digital` | 2019-10-11 | 配信 | Sony Music Labels | SEXX01881B00Z | 3曲（原曲、Instrumental、TV size） | OTOTOY掲載 | verified | [作品](releases/game-over.md) |
+| Game Over | `game-over-cd` | 2019-11-27 | CD | Sony Music Labels | SECL-2459 | 2曲（原曲、MONJOE Remix feat.Pecori）。配信版と収録が異なる | 未確認 | verified | [作品](releases/game-over.md) |
 | Showtime | `showtime-digital` | 2020-07-29 | 配信 | Sony Music Labels | 未確認 | 1曲 | Sony掲載 | verified | [作品](releases/showtime.md) |
 | Sunlight | `sunlight-digital` | 2020-08-26 | 配信 | Sony Music Labels | 未確認 | 1曲 | OTOTOY掲載 | verified | [作品](releases/sunlight.md) |
 | School | `school-digital` | 2020-09-25 | 配信 | Sony Music Labels | SEXX02077B00Z | 8曲 | OTOTOY掲載 | verified | [作品](releases/school.md) |

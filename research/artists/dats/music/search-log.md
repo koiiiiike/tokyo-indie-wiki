@@ -11,3 +11,4 @@
 | 2026-07-18 | Sony Music、Apple Music、Billboard JAPAN、音楽ナタリー、制作会社・制作記録を再照合 | Application等の曲順、物理版2件、公式MV7件、画像掲載元を作品単位で再確認。 | なし |
 | 2026-07-19 | 音楽ナタリー「Memory」MV完成、THINGMEDIA「Game Over」MV | 掲載iframeからYouTube直接URLを確認（Memory：`nTnTiDi2Eg4`、Game Over：`n-N1pmAqKbk`）。 | `source_dats_review_003`、`source_dats_review_005` |
 | 2026-07-19 | 新確定ゲート再レビュー | 正本・個別調査・出典・外部入力・カバレッジを横断照合。23作品・25版・50基準曲・採用映像7件・画像23件を再計数し、カバレッジを作品単位へ正規化、映像索引のURL導線を補った。 | 各索引、coverage.md、intake.md |
+| 2026-11-29 | OTOTOY「Game Over」再確認、国立国会図書館サーチ「Game over」 | 配信版3曲の曲順（原曲、Instrumental、TV size）とCD版2曲（原曲、MONJOE Remix feat.Pecori、SECL-2459）を確認。 | `source_dats_music_010`、`source_dats_music_013` |
