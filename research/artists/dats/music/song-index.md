@@ -55,4 +55,4 @@
 | Skyline | Skyline | 2022-11-30 | Desire | verified | — |
 | Desire | Desire | 2022-12-28 | — | verified | — |
 
-『Game Over』の3曲は曲名未確認のため基準曲数へ含めていない。現物・配信の曲順確認は`unresolved.md`参照。
+『Game Over』の配信版3曲とCD版2曲は、2026-11-29にいずれも「Game Over」のバージョン（Instrumental、TV size、MONJOE Remix feat.Pecori）と確認した。基準曲は「Game Over」1曲のままとし、バージョンは`versions.md`に記録する。

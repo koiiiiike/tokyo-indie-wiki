@@ -11,7 +11,8 @@
 | source_dats_music_007 | OTOTOY Desire | 配信カタログ | https://ototoy.jp/_/default/p/1542778 | 日付、曲順、連続配信最終作 |
 | source_dats_music_008 | OTOTOY DATSカタログ（Message説明） | 配信カタログ | https://ototoy.jp/_/default/p/805288 | CD3曲+DVD、Heart、mabanua Remix |
 | source_dats_music_009 | OTOTOY オドラサレテル | 配信カタログ | https://ototoy.jp/_/default/p/887553 | 日付、品番、4曲 |
-| source_dats_music_010 | OTOTOY Game Over | 配信カタログ | https://ototoy.jp/_/default/p/815228 | 日付、品番、3曲 |
+| source_dats_music_010 | OTOTOY Game Over | 配信カタログ | https://ototoy.jp/_/default/p/815228 | 日付、品番、3曲。2026-11-29再確認：1. Game Over、2. Game Over (Instrumental)、3. Game Over (TV size) |
+| source_dats_music_013 | 国立国会図書館サーチ「Game over」 | 書誌 | https://ndlsearch.ndl.go.jp/books/R100000002-I029994767 | 2026-11-29確認。CD、SECL-2459、Sony Music Labels、2019.11、内容細目(1)Game Over(2)Game Over(MONJOE Remix feat.Pecori) |
 | source_dats_music_011 | Sony Music Showtime告知 | 公式 | https://www.sonymusic.co.jp/artist/dats/info/520610 | 発売日、MV、OSRIN |
 | source_dats_music_012 | OTOTOY School | 配信カタログ | https://ototoy.jp/_/default/p/805288 | School日付・8曲・品番、Sunlight掲載 |
 | source_dats_music_013 | OTOTOY Spotlight | 配信カタログ | https://ototoy.jp/_/default/p/1120806 | 日付、品番、曲順 |

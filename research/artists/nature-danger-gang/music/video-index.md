@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | 生きてる | ミュージックビデオ | music_video | deleted / URL確認済み | 2015-10-02 | https://youtu.be/H0hpLhw1Moc / 音楽ナタリー | [file](videos/ikiteru.md) |
 | 桜おじさん | MV | music_video | private / URL確認済み | 2016-04-08 | https://youtu.be/zZ9sRRpgioY / Qetic、Billboard JAPAN | [file](videos/sakura-ojisan.md) |
-| どぱ | MV | music_video | URL未確認 | 2016-05-06 | Qetic | [file](videos/dopa.md) |
+| どぱ | MV | music_video | available（lute公式チャンネル） | 2016-05-03 | https://www.youtube.com/watch?v=OQOth0-dEwg 、Qetic | [file](videos/dopa.md) |
 
 ## 除外映像
 

@@ -40,3 +40,9 @@
 - 31件の個別作品記録と、それぞれに紐づくレーベル・流通・同時代記事・現物観察の出典を再点検した。曲順、作家、演奏者、音響、アートワーク、画像の各欄に証拠がない場合は、未探索を意味する`unstarted`ではなく、探索済みだが資料未発見の`partial`へ統一した。
 - タワーレコードの曲別データを用いて『AFTER HOURS』の作詞・作曲・編曲を曲ごとに訂正し、『たからじま』の確認できた2曲の作家を追加した。P-VINEとStoryWriterから『TAKE CARE』『Virgin Graffiti』の柏井日向の音響クレジットを追加した。
 - 画像は公式・レーベル・流通・現物写真の掲載元を再確認し、公開利用の許諾は確認できなかった。すべて`unknown`または現物写真の`no`として維持し、調査用参照と公開素材を分離した。
+
+## 2026-11-29：P-VINE期の映像URL再確認
+
+- YouTube検索（「シャムキャッツ MODELS」「シャムキャッツ LAY DOWN」「シャムキャッツ AFTER HOURS Official Music Video」「P-VINE CHANNEL シャムキャッツ」）と各動画ページの説明文・投稿日を確認した。
+- 既存記事の埋込`vHOEFwyDB54`（AFTER HOURS）と`mUat_33SUzo`（GIRL AT THE BUS STOP）は再生不可。他の楽曲記事16件の埋込は再生可能だった（oEmbed応答で確認）。
+- P-VINE CHANNELの再掲載版として、AFTER HOURS`zj9X1pQ4Pw8`、MODELS`TpgHPXoWaeQ`、GIRL AT THE BUS STOP`uUJ3C2dKGRs`、LAY DOWN`6BLK4fcm2_s`を確認した。

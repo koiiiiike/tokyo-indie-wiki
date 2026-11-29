@@ -14,3 +14,4 @@
 | 2026-07-14 | レビュー：2025年先行曲クレジット | OTOTOY配信記事転載 | 「Hell or High Water」の4名の演奏・歌唱担当を確認 | `なし` |
 | 2026-07-19 | URL探索の終了判定 | P-VINE 2017年告知（現行404）、P-VINEアーティストページ、音楽ナタリー、公式YouTubeチャンネル、Google/YouTube検索 | トーラス、分からなくなる前にについて公式YouTube直接URLを確認できず。分からなくなる前にはナタリーが動画を現在非公開と明記。5経路の照合に達したため、ユーザー指定の上限により追加探索を停止 | `なし` |
 | 2026-07-19 | 新確定ゲート再レビュー | 全索引、個別作品・楽曲・映像記録、外部入力ZIP内の`summary.md`・`releases.json`・`track_instances.json`・`works.json` | 9作品・15版・49基準曲・採用映像2件・画像10件を再計数。入力11レコードを9作品＋LP版候補＋ツアー特典候補に、60件を延べ収録に、49件を楽曲索引49行に対応づけた。 | `gpt-yyg-20260711` |
+| 2026-11-29 | 未確認映像URLの再調査 | YouTube検索（「吉田ヨウヘイgroup 分からなくなる前に」「吉田ヨウヘイgroup トーラス」「吉田ヨウヘイgroup トーラス MV」「Yoshida Yohei Group Torus」「吉田ヨウヘイgroup「トーラス」」「P-VINE 吉田ヨウヘイgroup Official Music Video」）、Web検索、Wayback Machine | 分からなくなる前に：`um3FT9WK1qo`を確認。トーラス：見つからない。索引外のP-VINE再掲載MV3件と「霧のように」PVを発見し、`unresolved.md`へ記録 | `なし` |
