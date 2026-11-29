@@ -4,7 +4,7 @@
 
 | 楽曲 | 使用表記 | 映像種別 | 状態 | 公式性・判定根拠 | 個別調査 |
 |---|---|---|---|---|---|
-| 分からなくなる前に | ミュージックビデオ | `music_video` | `available`（公開時点） | 音楽ナタリーが2017-01-20にYouTube公開を報じた。公式ニュース・動画の現在の直接URLは未取得 | [videos/wakaranakunaru-mae-ni.md](videos/wakaranakunaru-mae-ni.md) |
+| 分からなくなる前に | ミュージックビデオ | `music_video` | `available`（公開時点） | 音楽ナタリーが2017-01-20にYouTube公開を報じた。2026-11-29にバンドのチャンネルの`um3FT9WK1qo`（2017-01-10投稿、撮影・編集：reddam）を確認 | [videos/wakaranakunaru-mae-ni.md](videos/wakaranakunaru-mae-ni.md) |
 | トーラス | MV | `music_video` | `available` | P-VINEが2017-11-13の公式ニュースで「トーラス」MV公開と告知。Art Track、Official Audio、ライブ映像ではない | [videos/torus.md](videos/torus.md) |
 
 ## 除外・未発見
