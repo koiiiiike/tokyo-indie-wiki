@@ -2,7 +2,7 @@
 
 | 楽曲 | 使用表記 | 映像種別 | 状態 | YouTube URL | 公式性・判定根拠 | 個別調査 |
 |---|---|---|---|---|---|---|
-| お盆 | MV | `music_video` | `unknown` | 未確認 | ROSE公式告知がMV公開を明記。追加調査でも直接URLは未確認。 | [調査](videos/obon.md) |
+| お盆 | MV | `music_video` | `available` | https://www.youtube.com/watch?v=H5S0n4Rqxpw | ROSE公式告知がMV公開を明記。2026-11-29にROSE RECORDSチャンネルの投稿を確認（編集：VIDEOTAPEMUSIC）。 | [調査](videos/obon.md) |
 | ブルーベリーガム | Official Video | `music_video` | `verified` | https://www.youtube.com/watch?v=v6Bl1a6KmEM | 音楽ナタリー埋込の公式YouTube動画 | [調査](videos/blueberry-gum.md) |
 | 明日泥棒 | Official Music Video | `music_video` | `verified` | https://www.youtube.com/watch?v=o0JRPy47hMg | 音楽ナタリー埋込の公式YouTube動画 | [調査](videos/ashita-dorobo.md) |
 | 夏風デート | Official Music Video | `music_video` | `verified` | https://www.youtube.com/watch?v=rop1shCVKXc | 音楽ナタリー埋込の公式YouTube動画 | [調査](videos/natsukaze-date.md) |
