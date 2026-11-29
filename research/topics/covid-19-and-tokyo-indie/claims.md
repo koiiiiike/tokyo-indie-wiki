@@ -7,7 +7,7 @@
 
 | 状態 | 件数 |
 |---|---:|
-| verified | 23 |
+| verified | 24 |
 | provisional | 0 |
 | unverified | 0 |
 | conflicted | 2 |
@@ -42,3 +42,4 @@
 | claim_0023 | 公演 | ceroは2011年5月14日、仙台の支援イベントNO MUSIC! NO SENDAI! NO MIYAGI!に出演した。 | `verified` | [震災記事の主張台帳](../great-east-japan-earthquake-and-tokyo-indie/claims.md) claim_0016 |  | 2026-11-29 | 既存記録の確認内容を参照。2020年の仙台公演に代わる配信（claim_0014）との対比に使う。 |
 | claim_0024 | 公演 | 来来来チームは2022年9月4日、下北沢LIVE HAUSで『YOU』の発売記念公演を行った。 | `verified` | [来来来チーム調査記録](../../artists/rairairai-team/overview.md) source_rrr_009 |  | 2026-11-29 | 既存記録の確認内容を参照。 |
 | claim_0025 | 制作 | ミツメは2022年2月26日、大手町三井ホールで観客の前でレコーディングを行い、その音源を同年8月3日に『mitsume Live "Recording"』として発売した。 | `verified` | source_0018 |  | 2026-11-29 | 公式告知にコロナへの言及はない。コロナ期との関係は書かない。 |
+| claim_0026 | 言説 | 音楽ナタリーは2020年7月14日の寄稿特集の導入文で、シャムキャッツを2010年代の東京インディーロックシーンを語るうえで欠かせないバンドと位置づけた。 | `verified` | source_0020 |  | 2026-11-29 | 媒体の評価として書く。解散報道（source_0019）の本文にはない。 |
