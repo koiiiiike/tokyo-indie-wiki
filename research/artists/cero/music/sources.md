@@ -1,6 +1,6 @@
 # cero 音源調査出典索引
 
-- 最終更新日：2026-07-19
+- 最終更新日：2026-11-29
 
 アーティスト全般の既存出典は[アーティスト直下の出典索引](../sources.md)を移行元として保存する。この索引には、作品・版・楽曲調査で今回直接参照した資料を記録する。
 
@@ -29,3 +29,12 @@
 - URL：`https://kakubarhythm.com/news/cero/page/19`
 - 種別：`official`
 - 直接確認：12インチ盤の発売日、収録曲、KEITA SANO remixの制作・音響クレジット。
+
+### source_cero_music_004
+
+- 題名：Summer Soul [12inch Analog]
+- 公開者：cero official web site
+- URL：`https://cero-web.jp/discography/summer-soul-12inch-analog/`
+- 種別：`official`
+- 確認日：2026-11-29
+- 直接確認：発売日2015-12-16、VINYL。SIDE A.に「Summer Soul（Original）」、SIDE B.に「Summer Soul（OMSB REMIX）Produced by OMSB」を掲載。

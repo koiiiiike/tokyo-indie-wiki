@@ -41,6 +41,10 @@
 - 2025-10-08 `Stand By Me feat. 角銅真実（cover）`
 - 2026-04-18 `踊るノアール`
 
+## 2026-11-29 再確認
+
+- `Summer Soul [12inch Analog]`の面割りを、cero公式ディスコグラフィー（source_cero_music_004）とKAKUBARHYTHM作品ページ（source_cero_music_002）で再確認した。両資料とも2面に各1曲（Original、OMSB Remix）を掲載する。面表記は前者がSIDE A／B、後者がA／AAで異なるため両方を記録した。
+
 ## 制約
 
 - KAKUBARHYTHM YouTubeチャンネルの全動画API取得は未実施。公式VIDEO一覧とcero official channel公開フィードでは、2020年以降の未採用MV/PV/lyric videoは未発見。
