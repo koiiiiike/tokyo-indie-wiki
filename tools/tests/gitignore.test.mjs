@@ -28,7 +28,7 @@ test('Git sees new shared paths while local data and runtime files remain ignore
   const local = [
     'fromGPT/README.md', 'fromGPT/packages/raw.zip', 'exports/README.md',
     'exports/cosense/article.txt', 'publishing/README.md', 'publishing/cosense/manifest.json',
-    'bk/README.md', '.claude/settings.local.json', '.local/maintenance/result.json', '.cosense-browser-profile/Default/Preferences',
+    'bk/README.md', '.claude/settings.local.json', '.claude/worktrees/example/README.md', '.local/maintenance/result.json', '.cosense-browser-profile/Default/Preferences',
     'research/legacy/README.md', 'editorial/release-progress.md', 'editorial/release-workflow.md',
     'node_modules/example/index.js', 'tools/node_modules/example/index.js',
     '.env', '.env.production', 'tools/.env.local', '.DS_Store', 'research/.DS_Store',

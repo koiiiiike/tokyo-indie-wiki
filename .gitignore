@@ -15,6 +15,9 @@
 # Personal Claude Code settings; the shared .claude/settings.json stays visible.
 /.claude/settings.local.json
 
+# Working copies of other branches created by Claude Code.
+/.claude/worktrees/
+
 # Runtime data and editor/OS metadata, even inside public directories.
 node_modules/
 .DS_Store
