@@ -10,6 +10,7 @@
 - `NO MUSIC! NO SENDAI! NO MIYAGI!`
 - `cero×田我流 東日本大震災チャリティライブ`
 
+- `NHK紅白歌合戦と東京インディー`
 - `新型コロナウイルス感染症と東京インディー`
 - `SaveOurSpace`
 - `toe`
