@@ -36,7 +36,7 @@ npm run check
 
 `npm run security:check`は`npm audit --audit-level=moderate`を実行し、開発用を含むロックファイルの依存関係をnpmレジストリの勧告と照合する。Moderate以上の検出または問い合わせ失敗で終了コードが非0になる。ネットワーク接続が必要なため、オフラインの`npm run check`とは別コマンドにする。Node.js本体の脆弱性はnpm auditの対象外なので、[Node.js公式のセキュリティ告知](https://nodejs.org/en/blog/vulnerability)も確認する。
 
-`md2sb@6.0.3`の間接依存に対する修正は`package.json`の`overrides`で管理する。`gyazo-api`の旧`request`は保守されている互換forkの[`@cypress/request@4.0.1`](https://github.com/cypress-io/request)へ置換し、`form-data`の2系・4系と`qs`も修正版へ固定する。旧`request`を残すとその本体のSSRFや、古い`uuid`・`tough-cookie`の指摘が解消しない。Wikiの変換処理は`md2sb`の本文変換APIを使用し、これらのGyazoアップロード機能は使用しない。上流の依存更新後はoverrideの必要性を再確認する。互換性確認では変換結果と回帰テストを比較し、`npm audit fix --force`による旧版への自動変更は行わない。
+`md2sb@6.0.3`の間接依存に対する修正は`package.json`の`overrides`で管理する。`gyazo-api`の旧`request`は保守されている互換forkの[`@cypress/request@4.0.1`](https://github.com/cypress-io/request)へ置換し、`form-data`の2系・4系と`qs`も修正版へ固定する。旧`request`を残すとその本体のSSRFや、古い`uuid`・`tough-cookie`の指摘が解消しない。Wikiの変換処理は`md2sb`の本文変換APIを使用し、これらのGyazoアップロード機能は使用しない。`enex2sb`経由の`htmlparser2@4`が使う`domutils`も、修正版の4系へ固定する。この経路はHTML・ENEXの変換用で、本文変換では読み込まれない。上流の依存更新後はoverrideの必要性を再確認する。互換性確認では変換結果と回帰テストを比較し、`npm audit fix --force`による旧版への自動変更は行わない。
 
 ## 公開操作用のCLI
 
