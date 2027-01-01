@@ -20,7 +20,7 @@ test('Git sees new shared paths while local data and runtime files remain ignore
     '.gitignore', 'README.md', 'AGENTS.md', 'CONTRIBUTING.md', 'LICENSE.md',
     'package.json', 'package-lock.json', '.nvmrc', '.editorconfig', '.gitattributes',
     'tests/example.test.mjs', 'docs/contributing.md', 'new-shared-directory/example.md',
-    '.github/workflows/check.yml', '.claude/settings.json', 'CLAUDE.md', 'articles/events/CLAUDE.md', 'tools/tests/example.test.mjs',
+    '.github/workflows/check.yml', '.claude/settings.json', '.claude/hooks/cloud-setup.sh', 'CLAUDE.md', 'articles/events/CLAUDE.md', 'tools/tests/example.test.mjs',
     'articles/songs/example/song.md', 'templates/music/README.md',
     'research/artists/example/music/search-log.md', 'research/artists/example/music/review.md',
     'editorial/music-research-progress.md', '.env.example', 'tools/.env.example',

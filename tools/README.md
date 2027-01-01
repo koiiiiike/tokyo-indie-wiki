@@ -15,6 +15,15 @@ npm run check
 
 `npm test`は一時的な記事を使い、対象の選別、ページ名重複、記事の増減、再開時の対象更新を検査する。音源調査検査では、対象なし・引数不正が失敗することと、正常な対象の検査結果を確認する。投稿処理のテストでは変換エンジンとCosense CLIを置き換え、別のテストで実際の変換エンジンのタイトル・YouTube埋め込み・本文出力を確認する。実際の通信・投稿は行わない。
 
+### Claude Codeのクラウドセッション
+
+クラウドセッションの開始・再開時に、[準備スクリプト](../.claude/hooks/cloud-setup.sh)が次を自動で行う。起動設定は[.claude/settings.json](../.claude/settings.json)の`SessionStart`に置く。手元のセッションでは何もしない。
+
+- `.nvmrc`の版のNode.jsをnodejs.orgから取得し、チェックサムを照合して`PATH`の先頭に加える。版はスクリプトに書かず、`.nvmrc`の更新に従う。
+- CIと同じ`npm ci --ignore-scripts`で依存関係を準備する。`.nvmrc`、`.npmrc`、`package.json`、`package-lock.json`が前回の成功時から変わっていなければ省略する。
+
+nodejs.orgとregistry.npmjs.orgへの接続が必要。失敗した場合もセッションは続き、原因がClaudeに伝わる。Cosense CLIと認証情報、Git対象外のローカルデータは準備しない。複数のリポジトリを開いたセッションと、claude.aiのプロジェクトのスレッドでは、リポジトリのフックが動かないため手動で準備する。仕様は[公式の案内](https://code.claude.com/docs/en/cloud-environments)を参照する。
+
 ## 文書・索引の検査とCI
 
 `npm run docs:check`は、`.gitignore`に従って公開対象のMarkdownを読み取り、次を確認する。新しい共有フォルダも自動的に対象にし、子フォルダの`.gitignore`も適用する。Git初期化前でも実行できる。

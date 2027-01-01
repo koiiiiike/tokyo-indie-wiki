@@ -31,7 +31,7 @@
 ├── LICENSE.md      ライセンスの適用範囲・第三者の権利
 ├── AGENTS.md       AI支援で作業するときの指示
 ├── CLAUDE.md       Claude Code向けにAGENTS.mdを読み込む入口
-├── .claude/        Claude Codeの共有権限設定
+├── .claude/        Claude Codeの共有設定・クラウド環境の自動準備
 ├── .nvmrc          推奨Node.js版
 ├── .npmrc          Node.js対応範囲のインストール時検査
 ├── package.json
