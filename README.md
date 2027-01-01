@@ -59,7 +59,7 @@ Gitには、共同編集に必要な記事、調査記録、規約、テンプ�
 
 ## 手元で確認する
 
-リポジトリのルートで次を実行します。Node.jsとnpm、テスト用のGitが必要です。推奨Node.js版は[.nvmrc](.nvmrc)の24.22.2で、対応範囲は22系の22.23.4以降と24系の24.22.2以降です。各系列の最新パッチ版を使用してください。依存パッケージはロックファイルに合わせて準備します。
+リポジトリのルートで次を実行します。Node.jsとnpm、テスト用のGitが必要です。推奨Node.js版は[.nvmrc](.nvmrc)の26.15.1で、対応範囲は24系の24.24.0以降と26系の26.15.1以降です。各系列の最新パッチ版を使用してください。依存パッケージはロックファイルに合わせて準備します。
 
 ```sh
 npm ci --ignore-scripts
@@ -69,7 +69,7 @@ npm run security:check
 
 `npm run check`は、公開対象Markdownのファイルリンク、記事のH1・ページ名重複、記事索引の参照漏れ・作品・楽曲索引の件数と、ツールの回帰テストを実行します。文書だけの確認は`npm run docs:check`、回帰テストだけなら`npm test`を使います。出典の妥当性や記事内容は別途確認します。
 
-`npm run security:check`はnpmレジストリへ問い合わせ、依存パッケージにModerate以上の既知の脆弱性があれば失敗します。依存関係の準備後は、文書検査と回帰テストをオフラインで実行できます。[CI](.github/workflows/check.yml)もNode.js 22・24の最新パッチ版でこれらの検査を実行します。Cosenseの認証・通信・投稿は行いません。
+`npm run security:check`はnpmレジストリへ問い合わせ、依存パッケージにModerate以上の既知の脆弱性があれば失敗します。依存関係の準備後は、文書検査と回帰テストをオフラインで実行できます。[CI](.github/workflows/check.yml)もNode.js 24・26の最新パッチ版でこれらの検査を実行します。Cosenseの認証・通信・投稿は行いません。
 
 既存の作品・楽曲調査一式を変更する場合は、対象アーティストの形式検査も行います。例えばシャムキャッツの調査を変更する場合は次を使います。
 
@@ -79,7 +79,7 @@ npm run music:check -- --artist sham-cats
 
 新規対象への資料の部分提供には、調査一式や空の台帳を用意する必要はありません。検査範囲と例外は[参加方法](CONTRIBUTING.md)と[ツールの案内](tools/README.md)を参照してください。
 
-管理者がCosenseへ投稿するときは、対応範囲のNode.js 24系と別途導入する`@helpfeel/cosense-cli`が必要です。通常のPR参加にはCLIや認証は不要です。管理者の操作は[Cosense公開手順](editorial/cosense-publishing.md)を参照してください。
+管理者がCosenseへ投稿するときは、対応範囲のNode.jsと別途導入する`@helpfeel/cosense-cli`が必要です。通常のPR参加にはCLIや認証は不要です。管理者の操作は[Cosense公開手順](editorial/cosense-publishing.md)を参照してください。
 
 ## ライセンス
 
