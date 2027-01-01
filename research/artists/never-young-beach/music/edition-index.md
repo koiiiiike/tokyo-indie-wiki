@@ -6,7 +6,7 @@
 | YASHINOKI HOUSE | nyb-yashinoki-cd-2015 | 2015-05-13 | CD | Roman Label / Bayon Production | ROMAN-002 | 基準版 | 表ジャケット確認 | `verified` | [releases/yashinoki-house.md](releases/yashinoki-house.md) |
 | YASHINOKI HOUSE | nyb-yashinoki-lp-2016 | 2016-01-15 | 12inch Vinyl | Roman Label / Bayon Production | ROMAN-004 | `Pink Jungle House (NEW)`を追加した10曲 | 表ジャケット確認 | `verified` | [releases/yashinoki-house.md](releases/yashinoki-house.md) |
 | YASHINOKI HOUSE | nyb-yashinoki-lp-2024 | 2024-04-14発表 | 12inch Vinyl再発 | Roman Label / Bayon Production | 未確認 | 2016年LP相当とみられるが現物未確認 | 表ジャケット確認 | `partial` | [releases/yashinoki-house.md](releases/yashinoki-house.md) |
-| あまり行かない喫茶店で | nyb-amari-7-2015 | 2015-06-26 | 7inch Vinyl | 雷音レコード | RHION-10 | B面は`散歩日和に布団がぱたぱたと`シングルバージョン | 表ジャケット確認 | `verified` | [releases/amari-ikanai-kissaten-de.md](releases/amari-ikanai-kissaten-de.md) |
+| あまり行かない喫茶店で | nyb-amari-7-2015 | 2015-07-03 | 7inch Vinyl | 雷音レコード | RHION-10 | B面は`散歩日和に布団がぱたぱたと`シングルバージョン | 表ジャケット確認 | `verified` | [releases/amari-ikanai-kissaten-de.md](releases/amari-ikanai-kissaten-de.md) |
 | fam fam | nyb-famfam-cd-2016 | 2016-06-08 | CD | Roman Label / Bayon Production | ROMAN-005 | 基準版 | 表ジャケット確認 | `verified` | [releases/fam-fam.md](releases/fam-fam.md) |
 | fam fam | nyb-famfam-lp-2016 | 2016-10-08 | 12inch Vinyl | Roman Label / HMV record shop | HRLP044 / ROMAN-008 | CD同内容 | 表ジャケット確認 | `verified` | [releases/fam-fam.md](releases/fam-fam.md) |
 | fam fam | nyb-famfam-cassette-2016 | 2016-10-08 | Cassette Tape | Roman Label / HMV record shop | HRCT002 | CD同内容 | 表ジャケット確認 | `verified` | [releases/fam-fam.md](releases/fam-fam.md) |
