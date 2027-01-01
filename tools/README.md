@@ -30,7 +30,7 @@ npm run check
 
 調査記録からGit対象外の入力原本を指すリンクは来歴として件数を表示し、原本のないcloneでも検査できるようにする。他の文書からGit対象外へのファイルリンクはエラーとする。適用先を基準に書かれたイベント調査テンプレートの3リンクは、対応する元テンプレートの実在を確認する。これらの対応は`document-checks.mjs`に記載している。
 
-`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 24・26で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。mainへの記事の変更は別の[Cosense同期](../.github/workflows/cosense-sync.yml)が反映する。検査のworkflowのトークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
+`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 24・26で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。検査名は`Check (Node 24)`・`Check (Node 26)`で、mainのルールセットの必須チェックに登録している。系列を追加・削除するときはルールセットも更新する。mainへの記事の変更は別の[Cosense同期](../.github/workflows/cosense-sync.yml)が反映する。検査のworkflowのトークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
 
 ## 依存関係の脆弱性検査
 

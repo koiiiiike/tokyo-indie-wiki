@@ -14,13 +14,18 @@ concurrency:
 
 jobs:
   check:
+    # この検査名はmainの必須チェックに登録している。系列を変えるときはルールセットも更新する。
     name: Check (Node ${{ matrix.node }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
-        node: ['^24.24.0', '^26.15.1']
+        include:
+          - node: 24
+            range: '^24.24.0'
+          - node: 26
+            range: '^26.15.1'
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -29,7 +34,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: ${{ matrix.node }}
+          node-version: ${{ matrix.range }}
           check-latest: true
           package-manager-cache: false
       - name: Install dependencies
