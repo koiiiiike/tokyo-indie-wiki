@@ -74,3 +74,110 @@
 - 告知・実施の別：`announced`（開催2日前の保存版）。各出演者の当日の実演は示さない。
 - 組数は表示上の一覧を数えたもので、公式の組数表記ではない。
 
+## source_0005
+- 資料名：[2012年の「下北沢インディーファンクラブ」](https://natalie.mu/music/column/523995)
+- 発行者・運営者：音楽ナタリー（取材・文：松永良平）
+- 資料種別：`other`（回顧記事）
+- 公開日：2023-05-12
+- URL：https://natalie.mu/music/column/523995
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 2012年7月1日（日）、15軒のライブハウス、ライブ104組、DJ7名、昼12時から夜9時過ぎまでの開催。持ち時間は基本30分、小規模会場での入場規制。
+- シャムキャッツがSHELTER、どついたるねんがTHREEの最後に出演。cero、スカートは終盤。ミツメはSHELTERで初出演。
+- あだち麗三郎とMC.sirafuは当時ceroのサポートメンバーで、自身のバンドやユニットの活動も並行し、会場間を移動して演奏した。
+- 第1回は2010-06-27、第2回は2011-06-26、最終開催は2015-09-21・22。カクバリズムの運営と、角張渉、あだち麗三郎、トクマルシューゴ、曽我部恵一の証言。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 実施確認
+- [x] その他：開催範囲、企画の経緯
+### 注意点
+- 告知・実施の別：`held`。開催から約11年後の回顧であり、当日のレポートではない。
+- SHELTERでSAKEROCKやシャムキャッツを2回に分けて観客を入れたとの角張の発言は、どの年の出来事か明示されていないため、2012年回の事実には使わない。
+- 全文はぴあ音楽の転載（https://lp.p.pia.jp/article/news/273340/index.html）で確認した。記事が参照する公式のtimetable.pdfは404。
+
+## source_0006
+- 資料名：[下北沢インディーファンクラブ第1弾で豪華29組を発表](https://natalie.mu/music/news/66525)
+- 発行者・運営者：音楽ナタリー
+- 資料種別：`contemporary_media`
+- 公開日：2012-03-22
+- URL：https://natalie.mu/music/news/66525
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 3回目の開催、2012年7月1日、14会場（CLUB QUE／CLUB251／FEVER／ERA／SHELTER／THREE／BASEMENT BAR／GARDEN／mona records／440／風知空知／MORE／Daisy Bar／ReG）。
+- 第1弾29組。前売4,500円（4月28日発売）、早割3,500円（3月22日18時発売）。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。
+
+## source_0007
+- 資料名：[下北沢インディー祭に前野健太、ECD、シャムキャッツら16組追加](https://ototoy.jp/news/71236)
+- 発行者・運営者：OTOTOY
+- 資料種別：`contemporary_media`
+- 公開日：未確認
+- URL：https://ototoy.jp/news/71236
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 第2弾16組（シャムキャッツ、スカート、前野健太、NRQ、yumboほか）。会場は14か所。
+### この資料が支える区分
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。
+
+## source_0008
+- 資料名：[下北沢インディーファンクラブ第3弾で18アーティスト追加](https://natalie.mu/music/news/69242)
+- 発行者・運営者：音楽ナタリー
+- 資料種別：`contemporary_media`
+- 公開日：2012-05-12
+- URL：https://natalie.mu/music/news/69242
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 第3弾18組（oono yuuki、ホライズン山下宅配便、三輪二郎、uri gagarnほか）。発表済みと合わせて63組。
+### この資料が支える区分
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。
+
+## source_0009
+- 資料名：[＜下北沢インディーファンクラブ2012＞の出演アーティスト第4弾発表！](https://www.cdjournal.com/main/news/news.php?nno=45275)
+- 発行者・運営者：CDJournal
+- 資料種別：`contemporary_media`
+- 公開日：2012-06-08
+- URL：https://www.cdjournal.com/main/news/news.php?nno=45275
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 第4弾35組（ライブ30組、DJ5組）。無印良品下北沢店の会場追加。開場11時、開演12時。
+- 発表済み出演者の一覧（ライブ93組、DJ5組、and more）。
+### この資料が支える区分
+- [x] 開催日・会場
+- [x] 出演予定
+### 注意点
+- 告知・実施の別：`announced`。最終の104組・7名より11組・2名少ない。
+
+## source_0010
+- 資料名：[Shimokitazawa Indie Fanclub 2012](https://www.timeout.com/tokyo/music/shimokitazawa-indie-fanclub-2012)
+- 発行者・運営者：Time Out Tokyo
+- 資料種別：`contemporary_media`
+- 公開日：未確認（ページ表示は2015-07-22、本文は2012-06-08時点の出演者を記載）
+- URL：https://www.timeout.com/tokyo/music/shimokitazawa-indie-fanclub-2012
+- アーカイブURL：未確認
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：Shimokitazawa Indie Fanclub 2012
+### 直接確認できる内容
+- 3回目、7月1日、15会場、120組以上。開場11時、開演12時30分。
+### この資料が支える区分
+- [x] 開催日・会場
+### 注意点
+- 告知・実施の別：`announced`。
+- 日本語版（https://www.timeout.jp/tokyo/ja/音楽/下北沢インディーファンクラブ-2012）は14会場、開演12時30分と記す。組数はsource_0005の104組・7名と異なる。

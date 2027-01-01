@@ -37,6 +37,7 @@ editions/
 - [RAW LIFE 2005](raw-life/2005.md)
 - [RAW LIFE 2006 AT SHINKIBA](raw-life/2006.md)
 - [Shimokitazawa Indie Fanclub 2011](shimokitazawa-indie-fanclub/2011.md)
+- [Shimokitazawa Indie Fanclub 2012](shimokitazawa-indie-fanclub/2012.md)
 - [TOKYO NEW WAVE 2010 presents GO BACK TO SHINJUKU](tokyo-new-wave-2010/go-back-to-shinjuku.md)
 - [TOKYO NEW WAVE 2010 vol.1](tokyo-new-wave-2010/vol-1.md)
 - [TOKYO NEW WAVE 2010 vol.2](tokyo-new-wave-2010/vol-2.md)
