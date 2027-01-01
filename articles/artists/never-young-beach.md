@@ -93,7 +93,7 @@ COLORwebは2015年のインタビューでnever young beachをインディー・
 ### シングル
 
 - [あまり行かない喫茶店で]
-  - 2015年6月26日
+  - 2015年7月3日
   - 7インチ
 - [夏のドキドキ / 夢で逢えたら]
   - 2016年8月31日
@@ -141,6 +141,7 @@ COLORwebは2015年のインタビューでnever young beachをインディー・
 - [安部勇磨インタビュー 天気が良ければ、わりとそれでいい](https://magazine.tunecore.co.jp/stories/164/)（2026年7月3日閲覧）
 - [YASHINOKI HOUSEとfam famのアナログ12インチ盤再発](https://neveryoungbeach.jp/news/515/)（2026年7月3日閲覧）
 - [never young beach アーカイブ](https://bayon-p.com/release_category/never-young-beach)（2026年7月5日閲覧）
+- [雷音レコード](http://rhion.jp/)（2027年1月1日閲覧）
 - [never young beach ディスコグラフィー](https://www.jvcmusic.co.jp/-/Discographylist/A025651.html)（2026年7月5日閲覧）
 - [never young beachから松島皓が脱退](https://natalie.mu/music/news/289579)（2026年7月3日閲覧）
 - [never young beachからギター・阿南智史の脱退が発表](https://qetic.jp/music/neveryoungbeach-211115/416921/)（2026年7月3日閲覧）

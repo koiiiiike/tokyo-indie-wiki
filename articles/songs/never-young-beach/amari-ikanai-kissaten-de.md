@@ -2,7 +2,7 @@
 
 [https://www.youtube.com/watch?v=62R6acSJZ3M]
 
-あまり行かない喫茶店では、[never young beach]の楽曲。2015年5月13日発売の[YASHINOKI HOUSE]に収録され、同年6月26日には7インチ・シングルとしても発売された。
+あまり行かない喫茶店では、[never young beach]の楽曲。2015年5月13日発売の[YASHINOKI HOUSE]に収録され、同年7月3日には7インチ・シングルとしても発売された。
 
 ## 初出
 
@@ -18,3 +18,4 @@
 
 - [あまり行かない喫茶店で (official video)](https://www.youtube.com/watch?v=62R6acSJZ3M)
 - [YASHINOKI HOUSE](https://bayon-p.com/release/141)
+- [雷音レコード](http://rhion.jp/)（2027年1月1日閲覧）

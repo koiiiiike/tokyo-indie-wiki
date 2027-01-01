@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|
 | 2014年 | HOUSE MUSICS | 自主制作盤 | 自主制作、100枚限定との略歴 | `confirmed` | `partial` |
 | 2015-05-13 | YASHINOKI HOUSE | 1st Album | Roman Label / Bayon Production `ROMAN-002` | `confirmed` | `verified` |
-| 2015-06-26 | あまり行かない喫茶店で | 7inch Single | 雷音レコード `RHION-10` | `confirmed` | `verified` |
+| 2015-07-03 | あまり行かない喫茶店で | 7inch Single | 雷音レコード `RHION-10` | `confirmed` | `verified` |
 | 2016-06-08 | fam fam | 2nd Album | Roman Label / Bayon Production `ROMAN-005` | `confirmed` | `verified` |
 | 2016-08-31 | 夏のドキドキ / 夢で逢えたら | 7inch Single | Roman Label | `confirmed` | `partial` |
 | 2017-06-21 | SURELY / 気持ちいい風が吹いたんです | 7inch Single | Roman Label | `confirmed` | `partial` |

@@ -1,7 +1,7 @@
 # never young beach：音源調査の出典
 
 - アーティストID：`artist_0007`
-- 最終更新日：2026-07-13
+- 最終更新日：2027-01-01
 
 この索引は`music/`以下で使用する資料の入口である。各作品・映像の個別URLと主張への対応は、各個別調査ファイルおよび索引表にも記録する。アーティスト全体の既存出典索引は`../sources.md`を参照する。
 
@@ -21,6 +21,7 @@
 | `source_nyb_music_010` | `ありがとう` | Bayon Production | https://bayon-p.com/release/1995 | LP版の書誌、曲順、参加者 |
 | `source_nyb_music_011` | `だよ` | never young beach | https://neveryoungbeach.jp/news/664/ | 発売日、配信形態、制作・参加者・アートワークのクレジット |
 | `source_nyb_music_012` | `愛の星屑を` | never young beach | https://neveryoungbeach.jp/news/677/ | 発売日、配信形態、制作・参加者・アートワークのクレジット |
+| `source_nyb_music_014` | 雷音レコード | 雷音レコード | http://rhion.jp/ | `あまり行かない喫茶店で`の品番、発売延期の告知、2015年7月3日の発売日 |
 
 ## 映像資料
 

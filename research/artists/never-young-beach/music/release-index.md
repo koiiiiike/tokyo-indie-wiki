@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|---|---|---|
 | 2014年 | HOUSE MUSICS | 自主制作盤 | `confirmed` | `partial` | `partial` | `verified` | `partial` | [releases/house-musics.md](releases/house-musics.md) |
 | 2015-05-13 | YASHINOKI HOUSE | アルバム | `confirmed` | `verified` | `partial` | `verified` | `verified` | [releases/yashinoki-house.md](releases/yashinoki-house.md) |
-| 2015-06-26 | あまり行かない喫茶店で | 7inchシングル | `confirmed` | `verified` | `partial` | `verified` | `verified` | [releases/amari-ikanai-kissaten-de.md](releases/amari-ikanai-kissaten-de.md) |
+| 2015-07-03 | あまり行かない喫茶店で | 7inchシングル | `confirmed` | `verified` | `partial` | `verified` | `verified` | [releases/amari-ikanai-kissaten-de.md](releases/amari-ikanai-kissaten-de.md) |
 | 2016-06-08 | fam fam | アルバム | `confirmed` | `verified` | `partial` | `verified` | `verified` | [releases/fam-fam.md](releases/fam-fam.md) |
 | 2016-08-31 | 夏のドキドキ / 夢で逢えたら | 7inchシングル | `confirmed` | `verified` | `partial` | `verified` | `verified` | [releases/natsu-no-dokidoki.md](releases/natsu-no-dokidoki.md) |
 | 2017-03-22 | WHERE, WHO, WHAT IS PETROLZ? | 参加作品 | `confirmed` | `partial` | `partial` | `not_applicable` | `partial` | [releases/where-who-what-is-petrolz.md](releases/where-who-what-is-petrolz.md) |
