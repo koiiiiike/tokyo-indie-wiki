@@ -10,7 +10,7 @@
 
 ## 実行環境と対象
 
-通常の検査・変換の対応範囲はNode.js 22系の22.23.4以降と24系の24.22.2以降で、各系列の最新パッチ版を使用する。推奨版は[.nvmrc](../.nvmrc)の24.22.2。公開ツールの基準CLIは[HelpfeelのCosense CLI](https://github.com/helpfeel/cosense-cli)の`@helpfeel/cosense-cli@1.14.2`で、CLI自身はNode.js 24以上を要求する。このプロジェクトの公開操作には対応範囲のNode.js 24系を使用する。
+通常の検査・変換の対応範囲はNode.js 24系の24.24.0以降と26系の26.15.1以降で、各系列の最新パッチ版を使用する。推奨版は[.nvmrc](../.nvmrc)の26.15.1。公開ツールの基準CLIは[HelpfeelのCosense CLI](https://github.com/helpfeel/cosense-cli)の`@helpfeel/cosense-cli@1.14.2`で、CLI自身はNode.js 24以上を要求する。このプロジェクトの公開操作には対応範囲のNode.jsを使用する。
 
 ```sh
 npm ci

@@ -6,7 +6,7 @@ MarkdownからCosense記法への変換、記事検査、出力確認に使用�
 
 ## 実行環境
 
-検査・変換・テストはNode.jsとnpmを使用する。推奨版は[.nvmrc](../.nvmrc)の24.22.2。対応範囲は`package.json`の`engines.node`を正本とし、22系の22.23.4以降と24系の24.22.2以降を使用する。各系列の最新パッチ版へ更新する。`.npmrc`の`engine-strict=true`により、対応範囲外のNode.jsでのインストールは停止する。nvmを使用する場合はルートで`nvm install`、`nvm use`により推奨版を選択できる。テストではGitの除外設定も一時リポジトリで検証するため、Gitを使用できる環境が必要。
+検査・変換・テストはNode.jsとnpmを使用する。推奨版は[.nvmrc](../.nvmrc)の26.15.1。対応範囲は`package.json`の`engines.node`を正本とし、24系の24.24.0以降と26系の26.15.1以降を使用する。各系列の最新パッチ版へ更新する。`.npmrc`の`engine-strict=true`により、対応範囲外のNode.jsでのインストールは停止する。nvmを使用する場合はルートで`nvm install`、`nvm use`により推奨版を選択できる。テストではGitの除外設定も一時リポジトリで検証するため、Gitを使用できる環境が必要。
 
 ```sh
 npm ci
@@ -30,7 +30,7 @@ npm run check
 
 調査記録からGit対象外の入力原本を指すリンクは来歴として件数を表示し、原本のないcloneでも検査できるようにする。他の文書からGit対象外へのファイルリンクはエラーとする。適用先を基準に書かれたイベント調査テンプレートの3リンクは、対応する元テンプレートの実在を確認する。これらの対応は`document-checks.mjs`に記載している。
 
-`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 22・24で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。mainへの記事の変更は別の[Cosense同期](../.github/workflows/cosense-sync.yml)が反映する。検査のworkflowのトークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
+`npm run check`は文書検査と`npm test`を続けて実行する。[GitHub Actions](../.github/workflows/check.yml)はpush・PR・手動実行を対象に、Node.js 24・26で`npm ci --ignore-scripts`、依存関係の脆弱性検査、文書検査、回帰テストを実行する。Node.jsは最低修正版を満たす範囲を指定し、`check-latest: true`で各系列の最新パッチ版を取得する。mainへの記事の変更は別の[Cosense同期](../.github/workflows/cosense-sync.yml)が反映する。検査のworkflowのトークン権限は`contents: read`に限定し、checkoutの資格情報を残さない。Actionは確認したリリースのコミットSHAで固定している。管理者の作業台帳の状態や音源調査一式の完成を、通常のPRの合否へ適用しない。Actionsの定義は[GitHub公式の構文](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax)も参照する。
 
 ## 依存関係の脆弱性検査
 
@@ -40,7 +40,7 @@ npm run check
 
 ## 公開操作用のCLI
 
-管理者の公開操作には、別途[HelpfeelのCosense CLI](https://github.com/helpfeel/cosense-cli)を使用する。基準版は`@helpfeel/cosense-cli@1.14.2`で、CLI自身がNode.js 24以上を要求する。このプロジェクトでは対応範囲のNode.js 24系で次を実行する。
+管理者の公開操作には、別途[HelpfeelのCosense CLI](https://github.com/helpfeel/cosense-cli)を使用する。基準版は`@helpfeel/cosense-cli@1.14.2`で、CLI自身がNode.js 24以上を要求する。このプロジェクトでは対応範囲のNode.jsで次を実行する。
 
 ```sh
 npm install -g @helpfeel/cosense-cli@1.14.2
