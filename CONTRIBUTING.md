@@ -35,7 +35,7 @@
 
 ## PRの自動検査
 
-Node.jsは[.nvmrc](.nvmrc)の24.22.2を推奨します。22系は22.23.4以降、24系は24.22.2以降に対応し、各系列の最新パッチ版を使用します。依存関係を準備し、GitHub Actionsと同じ検査を手元で実行できます。
+Node.jsは[.nvmrc](.nvmrc)の26.15.1を推奨します。24系は24.24.0以降、26系は26.15.1以降に対応し、各系列の最新パッチ版を使用します。依存関係を準備し、GitHub Actionsと同じ検査を手元で実行できます。
 
 ```sh
 npm ci --ignore-scripts
@@ -45,7 +45,7 @@ npm run security:check
 
 文書だけを確認する場合は`npm run docs:check`を使います。公開Markdownのファイルリンク、ページ名の重複、記事の内部リンクと[内部リンク一覧](editorial/internal-links.md)の照合、記事索引からの参照漏れと作品・楽曲索引の記載件数を検査します。根拠資料の妥当性、Wiki記法の未作成ページ、管理者の作業キューや完了状態は自動判定しません。
 
-CIはNode.js 22・24の最新パッチ版で動きます。`npm run security:check`はnpmレジストリへ問い合わせ、Moderate以上の既知の脆弱性があれば失敗します。`npm run check`はオフラインで実行できます。Cosenseへの通信・投稿は行いません。資料の部分提供に音源調査一式の作成は要求せず、`music:check`の全件実行をPRの必須工程にはしません。テストと検査の詳細は[ツールの案内](tools/README.md)を参照してください。
+CIはNode.js 24・26の最新パッチ版で動きます。`npm run security:check`はnpmレジストリへ問い合わせ、Moderate以上の既知の脆弱性があれば失敗します。`npm run check`はオフラインで実行できます。Cosenseへの通信・投稿は行いません。資料の部分提供に音源調査一式の作成は要求せず、`music:check`の全件実行をPRの必須工程にはしません。テストと検査の詳細は[ツールの案内](tools/README.md)を参照してください。
 
 ## 記事・調査のルール
 

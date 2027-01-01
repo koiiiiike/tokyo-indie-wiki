@@ -6007,3 +6007,9 @@
 - `bijinrecord`
 - `ART UNION`
 - `Not Not Fun`
+
+<!-- Cosense側で追加されたリンクの取り込みで追加（2027年1月1日） -->
+- `DIY HEARTS`
+- `ele-king`
+- `キセル`
+- `磯部涼`
