@@ -688,3 +688,22 @@
 
 - 告知・実施の別：`held`。
 - 説明欄に撮影・編集者名がある。ジオラマラジオの公式チャンネルではない。
+
+## source_033
+
+- 資料名：[Suchmos - Miree (Live at Shibuya WWW, 2015.4.15)](https://www.youtube.com/watch?v=baTlMHrNW-0)
+- 発行者・運営者：SPACE SHOWER（YouTube公式チャンネル）
+- 資料種別：`video`
+- 公開日：2015-04-21（YouTubeの掲載情報。米国太平洋時間）
+- URL：https://www.youtube.com/watch?v=baTlMHrNW-0
+- 閲覧日：2027-01-01
+- 対象イベント・開催回：vol.5
+
+### 直接確認できる内容
+
+- 題名と説明欄に、2015年4月15日の渋谷WWWでのMireeの演奏であること、ディレクターがKento Yamadaであることを記す。映像の内容そのものは視聴していない。
+
+### 注意点
+
+- 告知・実施の別：`held`。
+- NEWWW vol.5の公演であることは、この映像を掲載するsource_012で確認した。

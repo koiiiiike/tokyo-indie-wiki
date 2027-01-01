@@ -35,7 +35,29 @@ NEWWW（ニュー）は、スペースシャワーネットワークが運営す
 
 ### 映像
 
-スペースシャワーの映像アーカイブDAXは、[NEWWW vol.02]、[NEWWW vol.8]、[NEWWW vol.16]の演奏映像をYouTubeで公開している。
+YouTubeで次の演奏映像が公開されている。[NEWWW vol.17]は撮影者、それ以外はスペースシャワーのチャンネルによる公開である。
+
+- [NEWWW vol.02]
+  - [トリプルファイヤー]：[スキルアップ]（[YouTube](https://www.youtube.com/watch?v=1lO23v3UAXE)）
+  - [藤井洋平 & The VERY Sensitive Citizens of TOKYO]：永遠回帰？（[YouTube](https://www.youtube.com/watch?v=zsT13EfW3Wk)）
+  - [Taiko Super Kicks]：キッズ（[YouTube](https://www.youtube.com/watch?v=VZt-uXg0Zqw)）
+- [NEWWW vol.5]
+  - [Suchmos]：Miree（[YouTube](https://www.youtube.com/watch?v=baTlMHrNW-0)）
+- [NEWWW vol.8]
+  - [D.A.N.]：[Navy]（[YouTube](https://www.youtube.com/watch?v=oQLTc2amqzw)）
+  - [Have a Nice Day!]：スカムパーク（[YouTube](https://www.youtube.com/watch?v=fjrE-Gf3aik)）
+  - [never young beach]：[あまり行かない喫茶店で]（[YouTube](https://www.youtube.com/watch?v=sl3538L-oP0)）
+  - [Suchmos]：Pacific（[YouTube](https://www.youtube.com/watch?v=L55Oh77RbSE)）
+  - [トリプルファイヤー]：[全国大会]（[YouTube](https://www.youtube.com/watch?v=AVl1TDUw6EE)）
+- [NEWWW vol.16]
+  - [I Saw You Yesterday]：Lisbon（[YouTube](https://www.youtube.com/watch?v=0UaYN3b-dSc)）
+  - [I Saw You Yesterday]：Daisy（[YouTube](https://www.youtube.com/watch?v=Afn6n_gwspk)）
+  - [ARSKN]：HELLS（[YouTube](https://www.youtube.com/watch?v=Be5d4uWzMBs)）
+  - [ARSKN]：考える（[YouTube](https://www.youtube.com/watch?v=lIU3AzgLUmQ)）
+  - [betcover!!]：平和の大使（[YouTube](https://www.youtube.com/watch?v=yZBesw-wNvA)）
+  - [betcover!!]：セブンティーン（[YouTube](https://www.youtube.com/watch?v=sAPe1IjH5KM)）
+- [NEWWW vol.17]
+  - [ジオラマラジオ]：当日の演奏（[YouTube](https://www.youtube.com/watch?v=_F_X6LVFC6Y)）
 
 ## 開催回
 

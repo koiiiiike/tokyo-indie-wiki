@@ -12,7 +12,7 @@
 | newww_02 | NEWWW vol.02 | 2014年9月16日 | 渋谷WWW | 渋谷WWW | トリプルファイヤー／藤井洋平 & The VERY Sensitive Citizens of TOKYO／Taiko Super Kicks | `held` | source_002, source_007, source_010, source_029 | `complete` | 公式映像と来場者の回顧あり |
 | newww_03 | NEWWW vol.3 | 2014年10月14日 | 渋谷WWW | 渋谷WWW | 吉田ヨウヘイgroup／YankaNoi／うてなキャンプ | `held` | source_002, source_007, source_011 | `complete` | 開催履歴としての回顧資料 |
 | newww_04 | NEWWW vol.4 | 2015年1月21日 | 渋谷WWW | 渋谷WWW | SANABAGUN.／TOKYO HEALTH CLUB／Have a Nice Day! | `held` | source_002, source_007 | `complete` | 開催履歴としての回顧資料 |
-| newww_05 | NEWWW vol.5 | 2015年4月15日 | 渋谷WWW | 渋谷WWW | Suchmos／踊る!ディスコ室町／思い出野郎Aチーム | `held` | source_002, source_007, source_012 | `complete` | Suchmosの当日映像の報道あり |
+| newww_05 | NEWWW vol.5 | 2015年4月15日 | 渋谷WWW | 渋谷WWW | Suchmos／踊る!ディスコ室町／思い出野郎Aチーム | `held` | source_002, source_007, source_012, source_033 | `complete` | Suchmosの当日映像の報道あり |
 | newww_06 | NEWWW vol.6 | 2015年6月11日 | 渋谷WWW | 渋谷WWW | D.A.N.／never young beach／LUCKY TAPES | `held` | source_001, source_002, source_007, source_013, source_014 | `complete` | 個別当日資料または会場記録あり |
 | newww_07 | NEWWW vol.7 | 2015年8月20日 | 渋谷WWW | 渋谷WWW | DYGL／PunPunCircle／余命百年 | `held` | source_001, source_002, source_007, source_015 | `complete` | 開催履歴としての回顧資料 |
 | newww_08 | NEWWW vol.8 | 2015年11月20日 | 渋谷WWW | 渋谷WWW | D.A.N.／Have a Nice Day!／never young beach／Suchmos／トリプルファイヤー | `held` | source_002, source_007, source_016, source_030 | `complete` | 公演名はWWW 5th Anniversary NEWWW DX。公式映像あり |
