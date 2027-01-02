@@ -7,3 +7,4 @@
 - [カクバリズム](kakubarhythm.md)
 - [kiti](kiti.md)
 - [NEWFOLK](newfolk.md)
+- [TETRA RECORDS](tetra-records.md)
