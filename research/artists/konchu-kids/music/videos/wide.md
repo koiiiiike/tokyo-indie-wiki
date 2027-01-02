@@ -1,11 +1,11 @@
 # WIDE：公式映像調査
 
 - 楽曲：WIDE
-- YouTube URL：https://www.youtube.com/watch?v=VFQTJhJhGWA
+- YouTube URL：https://www.youtube.com/watch?v=kVD5gVXRSro
 - 動画タイトル：昆虫キッズ / WIDE
 - 投稿チャンネル：P-VINE公式告知の埋め込み
 - 公開日：2014-12-17（P-VINE告知日）
-- 最終確認日：2026-07-19
+- 最終確認日：2027-01-02
 - 状態：`available`
 - 将来の記事対象：`mv`
 - 出典：`source_konchu_music_019`
@@ -23,3 +23,9 @@
 ## 未確認事項
 
 1. 制作者。
+
+## 2027-01-02 再確認
+
+- 旧URL：https://www.youtube.com/watch?v=VFQTJhJhGWA 。再生不可（「この動画は再生できません」）。上記の判定と未確認事項は旧URLについての記録である。
+- 現行URL：https://www.youtube.com/watch?v=kVD5gVXRSro 。投稿はP-VINE CHANNEL（チャンネルID `UCXn2uC9y86uTrvsELArTwuw`）、投稿日は2021-01-06（米国太平洋時間）。題名は「昆虫キッズ「WIDE」Official Music Video」。説明文に、オリジナルの投稿がYouTubeアカウントの不具合により削除されたため再掲載したとある。
+- 出典：https://www.youtube.com/watch?v=kVD5gVXRSro （2027-01-02確認）

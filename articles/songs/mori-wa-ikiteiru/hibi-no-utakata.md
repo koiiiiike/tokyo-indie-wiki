@@ -1,6 +1,6 @@
 # 日々の泡沫
 
-[https://www.youtube.com/watch?v=2b7eG2MaJMw]
+[https://www.youtube.com/watch?v=Rr93s1dYolw]
 
 日々の泡沫は、[森は生きている]の楽曲。2012年のCD-R版を経て、2013年8月21日発売のアルバム『森は生きている』に新録版が収録された。
 

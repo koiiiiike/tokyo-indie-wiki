@@ -1,6 +1,6 @@
 # Lizaveta
 
-[https://www.youtube.com/watch?v=TnPDy3hpAjs]
+[https://www.youtube.com/watch?v=OO3YaF1_LoI]
 
 Lizavetaは、[möscow çlub]の楽曲。初出はアルバム[Station M.C.Ç.B.]である。
 

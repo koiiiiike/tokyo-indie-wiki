@@ -10,10 +10,10 @@
 | それぞれのうた | 表記なし | `music_video` | https://www.youtube.com/watch?v=s_WMpfDyrsw | `available` | [映像](videos/mv-06.md)／[楽曲](songs/mv-06.md) |
 | ぜいたく | 表記なし | `music_video` | https://www.youtube.com/watch?v=X2lohsOzi-c | `available` | [映像](videos/mv-07.md)／[楽曲](songs/mv-07.md) |
 | 根にもってます | 表記なし | `music_video` | https://www.youtube.com/watch?v=5yMkpJfrePk | `available` | [映像](videos/mv-08.md)／[楽曲](songs/mv-08.md) |
-| 嘘 | 表記なし | `music_video` | https://www.youtube.com/watch?v=pq1nNykPCDQ | `available` | [映像](videos/mv-09.md)／[楽曲](songs/mv-09.md) |
-| 環八ファンク | 表記なし | `music_video` | https://www.youtube.com/watch?v=pfFQxhLL-j0 | `available` | [映像](videos/mv-10.md)／[楽曲](songs/mv-10.md) |
-| 京都 | 表記なし | `music_video` | https://www.youtube.com/watch?v=6YnhZRClFB0 | `available` | [映像](videos/mv-11.md)／[楽曲](songs/mv-11.md) |
-| きず | 表記なし | `music_video` | https://www.youtube.com/watch?v=piMRpOjwm9w | `available` | [映像](videos/mv-12.md)／[楽曲](songs/mv-12.md) |
+| 嘘 | 表記なし | `music_video` | https://www.youtube.com/watch?v=BF3tDMCc6d8 （旧URL`pq1nNykPCDQ`は再生不可） | `available` | [映像](videos/mv-09.md)／[楽曲](songs/mv-09.md) |
+| 環八ファンク | 表記なし | `music_video` | https://www.youtube.com/watch?v=bePC8rWrp78 （旧URL`pfFQxhLL-j0`は再生不可） | `available` | [映像](videos/mv-10.md)／[楽曲](songs/mv-10.md) |
+| 京都 | 表記なし | `music_video` | https://www.youtube.com/watch?v=TZk-BYy_RCM （旧URL`6YnhZRClFB0`は再生不可） | `available` | [映像](videos/mv-11.md)／[楽曲](songs/mv-11.md) |
+| きず | 表記なし | `music_video` | https://www.youtube.com/watch?v=uqQ9o6gMXoI （旧URL`piMRpOjwm9w`は再生不可） | `available` | [映像](videos/mv-12.md)／[楽曲](songs/mv-12.md) |
 
 ## 除外記録
 

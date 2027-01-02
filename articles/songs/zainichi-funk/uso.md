@@ -1,6 +1,6 @@
 # 嘘
 
-[https://www.youtube.com/watch?v=pq1nNykPCDQ]
+[https://www.youtube.com/watch?v=BF3tDMCc6d8]
 
 嘘は、[在日ファンク]の楽曲。初出は2012年のミニアルバム連絡である。
 

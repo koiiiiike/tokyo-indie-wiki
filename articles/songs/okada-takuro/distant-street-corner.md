@@ -1,6 +1,6 @@
 # 遠い街角 (Feat. 優河)
 
-[https://www.youtube.com/watch?v=3D9_-BA3yGM]
+[https://www.youtube.com/watch?v=AFOC78zRoP4]
 
 [遠い街角 (Feat. 優河)]は、[岡田拓郎]の楽曲。初出は2017年10月4日発表のアルバム[ノスタルジア (アルバム)]である。
 

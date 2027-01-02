@@ -1,11 +1,11 @@
 # 遠い街角 (Feat. 優河)：公式映像調査
 
 - 楽曲：遠い街角 (Feat. 優河)
-- YouTube URL：https://youtu.be/3D9_-BA3yGM
+- YouTube URL：https://www.youtube.com/watch?v=AFOC78zRoP4
 - 動画タイトル：Okada Takuro - 遠い街角 (Feat. 優河) (Official MV)
 - 投稿チャンネル：only in dreams
 - 公開日：2018-02-09までに公開
-- 最終確認日：2026-07-18
+- 最終確認日：2027-01-02
 - 状態：`available`
 - 将来の記事対象：`mv`
 
@@ -38,3 +38,9 @@
 ## 未確認事項
 
 1. YouTube上の投稿日時。
+
+## 2027-01-02 再確認
+
+- 旧URL：https://www.youtube.com/watch?v=3D9_-BA3yGM 。再生不可（「この動画は、YouTube 利用規約への違反により削除されました」）。上記の判定と未確認事項は旧URLについての記録である。
+- 現行URL：https://www.youtube.com/watch?v=AFOC78zRoP4 。投稿はonly in dreams / monochro records / SPM（チャンネルID `UCbL7sAYWl-A_yFqfjOHlLGg`）、投稿日は2020-04-12（米国太平洋時間）。題名は「岡田拓郎 Okada Takuro - 遠い街角 (Feat. 優河) - MV」。説明文の監督・出演・撮影・編集は旧動画の記録と一致し、尺も4分52秒で同じ。
+- 出典：https://www.youtube.com/watch?v=AFOC78zRoP4 （2027-01-02確認）

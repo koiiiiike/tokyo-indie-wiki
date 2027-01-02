@@ -1,6 +1,6 @@
 # WIDE
 
-[https://www.youtube.com/watch?v=VFQTJhJhGWA]
+[https://www.youtube.com/watch?v=kVD5gVXRSro]
 
 WIDEは、[昆虫キッズ]の楽曲。初出は2014年12月17日発売の[TOPIA]である。
 

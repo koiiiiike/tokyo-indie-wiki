@@ -1,6 +1,6 @@
 # メニイシェイプス
 
-[https://www.youtube.com/watch?v=Ywr3MxCsOoE]
+[https://www.youtube.com/watch?v=O2_eFNqh5HI]
 
 メニイシェイプスは、[Taiko Super Kicks]の楽曲。初出は[Many Shapes (アルバム)]である。
 
@@ -17,4 +17,4 @@
 ## 出典
 
 - [Taiko Super Kicks、全編アニメーション「メニイシェイプス」MV公開 1stアルバム収録曲](https://ototoy.jp/news/82865)（2026年7月19日閲覧）
-- [Taiko Super Kicks - メニイシェイプス](https://www.youtube.com/watch?v=Ywr3MxCsOoE)（2026年7月19日閲覧）
+- [Taiko Super Kicks - メニイシェイプス](https://www.youtube.com/watch?v=O2_eFNqh5HI)（2027年1月2日閲覧）
