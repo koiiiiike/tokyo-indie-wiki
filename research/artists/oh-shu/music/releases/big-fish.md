@@ -60,6 +60,7 @@
 ## 仕様・付属物
 
 - 3rd album。公式Releaseページはcap-309、felicity/1fctはcap-305。品番差異あり。
+- 2027-01-02に両ページを再確認し、差異が残ることを確認した。felicityの[作品一覧](https://1fct.net/releases/page/2)では`cap-305`がHomecomings『Cakes』（PECF-1169、2019-04-17発売）にも付いており、`cap-309`の作品は見当たらない。felicity側の重複誤記で`cap-309`が正しい可能性が高いが、現物または訂正告知は未確認。記事案は王舟公式サイトの`cap-309`に従う。
 
 ## 再発・別仕様
 

@@ -8,7 +8,7 @@
 - 発売日：2018年6月6日
 - 作品区分：アルバム
 - レーベル：felicity
-- 規格品番：PECF-1158 / felicity cap-280
+- 規格品番：PECF-1153 / felicity cap-282
 - 形態：CD、LP、配信
 
 ## 収録曲
@@ -28,3 +28,5 @@
 ## 出典
 
 - [Musicディスコ](https://otogivanashi.com/music/)（2026年7月19日閲覧）
+- [眺め - OTOGIVANASHI OFFICIAL SITE](https://otogivanashi.com/music/scene/)（2027年1月2日閲覧）
+- [おとぎ話 | felicity](https://1fct.net/artists/otogivanashi)（2027年1月2日閲覧）
