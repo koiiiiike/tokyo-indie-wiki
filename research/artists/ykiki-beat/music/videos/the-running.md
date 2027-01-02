@@ -5,8 +5,8 @@
 - 動画タイトル：Ykiki Beat - The Running (Official Video)
 - 投稿チャンネル：当時のYkiki Beat公式動画として告知・埋込を確認
 - 公開日：2015-07-29までに公開（厳密なYouTube公開日は未確認）
-- 最終確認日：2026-07-12
-- 状態：`available`
+- 最終確認日：2027-01-02
+- 状態：`deleted`
 - 将来の記事対象：`mv`
 
 ## MV判定
@@ -24,3 +24,8 @@
 ## 出典
 
 - `source_ykb_music_017`
+
+## 2027-01-02 再確認
+
+- 現況：https://www.youtube.com/watch?v=jVf1ANEA4Qg は再生不可（「この動画は再生できません」）。
+- 後継動画の探索：Ykiki Beatのチャンネル内、P-VINE CHANNEL内、YouTube全体を検索。検索結果の`oM_L692KJNE`は音源とみられ、独立した映像と確認できないため採用しない。公式の再掲載は確認できなかった。

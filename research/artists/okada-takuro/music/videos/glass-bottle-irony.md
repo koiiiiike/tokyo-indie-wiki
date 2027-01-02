@@ -5,8 +5,8 @@
 - 動画タイトル：Okada Takuro - 硝子瓶のアイロニー (Official MV)
 - 投稿チャンネル：only in dreams
 - 公開日：2017年11月までに公開
-- 最終確認日：2026-07-18
-- 状態：`available`
+- 最終確認日：2027-01-02
+- 状態：`deleted`
 - 将来の記事対象：`mv`
 
 ## MV判定
@@ -22,3 +22,8 @@
 ## 出典
 
 - src-11
+
+## 2027-01-02 再確認
+
+- 現況：https://www.youtube.com/watch?v=fbIsadQIMIU は再生不可（「動画を再生できません」）。
+- 後継動画の探索：only in dreamsのチャンネル内とYouTube全体を曲名で検索。検索結果の`v17EWEC5rj0`はTopicチャンネルの音源のため採用しない。公式の再掲載は確認できなかった。

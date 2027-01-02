@@ -4,8 +4,8 @@ YouTube上の公式MV／PV／公式リリックビデオを、`editorial/video-c
 
 | 楽曲 | 使用表記 | 種別 | 公式性・判定根拠 | URL | 状態 | 個別調査 |
 |---|---|---|---|---|---|---|
-| 冥王星 | ミュージックビデオ | music_video | P-VINEの2014-07-23公式告知がMV公開を明記。 | https://www.youtube.com/watch?v=w6iFSzC7I_E | available | [調査](videos/pluto.md) |
-| Miss Heart | ミュージックビデオ | music_video | P-VINEの2014-12-17告知が先行公開済みのMVとして明記。Qetic掲載のYouTube埋め込みを確認。 | https://www.youtube.com/watch?v=BQW32J_HJNY | available | [調査](videos/miss-heart.md) |
+| 冥王星 | ミュージックビデオ | music_video | P-VINEの2014-07-23公式告知がMV公開を明記。 | https://www.youtube.com/watch?v=w6iFSzC7I_E | deleted | [調査](videos/pluto.md) |
+| Miss Heart | ミュージックビデオ | music_video | P-VINEの2014-12-17告知が先行公開済みのMVとして明記。Qetic掲載のYouTube埋め込みを確認。 | https://www.youtube.com/watch?v=BQW32J_HJNY | deleted | [調査](videos/miss-heart.md) |
 | WIDE | MV | music_video | P-VINEの2014-12-17公式告知がTOPIA収録曲のMV公開を明記。 | https://www.youtube.com/watch?v=kVD5gVXRSro （旧URL`VFQTJhJhGWA`は再生不可） | available | [調査](videos/wide.md) |
 
 ## 除外・保留
