@@ -6205,3 +6205,8 @@
 - `Ålborg`
 - `Live at Roji`
 - `Roji (江本祐介)`
+- `矢島和義`
+- `TWEE GRRRLS CLUB`
+- `BOYISH`
+- `FANDAZE`
+- `横沢俊一郎`
