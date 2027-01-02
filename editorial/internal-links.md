@@ -806,6 +806,7 @@
 | `Rainbow (mmm)` | 楽曲 | mmm |
 | `Roji (cero)` | 楽曲 | cero |
 | `Roji (王舟)` | 楽曲 | 王舟 |
+| `Roji (江本祐介)` | 楽曲 | 江本祐介 |
 | `SUNDAY (シャムキャッツ)` | 楽曲 | シャムキャッツ |
 | `School (DATS)` | アルバム | DATS |
 | `Shadow (DYGL)` | 楽曲 | DYGL |
@@ -6176,3 +6177,16 @@
 - `ホニャララ`
 - `mei ehara`
 - `Sway`
+- `松永良平`
+- `Gofish`
+- `野田薫`
+- `新曲の部屋`
+- `ビブリオ・ロジ`
+- `石井モタコ`
+- `オシリペンペンズ`
+- `福原音`
+- `Chappo`
+- `安田くるみ`
+- `Ålborg`
+- `Live at Roji`
+- `Roji (江本祐介)`
