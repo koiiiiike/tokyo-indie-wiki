@@ -5,8 +5,8 @@
 - 動画タイトル：Daily Disco MUSIC VIDEO
 - 投稿チャンネル：公式特設サイト埋込（YouTube個別投稿者は未確認）
 - 公開日：未確認
-- 最終確認日：2026-07-19
-- 状態：`available`
+- 最終確認日：2027-01-02
+- 状態：`private`
 - 将来の記事対象：`mv`
 
 ## MV判定
@@ -24,3 +24,8 @@
 ## 出典
 
 - `source_kata_music_019`
+
+## 2027-01-02 再確認
+
+- 現況：https://www.youtube.com/watch?v=48hh9Y3pnqU は非公開（「非公開動画」）。
+- 後継動画の探索：KAKUBARHYTHMのチャンネル内とYouTube全体を曲名で検索。検索結果の`f5aWm4xJD2o`はTopicチャンネルの音源のため採用しない。公式の再掲載は確認できなかった。

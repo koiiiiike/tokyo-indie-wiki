@@ -5,8 +5,8 @@
 | 楽曲 | 使用表記 | 映像種別 | 状態 | 根拠 | 個別調査 |
 |---|---|---|---|---|---|
 | Forever | Official Lyrics Video／Lyric Video | lyric_video | available | 公式リリースに合わせたYouTube公開、Yuta Sekiyamaが映像監督 | [ファイル](videos/forever.md) |
-| The Running | Official Video／MV | music_video | available | 公式YouTube URLを同時代告知で確認、Mitch Nakanoが監督・編集 | [ファイル](videos/the-running.md) |
-| Modern Lies | Official Video／MV | music_video | available | P-VINEが公式YouTube URLとYOSHIROTTEN制作を告知 | [ファイル](videos/modern-lies.md) |
+| The Running | Official Video／MV | music_video | deleted | 公式YouTube URLを同時代告知で確認、Mitch Nakanoが監督・編集 | [ファイル](videos/the-running.md) |
+| Modern Lies | Official Video／MV | music_video | deleted | P-VINEが公式YouTube URLとYOSHIROTTEN制作を告知 | [ファイル](videos/modern-lies.md) |
 
 ## 除外・保留
 
