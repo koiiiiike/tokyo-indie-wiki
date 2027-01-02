@@ -41,17 +41,9 @@ Time Out Tokyoは、2002年以来100作を超える作品を出しながら、�
 
 ## 東京インディーとの関係
 
-### 仲原達彦を介したつながり
-
 仲原は[cero]の[髙城晶平]の家族が営む[阿佐ヶ谷Roji]で働き、店を訪れる王舟らと交友を広げた。月刊ウォンブ！について音楽ナタリーの連載記事は、当時東京インディーと呼ばれたシーンの音楽家が数多く出演したと記している。仲原は後に[カクバリズム]のA&Rとなった。
 
 思い出野郎Aチームの[松下源]は2015年、仲原が自分たちを東京のインディーズシーンに組み込み、文脈を作ってくれたと話した。同バンドは2017年にカクバリズムへ移籍している。
-
-### 七針から続く活動
-
-王舟は2008年頃に八丁堀の[七針]へ出演し、そこで出会った音楽家と交流を深めた。初期の自主制作CD-Rは七針のレーベル[鳥獣虫魚]から、1stアルバムのWangはfelicityから発表している。
-
-七針に出演していた[Alfred Beach Sandal]も、2015年にfelicityから[Unknown Moments]を発表した。
 
 ## 主な企画
 
@@ -66,7 +58,6 @@ Time Out Tokyoは、2002年以来100作を超える作品を出しながら、�
 
 - [カクバリズム]
 - [月刊ウォンブ！]
-- [七針]
 - [新型コロナウイルス感染症と東京インディー]
 
 ## 出典
@@ -74,7 +65,6 @@ Time Out Tokyoは、2002年以来100作を超える作品を出しながら、�
 - [CLEAR CUT 200 座談会｜felicity](https://1fct.net/interview/interview041)（2027年1月2日閲覧）
 - [downy 再発解説｜felicity](https://1fct.net/interview/interview035)（2027年1月2日閲覧）
 - [やけのはら、永井聖一らの座談会｜felicity](https://1fct.net/interview/interview006)（2027年1月2日閲覧）
-- [王舟「Wang」ができるまで vol.2｜felicity](https://1fct.net/interview/interview033)（2027年1月2日閲覧）
 - [王舟「Wang」ができるまで vol.3｜felicity](https://1fct.net/interview/interview034)（2027年1月2日閲覧）
 - [思い出野郎Aチーム インタビュー｜felicity](https://1fct.net/interview/interview045)（2027年1月2日閲覧）
 - [おとぎ話 “CULTURE CLUB” スペシャル インタビュー 前編｜felicity](https://1fct.net/interview/interview046)（2027年1月2日閲覧）

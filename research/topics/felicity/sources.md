@@ -10,7 +10,7 @@
 | source_0001 | `interview` | [CLEAR CUT 200 座談会](https://1fct.net/interview/interview041)（felicity、2014-11-11、聞き手は野田努） | 2002年の始動、初期の方針、トラットリアとの関係、運営の考え方 |
 | source_0002 | `article` | [downy 再発解説](https://1fct.net/interview/interview035)（felicity、2014-07-23） | 2002年5月22日の作品が移籍後の第1作であること |
 | source_0003 | `interview` | [やけのはら、永井聖一らの座談会](https://1fct.net/interview/interview006)（felicity、2011-09-09） | ブルース・インターアクションズへの移籍 |
-| source_0004 | `interview` | [王舟「Wang」ができるまで vol.2](https://1fct.net/interview/interview033)（felicity、2014-06-25） | 2008年頃の七針への出演と交流 |
+| source_0004 | `interview` | [王舟「Wang」ができるまで vol.2](https://1fct.net/interview/interview033)（felicity、2014-06-25） | 2008年頃の七針への出演と交流。レーベル加入前の経歴のため記事には書かない |
 | source_0005 | `interview` | [王舟「Wang」ができるまで vol.3](https://1fct.net/interview/interview034)（felicity、2014-07-02） | 仲原の参加と曲順 |
 | source_0006 | `interview` | [思い出野郎Aチーム インタビュー](https://1fct.net/interview/interview045)（felicity、2015-02-04） | 仲原が東京のインディーズシーンに組み込んだという松下の発言 |
 | source_0007 | `interview` | [おとぎ話 CULTURE CLUB インタビュー 前編](https://1fct.net/interview/interview046)（felicity、2015-02-13） | 移籍の経緯、櫻木の肩書 |
