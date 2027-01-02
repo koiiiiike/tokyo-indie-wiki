@@ -6,3 +6,4 @@
 
 - [カクバリズム](kakubarhythm.md)
 - [kiti](kiti.md)
+- [NEWFOLK](newfolk.md)
