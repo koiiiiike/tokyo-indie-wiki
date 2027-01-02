@@ -23,7 +23,7 @@
 | めぐり逢えたら | https://youtu.be/RXzhWRwwcj0 | Official Music Video | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/meguriaetara.md)） |
 | TEENAGE KIXX | https://youtu.be/v2vtcWBobOY | Official Music Video | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/teenage-kixx.md)） |
 | KIDS | https://youtu.be/XOiEI1TjNwg | PV | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/kids.md)） |
-| NEW MOON | https://youtu.be/JrRTd19hJgM | MV | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/new-moon.md)） |
+| NEW MOON | https://youtu.be/JrRTd19hJgM | MV | music_video | private | 公式作品ページから直接リンク（[個別調査](videos/new-moon.md)） |
 | ネオンBOYS | https://youtu.be/3_FTYj55GHo | PV | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/neon-boys.md)） |
 | Boys don’t cry | https://youtu.be/YvJmQ1-3tRc | PV | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/boys-dont-cry.md)） |
 | 綺麗 | https://youtu.be/-GoBZLlfydE | Official Music Video | music_video | available | 公式作品ページから直接リンク（[個別調査](videos/kirei.md)） |

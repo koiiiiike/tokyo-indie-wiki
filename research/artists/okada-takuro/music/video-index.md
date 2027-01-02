@@ -6,7 +6,7 @@
 |---|---|---|---|---|---|
 | Morning Sun | Music Video | music_video | available | 発売告知と当時報道がMV公開を確認 | [個別](videos/morning-sun.md) |
 | 遠い街角 (Feat. 優河) | Official MV | music_video | available | only in dreamsの公式告知・アーティストページがMV公開と制作クレジットを掲載 | [個別](videos/distant-street-corner.md) |
-| 硝子瓶のアイロニー | Official MV | music_video | available | only in dreamsの公式告知・アーティストページがMV公開と制作クレジットを掲載 | [個別](videos/glass-bottle-irony.md) |
+| 硝子瓶のアイロニー | Official MV | music_video | deleted | only in dreamsの公式告知・アーティストページがMV公開と制作クレジットを掲載 | [個別](videos/glass-bottle-irony.md) |
 
 ## 除外・保留
 

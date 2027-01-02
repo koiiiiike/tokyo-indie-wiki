@@ -3,7 +3,7 @@
 | 楽曲 | 使用表記 | 正規化種別 | URL | 状態 | 判定・出典 |
 |---|---|---|---|---|---|
 | Party Kills Me | Music Video | `music_video` | https://www.youtube.com/watch?v=zg05xQUulPc | available | 公式特設サイトが「Party Kills Me Music Video」として埋込。`source_kata_music_009`、`020` |
-| Daily Disco | MUSIC VIDEO | `music_video` | https://www.youtube.com/watch?v=48hh9Y3pnqU | available | 公式特設が「Daily Disco MUSIC VIDEO」としてiframeを掲載。山岸聖太監督との言及を確認。`source_kata_music_019` |
+| Daily Disco | MUSIC VIDEO | `music_video` | https://www.youtube.com/watch?v=48hh9Y3pnqU | private | 公式特設が「Daily Disco MUSIC VIDEO」としてiframeを掲載。山岸聖太監督との言及を確認。`source_kata_music_019` |
 | トランス＝ロマンティック | OFFICIAL MUSIC VIDEO | `music_video` | https://youtu.be/IfM7BaxegEg | available | 公式ニュースが2024-08-28公開、カクバリズムYouTube Channel、山岸聖太監督として明記。`source_kata_music_021` |
 
 ## 除外・保留

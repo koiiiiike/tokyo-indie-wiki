@@ -5,8 +5,8 @@
 - 動画タイトル：昆虫キッズ – Miss Heart
 - 投稿チャンネル：Qetic掲載の埋め込み
 - 公開日：2014-12-17以前（P-VINE告知で先行公開済みと確認）
-- 最終確認日：2026-07-19
-- 状態：`available`
+- 最終確認日：2027-01-02
+- 状態：`deleted`
 - 将来の記事対象：`mv`
 - 出典：`source_konchu_music_019`、`source_konchu_music_021`
 
@@ -23,3 +23,8 @@
 ## 未確認事項
 
 1. 制作者。
+
+## 2027-01-02 再確認
+
+- 現況：https://www.youtube.com/watch?v=BQW32J_HJNY は再生不可（「この動画は、YouTube 利用規約への違反により削除されました」）。
+- 後継動画の探索：P-VINE CHANNEL内とYouTube全体を曲名で検索。公式の再掲載は確認できなかった。
