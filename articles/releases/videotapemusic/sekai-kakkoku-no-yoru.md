@@ -1,13 +1,13 @@
 # 世界各国の夜 (アルバム)
 
-[VIDEOTAPEMUSIC]が2015年9月30日に発表したアルバム。KAKUBARHYTHMからCD（DDCK-1044）として発売された。
+[VIDEOTAPEMUSIC]が2015年9月30日に発表したアルバム。カクバリズムからCD（DDCK-1044）として発売された。
 
 ## 基本情報
 
 - アーティスト：[VIDEOTAPEMUSIC]
 - 発売日：2015年9月30日
 - 作品区分：アルバム
-- レーベル：[KAKUBARHYTHM]
+- レーベル：[カクバリズム]
 - 規格品番：DDCK-1044
 - 形態：CD、2LP
 
