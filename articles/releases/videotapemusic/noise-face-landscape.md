@@ -1,13 +1,13 @@
 # NOISE FACE LANDSCAPE
 
-[VIDEOTAPEMUSIC]が2026年5月20日に発表したアルバム。KAKUBARHYTHMから生産限定CDと配信（KAKU-247）で発売された。
+[VIDEOTAPEMUSIC]が2026年5月20日に発表したアルバム。カクバリズムから生産限定CDと配信（KAKU-247）で発売された。
 
 ## 基本情報
 
 - アーティスト：[VIDEOTAPEMUSIC]
 - 発売日：2026年5月20日
 - 作品区分：アルバム
-- レーベル：[KAKUBARHYTHM]
+- レーベル：[カクバリズム]
 - 規格品番：KAKU-247
 - 形態：生産限定CD、配信
 

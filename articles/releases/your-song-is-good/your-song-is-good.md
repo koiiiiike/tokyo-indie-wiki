@@ -1,6 +1,6 @@
 # YOUR SONG IS GOOD (アルバム)
 
-[YOUR SONG IS GOOD]が2004年10月6日にKAKUBARHYTHMから発表した1stアルバム。CDで発売され、2025年6月4日にLP版が発売された。LP版は全14曲を収録する。
+[YOUR SONG IS GOOD]が2004年10月6日にカクバリズムから発表した1stアルバム。CDで発売され、2025年6月4日にLP版が発売された。LP版は全14曲を収録する。
 
 ## 基本情報
 

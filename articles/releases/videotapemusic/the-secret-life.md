@@ -1,13 +1,13 @@
 # The Secret Life Of VIDEOTAPEMUSIC
 
-[VIDEOTAPEMUSIC]が2019年7月24日に発表したアルバム。KAKUBARHYTHMからCD（DDCK-1061）として発売された。
+[VIDEOTAPEMUSIC]が2019年7月24日に発表したアルバム。カクバリズムからCD（DDCK-1061）として発売された。
 
 ## 基本情報
 
 - アーティスト：[VIDEOTAPEMUSIC]
 - 発売日：2019年7月24日
 - 作品区分：アルバム
-- レーベル：[KAKUBARHYTHM]
+- レーベル：[カクバリズム]
 - 規格品番：DDCK-1061
 - 形態：CD、LP
 

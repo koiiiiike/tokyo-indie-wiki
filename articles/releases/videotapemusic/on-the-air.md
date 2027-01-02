@@ -1,13 +1,13 @@
 # ON THE AIR (アルバム)
 
-[VIDEOTAPEMUSIC]が2017年10月25日に発表したアルバム。KAKUBARHYTHMからCD（DDCK-1052）として発売された。
+[VIDEOTAPEMUSIC]が2017年10月25日に発表したアルバム。カクバリズムからCD（DDCK-1052）として発売された。
 
 ## 基本情報
 
 - アーティスト：[VIDEOTAPEMUSIC]
 - 発売日：2017年10月25日
 - 作品区分：アルバム
-- レーベル：[KAKUBARHYTHM]
+- レーベル：[カクバリズム]
 - 規格品番：DDCK-1052
 - 形態：CD、LP
 
