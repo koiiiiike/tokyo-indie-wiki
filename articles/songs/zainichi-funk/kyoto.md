@@ -1,6 +1,6 @@
 # 京都
 
-[https://www.youtube.com/watch?v=6YnhZRClFB0]
+[https://www.youtube.com/watch?v=TZk-BYy_RCM]
 
 京都は、[在日ファンク]の楽曲。確認できた最初の収録は、2010年のアルバム[在日ファンク (アルバム)]に収録されたライブ版である。
 
