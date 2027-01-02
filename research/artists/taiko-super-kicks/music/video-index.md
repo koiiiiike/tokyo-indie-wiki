@@ -4,7 +4,7 @@
 
 | 曲 | 使用表記 | 正規化分類 | URL | 公開日 | チャンネル | 監督等 | 判定理由 | 個別調査 |
 |---|---|---|---|---|---|---|---|---|
-| メニイシェイプス | ミュージック・ビデオ / MV | `music_video` | https://youtu.be/Ywr3MxCsOoE | 2015-12-24確認 | YouTube（OTOTOY記事で確認） | ソーシキ博士 | OTOTOYがYouTube公開、全編アニメーション、初MVと記載 | [映像](videos/many-shapes.md) |
+| メニイシェイプス | ミュージック・ビデオ / MV | `music_video` | https://www.youtube.com/watch?v=O2_eFNqh5HI （旧URL`Ywr3MxCsOoE`は再生不可） | 2015-12-24確認 | YouTube（OTOTOY記事で確認） | ソーシキ博士 | OTOTOYがYouTube公開、全編アニメーション、初MVと記載 | [映像](videos/many-shapes.md) |
 | のびていく | Official Music Video | `music_video` | https://www.youtube.com/watch?v=0v_pfx91KyU | 2018-01-31 | Taiko Super Kicks | 監督：玉田伸太郎 | 公式チャンネル、楽曲用MV、概要欄に監督・制作クレジット | [映像](videos/nobiteiku.md) |
 | 景色になる | Official Music Video | `music_video` | https://www.youtube.com/watch?v=5JDcx0h0vNM | 2018-02-28 | Taiko Super Kicks | 監督：五十嵐耕平 | 公式チャンネル、楽曲用MV、概要欄に監督・制作クレジット | [映像](videos/keshiki-ni-naru.md) |
 

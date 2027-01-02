@@ -1,6 +1,6 @@
 # きず
 
-[https://www.youtube.com/watch?v=piMRpOjwm9w]
+[https://www.youtube.com/watch?v=uqQ9o6gMXoI]
 
 きずは、[在日ファンク]の楽曲。初出は2010年のアルバム[在日ファンク (アルバム)]である。
 

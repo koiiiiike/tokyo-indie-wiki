@@ -1,6 +1,6 @@
 # 煙夜の夢
 
-[https://www.youtube.com/watch?v=2FbV1A8WRNw]
+[https://www.youtube.com/watch?v=UxbMQqEytYE]
 
 煙夜の夢は、[森は生きている]の楽曲。初出は2014年11月19日発売のアルバム『グッド・ナイト』である。
 

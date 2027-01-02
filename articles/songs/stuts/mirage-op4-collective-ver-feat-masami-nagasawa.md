@@ -1,6 +1,6 @@
 # Mirage Op.4 – Collective ver. (feat. 長澤まさみ)
 
-[https://www.youtube.com/watch?v=L5oYevaPsZw]
+[https://www.youtube.com/watch?v=xa3W9VI5Du0]
 
 Mirage Op.4 – Collective ver. (feat. 長澤まさみ)は、[Mirage Collective]の楽曲。初出は2022年11月29日の配信シングル。
 

@@ -1,6 +1,6 @@
 # 環八ファンク
 
-[https://www.youtube.com/watch?v=pfFQxhLL-j0]
+[https://www.youtube.com/watch?v=bePC8rWrp78]
 
 環八ファンクは、在日ファンクとサイトウ“JxJx”ジュンによる楽曲。2010年10月20日のシングルあいつによろしくに収録された。
 

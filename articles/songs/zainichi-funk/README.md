@@ -17,10 +17,10 @@
 | それぞれのうた | music_video | 作成済み | [それぞれのうた](sorezore-no-uta.md) | [動画](https://www.youtube.com/watch?v=s_WMpfDyrsw) |
 | ぜいたく | music_video | 作成済み | [ぜいたく](zeitaku.md) | [動画](https://www.youtube.com/watch?v=X2lohsOzi-c) |
 | 根にもってます | music_video | 作成済み | [根にもってます](ne-ni-mottemasu.md) | [動画](https://www.youtube.com/watch?v=5yMkpJfrePk) |
-| 嘘 | music_video | 作成済み | [嘘](uso.md) | [動画](https://www.youtube.com/watch?v=pq1nNykPCDQ) |
-| 環八ファンク | music_video | 作成済み | [環八ファンク](kanpachi-funk.md) | [動画](https://www.youtube.com/watch?v=pfFQxhLL-j0) |
-| 京都 | music_video | 作成済み | [京都](kyoto.md) | [動画](https://www.youtube.com/watch?v=6YnhZRClFB0) |
-| きず | music_video | 作成済み | [きず](kizu.md) | [動画](https://www.youtube.com/watch?v=piMRpOjwm9w) |
+| 嘘 | music_video | 作成済み | [嘘](uso.md) | [動画](https://www.youtube.com/watch?v=BF3tDMCc6d8) |
+| 環八ファンク | music_video | 作成済み | [環八ファンク](kanpachi-funk.md) | [動画](https://www.youtube.com/watch?v=bePC8rWrp78) |
+| 京都 | music_video | 作成済み | [京都](kyoto.md) | [動画](https://www.youtube.com/watch?v=TZk-BYy_RCM) |
+| きず | music_video | 作成済み | [きず](kizu.md) | [動画](https://www.youtube.com/watch?v=uqQ9o6gMXoI) |
 
 ## 保留
 

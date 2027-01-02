@@ -2,7 +2,7 @@
 
 | 楽曲 | YouTube URL | 使用表記 | 種別 | 状態 | 判定根拠 | 個別調査 |
 |---|---|---|---|---|---|---|
-| Lizaveta | https://www.youtube.com/watch?v=TnPDy3hpAjs | video | music_video | available（Bandcamp掲載時点） | 本人Bandcampが曲別映像としてYouTubeへ直リンク、映像制作者も掲載 | [video](videos/lizaveta.md) |
+| Lizaveta | https://www.youtube.com/watch?v=OO3YaF1_LoI （旧URL`TnPDy3hpAjs`は再生不可） | video | music_video | available | 本人Bandcampが曲別映像としてYouTubeへ直リンク、映像制作者も掲載 | [video](videos/lizaveta.md) |
 | CELINE | https://www.youtube.com/watch?v=-bMuI6GQL2c | 表記未確認 | music_video | available（Bandcamp掲載時点） | 本人Bandcampが7インチの`VIDEO`として直リンク | [video](videos/celine.md) |
 | daisy miller pt.2 | https://www.youtube.com/watch?v=yRJv7czjnKM | MV | music_video | available | Spincoaster掲載の公式YouTube埋め込み。 | [video](videos/daisy-miller-pt2.md) |
 | peoples potential unlimited | https://www.youtube.com/watch?v=b-xOaBRHwU0 | MV | music_video | available | Spincoaster掲載の公式YouTube埋め込み。作品上の`ppu`との同一性は未確定 | [video](videos/peoples-potential-unlimited.md) |

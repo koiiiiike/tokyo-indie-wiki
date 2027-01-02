@@ -22,7 +22,7 @@
 | Pretenders (feat. C.O.S.A., Yo-Sea) | MV | `music_video` | https://youtu.be/ayonCyZ8Pqo | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/pretenders.md) |
 | Expressions (feat. Daichi Yamamoto, Campanella, Ryugo Ishida, 北里彰久, SANTAWORLDVIEW, NENE, 仙人掌, 鎮座DOPENESS) | MV | `music_video` | https://youtu.be/sKfdI2U__6k | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/expressions.md) |
 | Voyage (feat. JJJ, BIM) | MV | `music_video` | https://youtu.be/3XkB2JVgfeE | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/voyage.md) |
-| Mirage Op.4 – Collective ver. (feat. 長澤まさみ) | Official Music Video | `music_video` | https://youtu.be/L5oYevaPsZw | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/mirage-op4.md) |
+| Mirage Op.4 – Collective ver. (feat. 長澤まさみ) | Official Music Video | `music_video` | https://www.youtube.com/watch?v=xa3W9VI5Du0 （旧URL`L5oYevaPsZw`は再生不可） | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/mirage-op4.md) |
 | Presence I | Official Music Video | `music_video` | https://www.youtube.com/watch?v=IRDoeQZ12-Y | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/presence-i.md) |
 | Mirrors feat. SUMIN, Daichi Yamamoto & 鎮座DOPENESS | Official Music Video | `music_video` | https://youtu.be/wdwzLaljOzw | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/mirrors.md) |
 | Seasons Pass | Official Music Video | `music_video` | https://youtu.be/9h3WgKfe80U | `available` | 公式MUSIC/VIDEOが楽曲用映像として掲載 | [調査](videos/seasons-pass.md) |
